@@ -1,0 +1,115 @@
+[
+    {
+        "claim_id": 35914,
+        "claim": "Jennifer Lopez murdered Ben Affleck.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [
+            {
+                "page": "Jennifer Lopez",
+                "text": "Jennifer Lynn Lopez (born July 24, 1969) is an American singer, songwriter, actress, dancer, and businesswoman. Lopez is regarded as one of the most influential entertainers of her time, credited with breaking barriers for Latino Americans in Hollywood and helping propel the Latin pop movement in music. She is also known for her cultural impact through fashion, branding, and shifting mainstream beauty standards.\nAfter appearing as a Fly Girl dancer on the sketch comedy series In Living Color (1991–1993), Lopez rose to wider fame as an actress with leading film roles in Selena (1997), Anaconda (1997), Out of Sight (1998), and The Cell (2000). She successfully ventured into music with her debut album, On the 6 (1999), which spawned the US Billboard Hot 100 number-one single \"If You Had My Love\". With her second album J.Lo and the romantic comedy The Wedding Planner (both 2001), she became the first woman to simultaneously have the number-one album and film in the United States. Her musical success continued with J to tha L–O! The Remixes—the first remix album to top the US Billboard 200—and This Is Me... Then (both 2002). These projects included the US number-one singles \"I'm Real\",...",
+                "source": "Wikipedia API",
+                "url": "https://en.wikipedia.org/?curid=16175"
+            }
+        ],
+        "retrieval_status": "success"
+    },
+    {
+        "claim_id": 168082,
+        "claim": "Jean-Jacques Dessalines was a cheerleader of the Pittsburgh Steelers.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [],
+        "retrieval_status": "no_pages_found"
+    },
+    {
+        "claim_id": 73080,
+        "claim": "The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [
+            {
+                "page": "Gangs in the United Kingdom",
+                "text": "Gang-related organised crime in the United Kingdom is concentrated around the cities of London, Manchester and Liverpool and regionally across the West Midlands region, south coast and northern England, according to the Serious Organised Crime Agency. With regard to street gangs the cities identified as having the most serious gang problems, which accounted for 65% of firearm homicides in England and Wales, were London, Birmingham, Manchester and Liverpool. Glasgow in Scotland also has a historical gang culture with the city having as many teenage gangs as London, which had six times the population, in 2008.\nIn the early part of the 20th century, the cities of Leeds, Bristol, Bradford, and more prominently Keighley, and Nottingham all commanded headlines pertaining to street gangs and suffered their share of high-profile firearms murders. Sheffield, which has a long history of gangs traced back to the 1920s in the book \"The Sheffield Gang Wars\", along with Leicester is one of numerous urban centres seen to have an emerging or re-emerging gang problem.\nIn November 2007, a major offensive against gun crime committed by gangs in Birmingham, Liverpool, London and Manchester led to 118 arrests...",
+                "source": "Wikipedia API",
+                "url": "https://en.wikipedia.org/?curid=4550798"
+            }
+        ],
+        "retrieval_status": "success"
+    },
+    {
+        "claim_id": 40205,
+        "claim": "Bret Easton Ellis wrote the screenplay for a film directed by Paul Schrader.",
+        "ground_truth": "SUPPORTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [
+            {
+                "page": "Bret Easton Ellis",
+                "text": "Bret Easton Ellis (born March 7, 1964) is an American author and screenwriter. Ellis was one of the Literary Brat Pack and is a self-proclaimed satirist whose trademark technique as a writer is the expression of extreme acts and opinions in an affectless style. His novels often share recurring characters.\nWhen Ellis was 21, his first novel, the controversial bestseller Less than Zero (1985), was published by Simon & Schuster. His third novel, American Psycho (1991), was his most successful. Upon the novel's release, the literary establishment widely condemned it as overly violent and misogynistic. Though many petitions to ban the book saw Ellis dropped by Simon & Schuster, the resounding controversy convinced Alfred A. Knopf to release it as a paperback later that year.\nEllis's novels have become increasingly metafictional. Lunar Park (2005), a pseudo-memoir and ghost story, received positive reviews. Imperial Bedrooms (2010), marketed as a sequel to Less than Zero, continues in this vein. The Shards (2023) is a fictionalized memoir of Ellis's final year of high school in Los Angeles in 1981. In 2026, the television series The Shards, based on his novel, premiered on FX. \nFour of Ellis...",
+                "source": "Wikipedia API",
+                "url": "https://en.wikipedia.org/?curid=181376"
+            }
+        ],
+        "retrieval_status": "success"
+    },
+    {
+        "claim_id": 34507,
+        "claim": "Sierra Morena is only English.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [
+            {
+                "page": "Cielito Lindo",
+                "text": "\"Cielito Lindo\" (roughly translated as \"Lovely Sweet One\") is a Mexican folk song or copla popularized in 1882 by Mexican author Quirino Mendoza y Cortés (c. 1862 – 1957). The song is commonly known by words from the refrain, \"Canta y no llores\", or simply as the \"Ay, Ay, Ay, Ay song\".\nCommonly played by mariachi bands, it has been recorded by many artists in the original Spanish as well as in English and other languages, including by Tito Guizar, Pedro Infante, Vicente Fernandez, Placido Domingo, Luciano Pavarotti, Eartha Kitt, The Wiggles, Menudo and Ana Gabriel. It also featured prominently in the iconic Mexican film Los tres Garcia. There is some debate as to whether the song's lyrics refer to the Sierra Morena, a mountain range in southern Spain, or the similarly named Sierra de Morones, in the Mexican state of Zacatecas. However most Mexicans believe that this is a misrepresentation of the lyrics and is intended as \"la Sierra, Morena\", \"Morena\" is a common term of endearment, and with the comma, it now means he is directly speaking to the woman in the song instead of a specific place. It has become a famous song of Mexico, especially in Mexican expatriate communities around the...",
+                "source": "Wikipedia API",
+                "url": "https://en.wikipedia.org/?curid=11094701"
+            }
+        ],
+        "retrieval_status": "success"
+    },
+    {
+        "claim_id": 207010,
+        "claim": "Punch-Drunk Love was distributed by an American television studio.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [],
+        "retrieval_status": "error",
+        "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&pageids=630721%7C51064057%7C419280&prop=extracts&explaintext=1&exchars=5000&format=json"
+    },
+    {
+        "claim_id": 137813,
+        "claim": "George III was killed by his son.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [],
+        "retrieval_status": "error",
+        "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=George+III+was+killed+by+his+son.&srlimit=3&format=json"
+    },
+    {
+        "claim_id": 7877,
+        "claim": "The ruins of the ancient Roman town of Herculaneum were teleported to a location outside Naples.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [],
+        "retrieval_status": "error",
+        "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=The+ruins+of+the+ancient+Roman+town+of+Herculaneum+were+teleported+to+a+location+outside+Naples.&srlimit=3&format=json"
+    },
+    {
+        "claim_id": 137665,
+        "claim": "Anne Boleyn was maid of honour to the Queen of Spain.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "SUPPORTED",
+        "additional_evidence": [],
+        "retrieval_status": "error",
+        "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Anne+Boleyn+was+maid+of+honour+to+the+Queen+of+Spain.&srlimit=3&format=json"
+    },
+    {
+        "claim_id": 117192,
+        "claim": "B. R. Ambedkar did not live in India.",
+        "ground_truth": "REFUTED",
+        "original_prediction": "UNCERTAIN",
+        "additional_evidence": [],
+        "retrieval_status": "error",
+        "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=B.+R.+Ambedkar+did+not+live+in+India.&srlimit=3&format=json"
+    }
+]

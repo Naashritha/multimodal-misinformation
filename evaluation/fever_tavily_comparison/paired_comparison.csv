@@ -1,0 +1,2 @@
+paired_claims,FEVER_accuracy,TAVILY_accuracy,TAVILY_minus_FEVER_accuracy,FEVER_only_correct,TAVILY_only_correct
+3,1.0,0.6667,-0.3333,1,0

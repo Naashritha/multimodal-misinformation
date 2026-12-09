@@ -1,0 +1,67 @@
+﻿claim_id,claim,ground_truth,prediction,evidence_type,confidence,evidence_relevant,explanation
+75957,Connie Nielsen is an English politician.,REFUTED,REFUTED,page_level,1.0,True,"The evidence states that Connie Nielsen is a Danish actress, which directly contradicts the claim that she is an English politician."
+181271,Sean Gunn has no experience as an actor.,REFUTED,REFUTED,page_level,1.0,True,"The retrieved evidence explicitly identifies Sean Gunn as an 'American actor', directly contradicting the claim that he has no experience as an actor."
+198067,Story of My Life was recorded by an elderly band.,REFUTED,REFUTED,page_level,0.95,True,"The evidence states that 'Story of My Life' was recorded by One Direction, which is described as an 'English Irish boy band', directly contradicting the claim that it was recorded by an elderly band."
+178210,Move (Little Mix song) was only released on an album called Nightmare Revisited.,REFUTED,REFUTED,sentence_level,1.0,True,"The evidence states that 'Move' was released as the lead single from their second studio album, Salute (2013), directly contradicting the claim that it was only released on an album called Nightmare Revisited."
+132620,"A brief civil war was put down by Otto I, Holy Roman Emperor.",SUPPORTED,SUPPORTED,sentence_level,1.0,True,Source 1 directly states that Otto I put down a brief civil war among the rebellious duchies.
+45581,Food Network is available.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"The retrieved evidence directly states that 'Food Network is available to approximately 96,931,000 pay television households ... in the United States'."
+42412,Ed Wood featured the performance of Martin Landau.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"The retrieved evidence explicitly states that the film Ed Wood features the character Bela Lugosi played by Martin Landau, thereby supporting the claim."
+16809,2006 had the last windstorm to hit Stanley Park.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"Source 1 states that the last of three major windstorms to hit Stanley Park in the past 100 years took place in 2006, which directly supports the claim."
+174987,Randall Wallace directed the 1998 American action drama The Man in the Iron Mask.,SUPPORTED,SUPPORTED,page_level,1.0,True,The retrieved evidence explicitly states that The Man in the Iron Mask (1998 American action drama film) was directed by Randall Wallace.
+53197,Eugene Ionesco wrote Exit the King.,SUPPORTED,SUPPORTED,page_level,1.0,True,"The retrieved evidence explicitly states that 'Exit the King' is an absurdist drama by Eugène Ionesco, directly supporting the claim that he wrote it."
+89796,Oscar Isaac appeared in a Star Wars movie.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,The retrieved evidence explicitly states that Oscar Isaac appeared in Star Wars : The Force Awakens as Poe Dameron.
+175865,Chris Mullin played with a team based in the United States.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"The evidence shows that Chris Mullin played in the NBA for the Golden State Warriors and the Indiana Pacers, and was also a member of the 1984 U.S. Men's Olympic Basketball team, all of which are teams based in the United States."
+168042,Larry Wilmore is an actor.,SUPPORTED,SUPPORTED,page_level,1.0,True,The retrieved evidence explicitly identifies Larry Wilmore as an actor.
+42215,Temple Grandin was directed by Mick Jackson in 2008.,REFUTED,REFUTED,page_level,1.0,True,"The evidence states that Temple Grandin is a 2010 biopic, whereas the claim asserts it was released in 2008."
+119212,Aarhus is in Denmark.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"Source 1 states that Aarhus is located in the geographical centre of Denmark, which directly supports the claim that Aarhus is in Denmark."
+33011,Charles Manson led what became known as The Brethren.,REFUTED,REFUTED,page_level,1.0,True,"The evidence states that Charles Manson led what became known as 'the Manson Family', whereas the claim asserts that he led what became known as 'The Brethren'."
+183459,King Henry III of France was assassinated by a Catholic fanatic.,SUPPORTED,UNCERTAIN,sentence_level,,,
+62633,Make It or Break It ended in the 5th season.,REFUTED,UNCERTAIN,sentence_level,,,
+18736,Lost won awards.,SUPPORTED,UNCERTAIN,sentence_level,,,
+171500,Jiang Wen is an actor.,SUPPORTED,UNCERTAIN,page_level,,,
+35914,Jennifer Lopez murdered Ben Affleck.,REFUTED,UNCERTAIN,sentence_level,,,
+99428,Anna Nicole Smith was American.,SUPPORTED,UNCERTAIN,page_level,,,
+79956,Reanimation is an album.,SUPPORTED,UNCERTAIN,sentence_level,,,
+168082,Jean-Jacques Dessalines was a cheerleader of the Pittsburgh Steelers.,REFUTED,UNCERTAIN,sentence_level,,,
+179763,Wentworth Miller made his screenwriting debut with the 2015 Stoker.,REFUTED,UNCERTAIN,sentence_level,,,
+105954,Vedam was written and directed solely by Stephen King.,REFUTED,UNCERTAIN,page_level,,,
+105896,"For two hundred and nineteen years, The Times printed in broadsheet format.",SUPPORTED,UNCERTAIN,sentence_level,,,
+139090,SummerSlam was a concert.,REFUTED,UNCERTAIN,page_level,,,
+73080,"The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.",REFUTED,UNCERTAIN,sentence_level,,,
+82973,Netflix is who Trollhunters was created for.,SUPPORTED,UNCERTAIN,page_level,,,
+29289,Pocahontas was Native American.,SUPPORTED,UNCERTAIN,sentence_level,,,
+40205,Bret Easton Ellis wrote the screenplay for a film directed by Paul Schrader.,SUPPORTED,UNCERTAIN,sentence_level,,,
+132312,"Charlotte, North Carolina was the second-largest banking center in the United States from 1995 to 2017.",SUPPORTED,UNCERTAIN,sentence_level,,,
+34507,Sierra Morena is only English.,REFUTED,UNCERTAIN,sentence_level,,,
+199414,"Mason Evans, Jr. grows up.",SUPPORTED,UNCERTAIN,sentence_level,,,
+60720,Sleipnir appears in the mythology of the Northern Germanic people.,SUPPORTED,UNCERTAIN,page_level,,,
+204342,The end of the Cretaceous is a mass extinction.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,Source 1 directly states that 'The Cretaceous ended with a large mass extinction'.
+116715,There is a spirit named Absinthe.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"The retrieved evidence explicitly states that absinthe is classified as a spirit (""absinthe is not traditionally bottled with added sugar ; it is therefore classified as a spirit"")."
+194183,Jeb Bush is former President George H. W. Bush's eldest son.,REFUTED,REFUTED,sentence_level,1.0,True,"The evidence states that Jeb Bush is the second son of former President George H. W. Bush, which contradicts the claim that he is the eldest son."
+226092,The setting of Bongwater is Oregon.,SUPPORTED,SUPPORTED,sentence_level,1.0,True,"The evidence explicitly states that the film is set in Portland, Oregon, which directly supports the claim that the setting of Bongwater is Oregon."
+172508,"Entourage (film) was released on June 3rd, 2015.",SUPPORTED,SUPPORTED,sentence_level,1.0,True,"Source 1 directly states that the film was released on June 3, 2015, which matches the claim."
+113127,The Quiet stars Camilla Belle and Donald Trump.,REFUTED,REFUTED,page_level,1.0,True,"The evidence states that the film 'The Quiet' stars Camilla Belle and Elisha Cuthbert, not Donald Trump."
+83425,Battle of the Bastards is not a television episode.,REFUTED,REFUTED,sentence_level,1.0,True,"The evidence explicitly refers to 'Battle of the Bastards' as an 'episode' ('one of the series ' best episodes', 'beginning of the episode', 'for the episode'), directly contradicting the claim that it is not a television episode."
+132524,The White House Press Secretary is a low-ranking official.,REFUTED,REFUTED,page_level,1.0,True,"The claim states that the White House Press Secretary is a low-ranking official, whereas the evidence explicitly describes the White House Press Secretary as a 'senior White House official'."
+204444,Brad Wilk died before being a drummer for Greta.,REFUTED,REFUTED,sentence_level,1.0,True,"The evidence states that 'Wilk started his career as a drummer for Greta in 1990', which contradicts the claim that he died before being a drummer for Greta."
+143301,Ian Gillan is a dog.,REFUTED,REFUTED,sentence_level,0.99,True,"The retrieved evidence establishes that Ian Gillan is a human singer, lyricist, and musician (frontman for bands such as Deep Purple and Black Sabbath, and vocalist for Jesus Christ Superstar), which directly contradicts the claim that he is a dog."
+207010,Punch-Drunk Love was distributed by an American television studio.,REFUTED,UNCERTAIN,sentence_level,0.9,True,"The evidence states that the film 'Punch-Drunk_Love' was distributed by Columbia Pictures, but the supplied text does not provide information about whether Columbia Pictures is an American television studio."
+91371,Gamal Abdel Nasser's funeral was in the capital of Ethiopia.,REFUTED,REFUTED,sentence_level,1.0,True,"The evidence states that Gamal Abdel Nasser's funeral took place in Cairo, which contradicts the claim that it was in the capital of Ethiopia."
+49839,Dakota Fanning is not American.,REFUTED,REFUTED,page_level,1.0,True,"The evidence states that Dakota Fanning 'is an American actress and model,' which directly contradicts the claim that she is not American."
+93018,Match Point was an unproduced screenplay by Woody Allen.,REFUTED,REFUTED,sentence_level,1.0,True,"The claim states that Match Point was an unproduced screenplay, but the evidence explicitly states that 'It was produced and filmed in London', directly contradicting the claim."
+201602,A thunderstorm produces nothing.,REFUTED,REFUTED,sentence_level,1.0,True,"The claim states that a thunderstorm produces nothing, but the evidence explicitly states that stronger thunderstorm cells are capable of producing tornadoes and waterspouts, which directly contradicts the claim."
+136865,Due Date is a horse.,REFUTED,REFUTED,page_level,1.0,True,"The evidence states that Due Date is a 2010 American comedy film, which directly contradicts the claim that it is a horse."
+134438,Psych (season 2) aired on the USA Network originally.,SUPPORTED,UNCERTAIN,page_level,,,
+137813,George III was killed by his son.,REFUTED,UNCERTAIN,sentence_level,,,
+7877,The ruins of the ancient Roman town of Herculaneum were teleported to a location outside Naples.,REFUTED,UNCERTAIN,sentence_level,,,
+135951,Francis I of France was only referred to as Good King Frank.,REFUTED,UNCERTAIN,sentence_level,,,
+197340,Luke Cage was featured as the title character of a creative work.,SUPPORTED,UNCERTAIN,sentence_level,,,
+64457,Highway to Heaven is a television series.,SUPPORTED,UNCERTAIN,page_level,,,
+137665,Anne Boleyn was maid of honour to the Queen of Spain.,REFUTED,UNCERTAIN,sentence_level,,,
+32490,The Burj Khalifa is a tall building with multiple floors.,SUPPORTED,UNCERTAIN,page_level,,,
+131163,Cambridgeshire's county council is a council.,SUPPORTED,UNCERTAIN,sentence_level,,,
+41786,Jack Falahee is an actor.,SUPPORTED,UNCERTAIN,sentence_level,,,
+42619,Johnny Van Zant still performs with Lynyrd Skynyrd as the lead vocalist.,SUPPORTED,UNCERTAIN,sentence_level,,,
+20060,NRG Recording Studios isn't a recording facility.,REFUTED,UNCERTAIN,page_level,,,
+19902,One of the newest Netflix TV series's is GLOW.,SUPPORTED,UNCERTAIN,page_level,,,
+117192,B. R. Ambedkar did not live in India.,REFUTED,UNCERTAIN,sentence_level,,,

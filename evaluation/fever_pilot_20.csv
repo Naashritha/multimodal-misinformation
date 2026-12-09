@@ -1,0 +1,21 @@
+id,claim,label,ground_truth
+92644,The KGB was governed by military laws and regulations.,SUPPORTS,SUPPORTED
+188638,Foot Locker operates in 28 different languages.,NOT ENOUGH INFO,UNCERTAIN
+156246,Edmund H. North was a songwriter.,NOT ENOUGH INFO,UNCERTAIN
+161906,Alan Shepard served in the US Navy.,SUPPORTS,SUPPORTED
+2466,Cheese in the Trap (TV series) stars Batman.,REFUTES,REFUTED
+103758,Dulquer Salmaan received a Filmfare Award nomination for Best Actor.,SUPPORTS,SUPPORTED
+181197,Southpaw was the fighting style Mike Tyson used.,REFUTES,REFUTED
+90158,Ed Wood is about the eponymous actor.,SUPPORTS,SUPPORTED
+9692,Kaya Scodelario was nominated for two BAFTAs.,NOT ENOUGH INFO,UNCERTAIN
+228339,Island Records is a film school.,NOT ENOUGH INFO,UNCERTAIN
+17274,The Catcher in the Rye is a bar.,REFUTES,REFUTED
+16880,The Romani people have migrated.,SUPPORTS,SUPPORTED
+87570,Elizabeth of York was the mother of Richard III.,REFUTES,REFUTED
+20752,Duane Chapman is Catholic.,NOT ENOUGH INFO,UNCERTAIN
+99302,Yves Saint Laurent the fashion house was founded in 1961.,SUPPORTS,SUPPORTED
+131105,DodgeBall: A True Underdog Story was written and directed solely by Rob Lowe.,REFUTES,REFUTED
+211294,The Closer's final season was its ninth season.,REFUTES,REFUTED
+5833,The 100 is a TV series following a group of swans.,REFUTES,REFUTED
+198562,Catherine Hardwicke is Texan.,NOT ENOUGH INFO,UNCERTAIN
+140522,The Armenian Genocide was an extermination.,SUPPORTS,SUPPORTED

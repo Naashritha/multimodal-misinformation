@@ -1,0 +1,145 @@
+{
+  "api_status": {
+    "total_claims": 66,
+    "successful": 66,
+    "failed": 0
+  },
+  "overall": {
+    "successful_claims": 66,
+    "correct_predictions": 56,
+    "incorrect_predictions": 10,
+    "accuracy": 0.8485,
+    "macro_precision_two_classes": 0.9853,
+    "macro_recall_two_classes": 0.8447,
+    "macro_f1_two_classes": 0.9035,
+    "class_metrics": {
+      "SUPPORTED": {
+        "precision": 0.9706,
+        "recall": 0.9706,
+        "f1": 0.9706,
+        "support": 34
+      },
+      "REFUTED": {
+        "precision": 1.0,
+        "recall": 0.7188,
+        "f1": 0.8364,
+        "support": 32
+      }
+    },
+    "uncertain_predictions": 9,
+    "confusion_matrix_labels": [
+      "SUPPORTED",
+      "REFUTED",
+      "UNCERTAIN"
+    ],
+    "confusion_matrix": [
+      [
+        33,
+        0,
+        1
+      ],
+      [
+        1,
+        23,
+        8
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "sentence_level": {
+    "successful_claims": 43,
+    "correct_predictions": 33,
+    "incorrect_predictions": 10,
+    "accuracy": 0.7674,
+    "macro_precision_two_classes": 0.9783,
+    "macro_recall_two_classes": 0.7533,
+    "macro_f1_two_classes": 0.8331,
+    "class_metrics": {
+      "SUPPORTED": {
+        "precision": 0.9565,
+        "recall": 0.9565,
+        "f1": 0.9565,
+        "support": 23
+      },
+      "REFUTED": {
+        "precision": 1.0,
+        "recall": 0.55,
+        "f1": 0.7097,
+        "support": 20
+      }
+    },
+    "uncertain_predictions": 9,
+    "confusion_matrix_labels": [
+      "SUPPORTED",
+      "REFUTED",
+      "UNCERTAIN"
+    ],
+    "confusion_matrix": [
+      [
+        22,
+        0,
+        1
+      ],
+      [
+        1,
+        11,
+        8
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "page_level": {
+    "successful_claims": 23,
+    "correct_predictions": 23,
+    "incorrect_predictions": 0,
+    "accuracy": 1.0,
+    "macro_precision_two_classes": 1.0,
+    "macro_recall_two_classes": 1.0,
+    "macro_f1_two_classes": 1.0,
+    "class_metrics": {
+      "SUPPORTED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      "REFUTED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      }
+    },
+    "uncertain_predictions": 0,
+    "confusion_matrix_labels": [
+      "SUPPORTED",
+      "REFUTED",
+      "UNCERTAIN"
+    ],
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

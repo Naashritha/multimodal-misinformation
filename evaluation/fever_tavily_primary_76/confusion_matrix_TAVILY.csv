@@ -1,0 +1,4 @@
+,predicted_SUPPORTED,predicted_REFUTED,predicted_UNCERTAIN
+actual_SUPPORTED,22,0,1
+actual_REFUTED,0,16,4
+actual_UNCERTAIN,17,8,8

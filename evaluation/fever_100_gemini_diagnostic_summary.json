@@ -1,0 +1,94 @@
+{
+  "overall": {
+    "number_of_successful_claims": 33,
+    "accuracy": 0.9697,
+    "macro_precision": 0.6667,
+    "macro_recall": 0.6481,
+    "macro_f1": 0.6571,
+    "weighted_precision": 1.0,
+    "weighted_recall": 0.9697,
+    "weighted_f1": 0.9844,
+    "selective_accuracy": 1.0,
+    "coverage": 0.9697,
+    "confusion_matrix": [
+      [
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "sentence_level": {
+    "number_of_successful_claims": 20,
+    "accuracy": 0.95,
+    "macro_precision": 0.6667,
+    "macro_recall": 0.6296,
+    "macro_f1": 0.6471,
+    "weighted_precision": 1.0,
+    "weighted_recall": 0.95,
+    "weighted_f1": 0.9735,
+    "selective_accuracy": 1.0,
+    "coverage": 0.95,
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "page_level": {
+    "number_of_successful_claims": 13,
+    "accuracy": 1.0,
+    "macro_precision": 0.6667,
+    "macro_recall": 0.6667,
+    "macro_f1": 0.6667,
+    "weighted_precision": 1.0,
+    "weighted_recall": 1.0,
+    "weighted_f1": 1.0,
+    "selective_accuracy": 1.0,
+    "coverage": 1.0,
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "api_status": {
+    "total_claims": 66,
+    "successful": 33,
+    "failed": 33
+  }
+}

@@ -1,0 +1,1475 @@
+[
+    {
+        "claim_id": 175455,
+        "claim": "Death Note is a Japanese television series that draws its title from the manga series of the same name.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 75957,
+        "claim": "Connie Nielsen is an English politician.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 157646,
+        "claim": "Diana, Princess of Wales's father inherited the title of professor emeritus.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 181271,
+        "claim": "Sean Gunn has no experience as an actor.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 198067,
+        "claim": "Story of My Life was recorded by an elderly band.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 178210,
+        "claim": "Move (Little Mix song) was only released on an album called Nightmare Revisited.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 206552,
+                "sentences": [
+                    {
+                        "page": "Move_-LRB-Little_Mix_song-RRB-",
+                        "sentence_id": 1,
+                        "text": "It was released as the lead single from their second studio album , Salute -LRB- 2013 -RRB- .\tSalute\tSalute (Little Mix album)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 132620,
+        "claim": "A brief civil war was put down by Otto I, Holy Roman Emperor.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 155054,
+                "sentences": [
+                    {
+                        "page": "Otto_I,_Holy_Roman_Emperor",
+                        "sentence_id": 11,
+                        "text": "After putting down a brief civil war among the rebellious duchies , Otto defeated the Magyars at the Battle of Lechfeld in 955 , thus ending the Hungarian invasions of Western Europe .\tMagyars\tMagyars\tBattle of Lechfeld\tBattle of Lechfeld (955)\tHungarian invasions of Western Europe\tHungarian invasions of Europe"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 193396,
+        "claim": "The Eighth Doctor is a superhero.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 45581,
+        "claim": "Food Network is available.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 138155,
+                "sentences": [
+                    {
+                        "page": "Food_Network",
+                        "sentence_id": 8,
+                        "text": "As of February 2015 , Food Network is available to approximately 96,931,000 pay television households -LRB- 83.3 % of households with television -RRB- in the United States .\tUnited States\tUnited States"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 138156,
+                "sentences": [
+                    {
+                        "page": "Food_Network",
+                        "sentence_id": 8,
+                        "text": "As of February 2015 , Food Network is available to approximately 96,931,000 pay television households -LRB- 83.3 % of households with television -RRB- in the United States .\tUnited States\tUnited States"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 310250,
+                "sentences": [
+                    {
+                        "page": "Food_Network",
+                        "sentence_id": 8,
+                        "text": "As of February 2015 , Food Network is available to approximately 96,931,000 pay television households -LRB- 83.3 % of households with television -RRB- in the United States .\tUnited States\tUnited States"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 42412,
+        "claim": "Ed Wood featured the performance of Martin Landau.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 126611,
+                "sentences": [
+                    {
+                        "page": "Ed_Wood_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "The film concerns the period in Wood 's life when he made his best-known films as well as his relationship with actor Bela Lugosi , played by Martin Landau .\tMartin Landau\tMartin Landau\tperiod\tperiod piece\tBela Lugosi\tBela Lugosi"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 128020,
+                "sentences": [
+                    {
+                        "page": "Ed_Wood_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "The film concerns the period in Wood 's life when he made his best-known films as well as his relationship with actor Bela Lugosi , played by Martin Landau .\tMartin Landau\tMartin Landau\tperiod\tperiod piece\tBela Lugosi\tBela Lugosi"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 130071,
+                "sentences": [
+                    {
+                        "page": "Ed_Wood_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "The film concerns the period in Wood 's life when he made his best-known films as well as his relationship with actor Bela Lugosi , played by Martin Landau .\tMartin Landau\tMartin Landau\tperiod\tperiod piece\tBela Lugosi\tBela Lugosi"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 308939,
+                "sentences": [
+                    {
+                        "page": "Ed_Wood_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "The film concerns the period in Wood 's life when he made his best-known films as well as his relationship with actor Bela Lugosi , played by Martin Landau .\tMartin Landau\tMartin Landau\tperiod\tperiod piece\tBela Lugosi\tBela Lugosi"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 310593,
+                "sentences": [
+                    {
+                        "page": "Ed_Wood_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "The film concerns the period in Wood 's life when he made his best-known films as well as his relationship with actor Bela Lugosi , played by Martin Landau .\tMartin Landau\tMartin Landau\tperiod\tperiod piece\tBela Lugosi\tBela Lugosi"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 16809,
+        "claim": "2006 had the last windstorm to hit Stanley Park.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 32229,
+                "sentences": [
+                    {
+                        "page": "Stanley_Park",
+                        "sentence_id": 16,
+                        "text": "Thousands of trees were lost -LRB- and many replanted -RRB- after three major windstorms that took place in the past 100 years , the last in 2006 ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 174987,
+        "claim": "Randall Wallace directed the 1998 American action drama The Man in the Iron Mask.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 34540,
+        "claim": "James VI and I began the British colonization of Africa.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 53197,
+        "claim": "Eugene Ionesco wrote Exit the King.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 66078,
+        "claim": "Pharrell Williams was in a band with Taylor Swift.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 89796,
+        "claim": "Oscar Isaac appeared in a Star Wars movie.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 107105,
+                "sentences": [
+                    {
+                        "page": "Oscar_Isaac",
+                        "sentence_id": 7,
+                        "text": "He appeared in Star Wars : The Force Awakens -LRB- 2015 -RRB- , as X-wing pilot Poe Dameron , and in X-Men : Apocalypse -LRB- 2016 -RRB- , as the titular mutant supervillain Apocalypse .\tX-wing\tX-wing\tPoe Dameron\tPoe Dameron\tApocalypse\tApocalypse (comics)"
+                    },
+                    {
+                        "page": "Poe_Dameron",
+                        "sentence_id": 1,
+                        "text": "Introduced in the 2015 film Star Wars : The Force Awakens , he is portrayed by Oscar Isaac .\tStar Wars\tStar Wars\tThe Force Awakens\tStar Wars: The Force Awakens\tOscar Isaac\tOscar Isaac"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 220281,
+        "claim": "Bullitt is an English drama and thriller from 1968.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 197657,
+        "claim": "The University of Leicester discovered and identified the remains of a princess.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 175865,
+        "claim": "Chris Mullin played with a team based in the United States.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 203634,
+                "sentences": [
+                    {
+                        "page": "Chris_Mullin_-LRB-basketball-RRB-",
+                        "sentence_id": 5,
+                        "text": "Mullin played shooting guard and small forward in the NBA from 1985 to 2001 .\t1985\t1985 NCAA Men's Basketball All-Americans\tshooting guard\tshooting guard\tsmall forward\tsmall forward\tNBA\tNational Basketball Association"
+                    },
+                    {
+                        "page": "Chris_Mullin_-LRB-basketball-RRB-",
+                        "sentence_id": 6,
+                        "text": "During his playing time at St. John 's University , he was named Big East Player of the Year three times and was a member of the 1984 U.S. Men 's Olympic Basketball team , Mullin was chosen as the seventh pick by the Golden State Warriors in the first round of the 1985 NBA draft .\tGolden State Warriors\tGolden State Warriors\t1985\t1985 NCAA Men's Basketball All-Americans\t1984\t1984 NCAA Men's Basketball All-Americans\tBig East Player of the Year\tBig East Conference Men's Basketball Player of the Year\tNBA\tNational Basketball Association\t1985 NBA draft\t1985 NBA draft"
+                    },
+                    {
+                        "page": "Chris_Mullin_-LRB-basketball-RRB-",
+                        "sentence_id": 11,
+                        "text": "Thereafter , Mullin played with the Indiana Pacers from 1997 until the 1999 -- 2000 season .\tIndiana Pacers\tIndiana Pacers"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 168042,
+        "claim": "Larry Wilmore is an actor.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 42215,
+        "claim": "Temple Grandin was directed by Mick Jackson in 2008.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 173672,
+        "claim": "Moesia included Bulgarian Dobrudja.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 119212,
+        "claim": "Aarhus is in Denmark.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 139977,
+                "sentences": [
+                    {
+                        "page": "Aarhus",
+                        "sentence_id": 1,
+                        "text": "It is located on the east coast of the Jutland peninsula , in the geographical centre of Denmark , 187 km northwest of Copenhagen and 289 km north of Hamburg , Germany .\tDenmark\tDenmark\tJutland\tJutland\tCopenhagen\tCopenhagen\tHamburg\tHamburg\tGermany\tGermany"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 33011,
+        "claim": "Charles Manson led what became known as The Brethren.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 185787,
+        "claim": "The latest ceremony of the Logie Awards was broadcast live on the American Nine Network.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 183459,
+        "claim": "King Henry III of France was assassinated by a Catholic fanatic.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 213535,
+                "sentences": [
+                    {
+                        "page": "Henry_III_of_France",
+                        "sentence_id": 23,
+                        "text": "In 1589 , Jacques Clément , a Catholic fanatic , murdered Henry III , who was succeeded by the King of Navarre who , as Henry IV , would assume the throne of France after converting to Catholicism , and become the first French king of the House of Bourbon .\tHenry IV\tHenry IV of France\tFrance\tKingdom of France\tJacques Clément\tJacques Clément\tHouse of Bourbon\tHouse of Bourbon"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 62633,
+        "claim": "Make It or Break It ended in the 5th season.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 79062,
+                "sentences": [
+                    {
+                        "page": "Make_It_or_Break_It",
+                        "sentence_id": 8,
+                        "text": "It was announced on April 26 , 2012 , that the series had ended and the third season would be the final season ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 199429,
+        "claim": "Filming for Boyhood took place between 2002 and 2013.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 18736,
+        "claim": "Lost won awards.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 34358,
+                "sentences": [
+                    {
+                        "page": "Lost_-LRB-TV_series-RRB-",
+                        "sentence_id": 16,
+                        "text": "Lost was the recipient of hundreds of industry award nominations throughout its run and won numerous of these awards , including the Emmy Award for Outstanding Drama Series in 2005 , Best American Import at the British Academy Television Awards in 2005 , the Golden Globe Award for Best Drama in 2006 , and a Screen Actors Guild Award for Outstanding Ensemble in a Drama Series .\thundreds of industry award nominations\tList of awards and nominations received by Lost\tEmmy Award\t57th Primetime Emmy Awards\tOutstanding Drama Series\tPrimetime Emmy Award for Outstanding Drama Series\tBritish Academy Television Awards\tBritish Academy Television Awards\tGolden Globe Award\tGolden Globe Award\tBest Drama\tGolden Globe Award for Best Television Series - Drama\tScreen Actors Guild Award\tScreen Actors Guild Award"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 22003,
+        "claim": "The Maltese language is an official language of the European Union.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 171500,
+        "claim": "Jiang Wen is an actor.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 35914,
+        "claim": "Jennifer Lopez murdered Ben Affleck.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 52094,
+                "sentences": [
+                    {
+                        "page": "Jennifer_Lopez",
+                        "sentence_id": 10,
+                        "text": "Following her second divorce , Lopez had a high-profile relationship with Ben Affleck , which strongly influenced her third studio album , This Is Me ... Then -LRB- 2002 -RRB- , while also overshadowing the release of Gigli -LRB- 2003 -RRB- , a critical and commercial failure .\tBen Affleck\tBen Affleck\tGigli\tGigli"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 144067,
+        "claim": "John Goodman starred in a movie.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 99428,
+        "claim": "Anna Nicole Smith was American.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 191436,
+        "claim": "Keith Urban is the child of Keith Urban Sr.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 79956,
+        "claim": "Reanimation is an album.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 96915,
+                "sentences": [
+                    {
+                        "page": "Reanimation_-LRB-Linkin_Park_album-RRB-",
+                        "sentence_id": 1,
+                        "text": "Recorded during the Hybrid Theory tour in 2001 , it features remixes of songs from Hybrid Theory , including the album 's bonus tracks .\tHybrid Theory\tHybrid Theory"
+                    },
+                    {
+                        "page": "Reanimation_-LRB-Linkin_Park_album-RRB-",
+                        "sentence_id": 2,
+                        "text": "The remix album was produced by Mike Shinoda and mixed by Mark `` Spike '' Stent .\tMike Shinoda\tMike Shinoda\tremix album\tremix album\tremix\tremix"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 168082,
+        "claim": "Jean-Jacques Dessalines was a cheerleader of the Pittsburgh Steelers.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 193532,
+                "sentences": [
+                    {
+                        "page": "Pittsburgh_Steelers",
+                        "sentence_id": 13,
+                        "text": "The Steelers were founded as the Pittsburgh Pirates on July 8 , 1933 , by Art Rooney , taking its original name from the baseball team of the same name , as was common practice for NFL teams at the time .\t1933\t1933 Pittsburgh Pirates (NFL) season\tArt Rooney\tArt Rooney\tbaseball team of the same name\tPittsburgh Pirates"
+                    },
+                    {
+                        "page": "Jean-Jacques_Dessalines",
+                        "sentence_id": 14,
+                        "text": "In September 1804 , he proclaimed himself emperor and ruled in that capacity until being assassinated in 1806 ."
+                    },
+                    {
+                        "page": "Pittsburgh_Steelers",
+                        "sentence_id": 13,
+                        "text": "The Steelers were founded as the Pittsburgh Pirates on July 8 , 1933 , by Art Rooney , taking its original name from the baseball team of the same name , as was common practice for NFL teams at the time .\t1933\t1933 Pittsburgh Pirates (NFL) season\tArt Rooney\tArt Rooney\tbaseball team of the same name\tPittsburgh Pirates"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 179763,
+        "claim": "Wentworth Miller made his screenwriting debut with the 2015 Stoker.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 208643,
+                "sentences": [
+                    {
+                        "page": "Wentworth_Miller",
+                        "sentence_id": 2,
+                        "text": "He made his screenwriting debut with the 2013 thriller film Stoker .\tStoker\tStoker (film)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 105954,
+        "claim": "Vedam was written and directed solely by Stephen King.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 105896,
+        "claim": "For two hundred and nineteen years, The Times printed in broadsheet format.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 281225,
+                "sentences": [
+                    {
+                        "page": "The_Times",
+                        "sentence_id": 21,
+                        "text": "The Times was printed in broadsheet format for 219 years , but switched to compact size in 2004 in an attempt to appeal more to younger readers and commuters using public transport .\tbroadsheet\tbroadsheet\tcompact\tcompact (newspaper)"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 281227,
+                "sentences": [
+                    {
+                        "page": "The_Times",
+                        "sentence_id": 21,
+                        "text": "The Times was printed in broadsheet format for 219 years , but switched to compact size in 2004 in an attempt to appeal more to younger readers and commuters using public transport .\tbroadsheet\tbroadsheet\tcompact\tcompact (newspaper)"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 327826,
+                "sentences": [
+                    {
+                        "page": "The_Times",
+                        "sentence_id": 21,
+                        "text": "The Times was printed in broadsheet format for 219 years , but switched to compact size in 2004 in an attempt to appeal more to younger readers and commuters using public transport .\tbroadsheet\tbroadsheet\tcompact\tcompact (newspaper)"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 327830,
+                "sentences": [
+                    {
+                        "page": "The_Times",
+                        "sentence_id": 21,
+                        "text": "The Times was printed in broadsheet format for 219 years , but switched to compact size in 2004 in an attempt to appeal more to younger readers and commuters using public transport .\tbroadsheet\tbroadsheet\tcompact\tcompact (newspaper)"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 328853,
+                "sentences": [
+                    {
+                        "page": "The_Times",
+                        "sentence_id": 21,
+                        "text": "The Times was printed in broadsheet format for 219 years , but switched to compact size in 2004 in an attempt to appeal more to younger readers and commuters using public transport .\tbroadsheet\tbroadsheet\tcompact\tcompact (newspaper)"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 328854,
+                "sentences": [
+                    {
+                        "page": "The_Times",
+                        "sentence_id": 21,
+                        "text": "The Times was printed in broadsheet format for 219 years , but switched to compact size in 2004 in an attempt to appeal more to younger readers and commuters using public transport .\tbroadsheet\tbroadsheet\tcompact\tcompact (newspaper)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 139090,
+        "claim": "SummerSlam was a concert.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 73080,
+        "claim": "The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 89836,
+                "sentences": [
+                    {
+                        "page": "Bloods",
+                        "sentence_id": 1,
+                        "text": "The gang is widely known for its rivalry with the Crips .\tCrips\tCrips\tgang\tgang"
+                    },
+                    {
+                        "page": "Crips",
+                        "sentence_id": 4,
+                        "text": "They were founded in Los Angeles , California in 1969 mainly by Raymond Washington and Stanley Williams .\tRaymond Washington\tRaymond Washington\tStanley Williams\tStanley Williams"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 82973,
+        "claim": "Netflix is who Trollhunters was created for.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 168938,
+        "claim": "The Boeing 767 is an airliner first made in 1986.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 29289,
+        "claim": "Pocahontas was Native American.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 45666,
+                "sentences": [
+                    {
+                        "page": "Pocahontas",
+                        "sentence_id": 1,
+                        "text": "Pocahontas was the daughter of Powhatan , the paramount chief of a network of tributary tribal nations in the Tsenacommacah , encompassing the Tidewater region of Virginia .\tVirginia\tVirginia\tPowhatan\tPowhatan (Native American leader)\tparamount chief\tparamount chief\tTsenacommacah\tTsenacommacah\tTidewater region\tTidewater region"
+                    },
+                    {
+                        "page": "Paramount_chief",
+                        "sentence_id": 2,
+                        "text": "Paramount chiefs were identified by English-speakers as existing in Native American confederacies and regional chiefdoms , such as the Powhatan Confederacy and Piscataway Native Americans encountered by English colonists in the Chesapeake Bay area of North America .\tchiefdoms\tchiefdoms\tPowhatan Confederacy\tPowhatan Confederacy\tPiscataway\tPiscataway (tribe)\tNative Americans\tIndigenous peoples of the Americas\tEnglish\tEngland\tcolonists\tcolonists\tChesapeake Bay\tChesapeake Bay"
+                    },
+                    {
+                        "page": "Pocahontas",
+                        "sentence_id": 9,
+                        "text": "In April 1614 , she married tobacco planter John Rolfe , and in January 1615 , bore their son , Thomas Rolfe .\tJohn Rolfe\tJohn Rolfe\tThomas Rolfe\tThomas Rolfe"
+                    },
+                    {
+                        "page": "John_Rolfe",
+                        "sentence_id": 1,
+                        "text": "He is credited with the first successful cultivation of tobacco as an export crop in the Colony of Virginia and is known as the husband of Pocahontas , daughter of the chief of the Powhatan .\tPocahontas\tPocahontas\tVirginia\tColony of Virginia\tColony of Virginia\tColony of Virginia\ttobacco \ttobacco \tPowhatan\tPowhatan"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 40205,
+        "claim": "Bret Easton Ellis wrote the screenplay for a film directed by Paul Schrader.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 56550,
+                "sentences": [
+                    {
+                        "page": "Bret_Easton_Ellis",
+                        "sentence_id": 20,
+                        "text": "Ellis also wrote the screenplay for the critically derided 2013 film The Canyons , an original work .\tThe Canyons\tThe Canyons (film)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 127628,
+        "claim": "Pakistan is a federal parliamentary republic in South Asia.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 132312,
+        "claim": "Charlotte, North Carolina was the second-largest banking center in the United States from 1995 to 2017.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 154723,
+                "sentences": [
+                    {
+                        "page": "Charlotte,_North_Carolina",
+                        "sentence_id": 10,
+                        "text": "Charlotte is home to the corporate headquarters of Bank of America and the east coast operations of Wells Fargo , which along with other financial institutions made it the second-largest banking center in the United States from 1995 to 2017 and the third-largest from 2017 to present .\tBank of America\tBank of America\teast coast\tEast Coast of the United States\tWells Fargo\tWells Fargo"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 34507,
+        "claim": "Sierra Morena is only English.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 50692,
+                "sentences": [
+                    {
+                        "page": "Sierra_Morena",
+                        "sentence_id": 1,
+                        "text": "It stretches for 450 kilometres from east to west across the south of the Iberian Peninsula , forming the southern border of the Meseta Central plateau and providing the watershed between the valleys of the Guadiana to the north and the west , and the Guadalquivir to the south .\tIberian Peninsula\tIberian Peninsula\tMeseta Central\tMeseta Central\twatershed\twater divide\tGuadiana\tGuadiana\tGuadalquivir\tGuadalquivir"
+                    },
+                    {
+                        "page": "Iberian_Peninsula",
+                        "sentence_id": 1,
+                        "text": "The peninsula is principally divided between Portugal and Spain , comprising most of their territory .\tpeninsula\tpeninsula\tPortugal\tPortugal\tSpain\tSpain"
+                    },
+                    {
+                        "page": "Sierra_Morena",
+                        "sentence_id": 4,
+                        "text": "Its highest summit is 1,332 m high Bañuela .\tBañuela\tBañuela"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 199414,
+        "claim": "Mason Evans, Jr. grows up.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 234497,
+                "sentences": [
+                    {
+                        "page": "Boyhood_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "Filmed from 2002 to 2013 , Boyhood depicts the childhood and adolescence of Mason Evans , Jr. -LRB- Coltrane -RRB- from ages six to eighteen as he grows up in Texas with divorced parents -LRB- Arquette and Hawke -RRB- .\tTexas\tTexas"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 60720,
+        "claim": "Sleipnir appears in the mythology of the Northern Germanic people.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 204342,
+        "claim": "The end of the Cretaceous is a mass extinction.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 241267,
+                "sentences": [
+                    {
+                        "page": "Cretaceous",
+                        "sentence_id": 8,
+                        "text": "The Cretaceous ended with a large mass extinction , the Cretaceous -- Paleogene extinction event , in which many groups , including non-avian dinosaurs , pterosaurs and large marine reptiles died out .\tPaleogene\tPaleogene\tmass extinction\tmass extinction"
+                    },
+                    {
+                        "page": "Cretaceous",
+                        "sentence_id": 9,
+                        "text": "The end of the Cretaceous is defined by the abrupt Cretaceous -- Paleogene boundary -LRB- K -- Pg boundary -RRB- , a geologic signature associated with the mass extinction which lies between the Mesozoic and Cenozoic eras .\tPaleogene\tPaleogene\tmass extinction\tmass extinction\tCenozoic\tCenozoic\teras\tera (geology)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 116715,
+        "claim": "There is a spirit named Absinthe.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 33535,
+                "sentences": [
+                    {
+                        "page": "Absinthe",
+                        "sentence_id": 1,
+                        "text": "It is an anise-flavoured spirit derived from botanicals , including the flowers and leaves of Artemisia absinthium -LRB- `` grand wormwood '' -RRB- , together with green anise , sweet fennel , and other medicinal and culinary herbs .\tanise\tanise\tspirit\tDistilled beverage\tArtemisia absinthium\tArtemisia absinthium\tgreen anise\tgreen anise\tfennel\tfennel"
+                    },
+                    {
+                        "page": "Absinthe",
+                        "sentence_id": 4,
+                        "text": "Although it is sometimes mistakenly referred to as a liqueur , absinthe is not traditionally bottled with added sugar ; it is therefore classified as a spirit .\tspirit\tDistilled beverage\tliqueur\tliqueur"
+                    },
+                    {
+                        "page": "Absinthe",
+                        "sentence_id": 15,
+                        "text": "The chemical compound thujone , although present in the spirit in only trace amounts , was blamed for its alleged harmful effects .\tspirit\tDistilled beverage\tthujone\tthujone"
+                    },
+                    {
+                        "page": "Absinthe",
+                        "sentence_id": 17,
+                        "text": "Although absinthe was vilified , it has not been demonstrated to be any more dangerous than ordinary spirits ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 194183,
+        "claim": "Jeb Bush is former President George H. W. Bush's eldest son.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 227411,
+                "sentences": [
+                    {
+                        "page": "Jeb_Bush",
+                        "sentence_id": 3,
+                        "text": "Bush , who grew up in Houston , is the second son of former President George H. W. Bush and former First Lady Barbara Bush , and a younger brother of former President George W. Bush .\tGeorge H. W. Bush\tGeorge H. W. Bush\tGeorge W. Bush\tGeorge W. Bush\tHouston\tHouston\tPresident\tPresident of the United States\tFirst Lady\tFirst Lady\tBarbara Bush\tBarbara Bush"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 226092,
+        "claim": "The setting of Bongwater is Oregon.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 269544,
+                "sentences": [
+                    {
+                        "page": "Bongwater_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "Based on the 1995 book of the same name by Michael Hornburg , the film is set in Portland , Oregon , and follows an aspiring artist and marijuana dealer and his relationship with a tempestuous woman he meets through a client .\tMichael Hornburg\tMichael Hornburg\t1995 book of the same name\tBongwater (novel)\tPortland\tPortland, Oregon\tOregon\tOregon\tmarijuana\tmarijuana"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 183484,
+        "claim": "Estelle Getty was a Christian.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 172508,
+        "claim": "Entourage (film) was released on June 3rd, 2015.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 199108,
+                "sentences": [
+                    {
+                        "page": "Entourage_-LRB-film-RRB-",
+                        "sentence_id": 3,
+                        "text": "The film was released on June 3 , 2015 , received generally negative reviews and grossed over $ 49 million ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 113127,
+        "claim": "The Quiet stars Camilla Belle and Donald Trump.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 83425,
+        "claim": "Battle of the Bastards is not a television episode.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 100483,
+                "sentences": [
+                    {
+                        "page": "Battle_of_the_Bastards",
+                        "sentence_id": 12,
+                        "text": "`` Battle of the Bastards '' was praised as one of the series ' best episodes , with several reviewers hailing it as a `` masterpiece '' ."
+                    },
+                    {
+                        "page": "Battle_of_the_Bastards",
+                        "sentence_id": 13,
+                        "text": "Critics described the battle in the North as `` terrifying , gripping and exhilarating '' and Daenerys 's reunion with her dragons at the beginning of the episode as `` thrilling '' .\tthe North\tWorld of A Song of Ice and Fire#The North"
+                    },
+                    {
+                        "page": "Battle_of_the_Bastards",
+                        "sentence_id": 16,
+                        "text": "It earned Game of Thrones several Primetime Emmy Awards -LRB- including Outstanding Directing and Outstanding Writing -RRB- , and was Harington 's choice to support his nomination for the Outstanding Supporting Actor ; Sapochnik also won the Directors Guild of America Award for Outstanding Directing in a Drama Series for the episode .\tGame of Thrones\tGame of Thrones\tPrimetime Emmy Awards\t68th Primetime Emmy Awards\tOutstanding Directing\tPrimetime Emmy Award for Outstanding Directing for a Drama Series\tOutstanding Writing\tPrimetime Emmy Award for Outstanding Writing for a Drama Series\tOutstanding Supporting Actor\tPrimetime Emmy Award for Outstanding Supporting Actor in a Drama Series\tDirectors Guild of America Award for Outstanding Directing in a Drama Series\tDirectors Guild of America Award for Outstanding Directing – Drama Series"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 219277,
+        "claim": "Capsicum chinense originates in the Americas.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 132524,
+        "claim": "The White House Press Secretary is a low-ranking official.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 175449,
+        "claim": "Death Note is a Japanese television series that has won critical acclaim.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 192190,
+        "claim": "Sacre-Coeur, Paris is anything except political.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 204444,
+        "claim": "Brad Wilk died before being a drummer for Greta.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 241400,
+                "sentences": [
+                    {
+                        "page": "Brad_Wilk",
+                        "sentence_id": 4,
+                        "text": "Wilk started his career as a drummer for Greta in 1990 , and helped co-found Rage with Tom Morello and Zack de la Rocha in August 1991 .\tGreta\tGreta (band)\tTom Morello\tTom Morello\tZack de la Rocha\tZack de la Rocha"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 143301,
+        "claim": "Ian Gillan is a dog.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 166461,
+                "sentences": [
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 1,
+                        "text": "He originally found commercial success as the lead singer and lyricist for Deep Purple .\tDeep Purple\tDeep Purple"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 4,
+                        "text": "Initially influenced by Elvis Presley , Gillan started and fronted several local bands in the mid-sixties , and eventually joined Episode Six when their original singer left .\tEpisode Six\tEpisode Six\tGillan\tGillan (band)\tElvis Presley\tElvis Presley"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 6,
+                        "text": "After an almost non-stop workload , during which time he recorded six albums in four years , and problematic relationships with other band members , particularly guitarist Ritchie Blackmore , Gillan resigned from the band in June 1973 , having given a lengthy notice period to their managers .\tGillan\tGillan (band)\tRitchie Blackmore\tRitchie Blackmore"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 9,
+                        "text": "After a short time away from the music business , he resumed his music career with solo bands the Ian Gillan Band and Gillan , before a year-long stint as the vocalist for Black Sabbath .\tIan Gillan Band\tIan Gillan Band\tGillan\tGillan (band)\tBlack Sabbath\tBlack Sabbath"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 10,
+                        "text": "He rejoined a reformed Deep Purple in 1984 , but was fired in 1989 .\tDeep Purple\tDeep Purple"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 11,
+                        "text": "He rejoined the band for a second time in 1992 for their twenty-fifth anniversary , and following the recruitment of guitarist Steve Morse in 1994 , has helped transform the group into a regular touring outfit , which he has fronted ever since .\tSteve Morse\tSteve Morse"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 14,
+                        "text": "In addition to his main work -- performing with Deep Purple and other bands during the 1970s and 1980s -- he sang the role of Jesus in the original recording of Andrew Lloyd Webber 's rock opera Jesus Christ Superstar , performed in the charity supergroup Rock Aid Armenia , and engaged in a number of business investments and ventures , including a hotel , a motorcycle manufacturer , and music recording facilities at Kingsway Studios .\tDeep Purple\tDeep Purple\tAndrew Lloyd Webber\tAndrew Lloyd Webber\trock opera\trock opera\tJesus Christ Superstar\tJesus Christ Superstar\tRock Aid Armenia\tRock Aid Armenia\tArmenia\tArmenia\tsupergroup\tsupergroup (music)"
+                    },
+                    {
+                        "page": "Ian_Gillan",
+                        "sentence_id": 15,
+                        "text": "More recently , he has performed solo concerts concurrently with his latter career in Deep Purple , and his work and affinity with Armenia , combined with his continued friendship with Tony Iommi since his brief time in Black Sabbath , has led him to form the supergroup WhoCares with Iommi .\tDeep Purple\tDeep Purple\tBlack Sabbath\tBlack Sabbath\tWhoCares\tWhoCares\tArmenia\tArmenia\tTony Iommi\tTony Iommi\tsupergroup\tsupergroup (music)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 164991,
+        "claim": "Polar bears depend on the ocean as their means of travel.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 207010,
+        "claim": "Punch-Drunk Love was distributed by an American television studio.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 244778,
+                "sentences": [
+                    {
+                        "page": "Punch-Drunk_Love",
+                        "sentence_id": 4,
+                        "text": "The film was produced by Revolution Studios and New Line Cinema , and distributed by Columbia Pictures ; it features the video art of Jeremy Blake in the form of visual interludes .\tRevolution Studios\tRevolution Studios\tNew Line Cinema\tNew Line Cinema\tColumbia Pictures\tColumbia Pictures\tJeremy Blake\tJeremy Blake\tinterludes\tEntr'acte"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 244855,
+                "sentences": [
+                    {
+                        "page": "Punch-Drunk_Love",
+                        "sentence_id": 4,
+                        "text": "The film was produced by Revolution Studios and New Line Cinema , and distributed by Columbia Pictures ; it features the video art of Jeremy Blake in the form of visual interludes .\tRevolution Studios\tRevolution Studios\tNew Line Cinema\tNew Line Cinema\tColumbia Pictures\tColumbia Pictures\tJeremy Blake\tJeremy Blake\tinterludes\tEntr'acte"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 80919,
+        "claim": "Match Point has been compared to Blue Jasmine.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 91371,
+        "claim": "Gamal Abdel Nasser's funeral was in the capital of Ethiopia.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 108729,
+                "sentences": [
+                    {
+                        "page": "Gamal_Abdel_Nasser",
+                        "sentence_id": 13,
+                        "text": "His funeral in Cairo drew five million mourners and an outpouring of grief across the Arab world .\tCairo\tCairo"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 205289,
+        "claim": "Rwanda is located west of Egypt.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 160366,
+        "claim": "Malta has an archdiocese that shuttered during the Crusades.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 49839,
+        "claim": "Dakota Fanning is not American.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 93018,
+        "claim": "Match Point was an unproduced screenplay by Woody Allen.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 110335,
+                "sentences": [
+                    {
+                        "page": "Match_Point",
+                        "sentence_id": 3,
+                        "text": "It was produced and filmed in London after Allen had difficulty finding financial support for the film in New York ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 201602,
+        "claim": "A thunderstorm produces nothing.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 237311,
+                "sentences": [
+                    {
+                        "page": "Thunderstorm",
+                        "sentence_id": 20,
+                        "text": "Stronger thunderstorm cells are capable of producing tornadoes and waterspouts ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 148308,
+        "claim": "Touchscreens are used in electronic dancing machines.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 136865,
+        "claim": "Due Date is a horse.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 161128,
+        "claim": "Kesha was born on March 1st, 1987 in a Pasadena, California.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 134438,
+        "claim": "Psych (season 2) aired on the USA Network originally.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 172708,
+        "claim": "Northwestern University is the only private university of the Midwest.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 137813,
+        "claim": "George III was killed by his son.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 160597,
+                "sentences": [
+                    {
+                        "page": "George_III_of_the_United_Kingdom",
+                        "sentence_id": 12,
+                        "text": "Although it has since been suggested that he had the blood disease porphyria , the cause of his illness remains unknown .\tporphyria\tporphyria"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 7877,
+        "claim": "The ruins of the ancient Roman town of Herculaneum were teleported to a location outside Naples.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 12884,
+                "sentences": [
+                    {
+                        "page": "Naples",
+                        "sentence_id": 34,
+                        "text": "In the immediate vicinity of Naples are numerous culturally and historically significant sites , including the Palace of Caserta and the Roman ruins of Pompeii and Herculaneum .\tPalace of Caserta\tPalace of Caserta\tPompeii\tPompeii\tHerculaneum\tHerculaneum"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 127756,
+        "claim": "Georgians arose from the ancient Colchian civilizations and they are significant people.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 135951,
+        "claim": "Francis I of France was only referred to as Good King Frank.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 289775,
+                "sentences": [
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 11,
+                        "text": "He was also known as François au Grand Nez -LRB- `` Francis of the Large Nose '' -RRB- , the Grand Colas , and the Roi-Chevalier -LRB- the `` Knight-King '' -RRB- for his personal involvement in the wars against his great rival the Holy Roman Emperor and King of Spain Charles V.\tHoly Roman Emperor\tHoly Roman Emperor\tCharles V\tEmperor Charles V"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 291157,
+                "sentences": [
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 10,
+                        "text": "For his role in the development and promotion of a standardized French language , he became known as le Père et Restaurateur des Lettres -LRB- the `` Father and Restorer of Letters '' -RRB- ."
+                    },
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 11,
+                        "text": "He was also known as François au Grand Nez -LRB- `` Francis of the Large Nose '' -RRB- , the Grand Colas , and the Roi-Chevalier -LRB- the `` Knight-King '' -RRB- for his personal involvement in the wars against his great rival the Holy Roman Emperor and King of Spain Charles V.\tHoly Roman Emperor\tHoly Roman Emperor\tCharles V\tEmperor Charles V"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 293253,
+                "sentences": [
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 11,
+                        "text": "He was also known as François au Grand Nez -LRB- `` Francis of the Large Nose '' -RRB- , the Grand Colas , and the Roi-Chevalier -LRB- the `` Knight-King '' -RRB- for his personal involvement in the wars against his great rival the Holy Roman Emperor and King of Spain Charles V.\tHoly Roman Emperor\tHoly Roman Emperor\tCharles V\tEmperor Charles V"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 336902,
+                "sentences": [
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 11,
+                        "text": "He was also known as François au Grand Nez -LRB- `` Francis of the Large Nose '' -RRB- , the Grand Colas , and the Roi-Chevalier -LRB- the `` Knight-King '' -RRB- for his personal involvement in the wars against his great rival the Holy Roman Emperor and King of Spain Charles V.\tHoly Roman Emperor\tHoly Roman Emperor\tCharles V\tEmperor Charles V"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 336918,
+                "sentences": [
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 10,
+                        "text": "For his role in the development and promotion of a standardized French language , he became known as le Père et Restaurateur des Lettres -LRB- the `` Father and Restorer of Letters '' -RRB- ."
+                    },
+                    {
+                        "page": "Francis_I_of_France",
+                        "sentence_id": 11,
+                        "text": "He was also known as François au Grand Nez -LRB- `` Francis of the Large Nose '' -RRB- , the Grand Colas , and the Roi-Chevalier -LRB- the `` Knight-King '' -RRB- for his personal involvement in the wars against his great rival the Holy Roman Emperor and King of Spain Charles V.\tHoly Roman Emperor\tHoly Roman Emperor\tCharles V\tEmperor Charles V"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 197340,
+        "claim": "Luke Cage was featured as the title character of a creative work.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 231961,
+                "sentences": [
+                    {
+                        "page": "Luke_Cage",
+                        "sentence_id": 2,
+                        "text": "He was the first black superhero to be featured as the protagonist and title character of a comic book .\tsuperhero\tsuperhero\tblack\tAfrican diaspora\ttitle character\ttitle character"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 64457,
+        "claim": "Highway to Heaven is a television series.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 137665,
+        "claim": "Anne Boleyn was maid of honour to the Queen of Spain.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 160421,
+                "sentences": [
+                    {
+                        "page": "Anne_Boleyn",
+                        "sentence_id": 7,
+                        "text": "Anne was the daughter of Thomas Boleyn , 1st Earl of Wiltshire , and his wife , Lady Elizabeth Howard , and was educated in the Netherlands and France , largely as a maid of honour to Claude of France .\tBoleyn\tBoleyn family\tLady Elizabeth Howard\tElizabeth Boleyn, Countess of Wiltshire\tNetherlands\tSeventeen Provinces\tFrance\tKingdom of France\tmaid of honour\tmaid of honour\tClaude of France\tClaude of France"
+                    },
+                    {
+                        "page": "Anne_Boleyn",
+                        "sentence_id": 10,
+                        "text": "Anne returned to England in early 1522 , to marry her Irish cousin James Butler , 9th Earl of Ormond ; the marriage plans were broken up by Cardinal Wolsey , and instead she secured a post at court as maid of honour to Henry VIII 's wife , Catherine of Aragon .\tmaid of honour\tmaid of honour\tCardinal Wolsey\tThomas Wolsey\tCatherine of Aragon\tCatherine of Aragon"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 32490,
+        "claim": "The Burj Khalifa is a tall building with multiple floors.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 131163,
+        "claim": "Cambridgeshire's county council is a council.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 153489,
+                "sentences": [
+                    {
+                        "page": "Cambridgeshire",
+                        "sentence_id": 7,
+                        "text": "Local government is divided between Cambridgeshire County Council and Peterborough City Council , which is a separate unitary authority .\tCambridgeshire County Council\tCambridgeshire County Council\tPeterborough City Council\tPeterborough City Council\tunitary authority\tUnitary authorities of England"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 41786,
+        "claim": "Jack Falahee is an actor.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 58067,
+                "sentences": [
+                    {
+                        "page": "Jack_Falahee",
+                        "sentence_id": 1,
+                        "text": "He is known for his role as Connor Walsh on the ABC television legal drama How to Get Away with Murder , and for playing Benjamin Stringfellow on the PBS historical drama Mercy Street .\tHow to Get Away with Murder\tHow to Get Away with Murder\tConnor Walsh\tConnor Walsh (How to Get Away with Murder)\tABC\tAmerican Broadcasting Company\tBenjamin Stringfellow\tBenjamin Franklin Stringfellow (1840–1913)\tPBS\tPBS\tMercy Street\tMercy Street (TV series)"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 185993,
+        "claim": "Kyra Sedgwick won the lottery.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 73745,
+        "claim": "Tool has performed dance moves.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 200294,
+        "claim": "The screenplay for Natural Born Killers was heavily revised by writer and director Oliver Stone.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 161551,
+        "claim": "Baz Luhrmann's film Australia stars Nicole Kidman as Donkey Kong.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 66923,
+        "claim": "SummerSlam was promoted.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 42619,
+        "claim": "Johnny Van Zant still performs with Lynyrd Skynyrd as the lead vocalist.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 58916,
+                "sentences": [
+                    {
+                        "page": "Johnny_Van_Zant",
+                        "sentence_id": 10,
+                        "text": "He became lead vocalist for the reunited Lynyrd Skynyrd in 1987 , and continues to record and perform with them today .\tLynyrd Skynyrd\tLynyrd Skynyrd"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 20060,
+        "claim": "NRG Recording Studios isn't a recording facility.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 107687,
+        "claim": "Ten matches were won at SummerSlam.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 19902,
+        "claim": "One of the newest Netflix TV series's is GLOW.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 40655,
+        "claim": "Vampires caused mischief or deaths in the neighborhoods they inhabited when they were alive and they were feared.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 117192,
+        "claim": "B. R. Ambedkar did not live in India.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 137560,
+                "sentences": [
+                    {
+                        "page": "B._R._Ambedkar",
+                        "sentence_id": 1,
+                        "text": "He was Independent India 's first law minister and the principal architect of the Constitution of India .\tIndia\tIndia\tlaw minister\tMinistry of Law and Justice (India)\tConstitution of India\tConstitution of India"
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    }
+]

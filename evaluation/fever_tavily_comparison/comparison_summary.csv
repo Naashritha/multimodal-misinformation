@@ -1,0 +1,3 @@
+condition,claims_attempted,claims_evaluated,accuracy,macro_f1_3class,macro_f1_present_gold_classes,evidence_coverage,mean_evidence_count,uncertain_predictions,api_or_parse_errors,mean_verifier_latency_seconds
+FEVER,3,3,1.0,0.6667,1.0,0.3333,0.33,2,0,0.949
+TAVILY,3,3,0.6667,0.5556,0.8333,1.0,5.0,1,0,20.745

@@ -1,0 +1,514 @@
+[
+    {
+        "claim_id": 92644,
+        "claim": "The KGB was governed by military laws and regulations.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 277261,
+                "sentences": [
+                    {
+                        "page": "KGB",
+                        "sentence_id": 7,
+                        "text": "The KGB was a military service and was governed by army laws and regulations , similar to the Soviet Army or MVD Internal Troops ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 277766,
+                "sentences": [
+                    {
+                        "page": "KGB",
+                        "sentence_id": 7,
+                        "text": "The KGB was a military service and was governed by army laws and regulations , similar to the Soviet Army or MVD Internal Troops ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 324447,
+                "sentences": [
+                    {
+                        "page": "KGB",
+                        "sentence_id": 7,
+                        "text": "The KGB was a military service and was governed by army laws and regulations , similar to the Soviet Army or MVD Internal Troops ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 325888,
+                "sentences": [
+                    {
+                        "page": "KGB",
+                        "sentence_id": 7,
+                        "text": "The KGB was a military service and was governed by army laws and regulations , similar to the Soviet Army or MVD Internal Troops ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 326020,
+                "sentences": [
+                    {
+                        "page": "KGB",
+                        "sentence_id": 7,
+                        "text": "The KGB was a military service and was governed by army laws and regulations , similar to the Soviet Army or MVD Internal Troops ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 188638,
+        "claim": "Foot Locker operates in 28 different languages.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 156246,
+        "claim": "Edmund H. North was a songwriter.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 161906,
+        "claim": "Alan Shepard served in the US Navy.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 186440,
+                "sentences": [
+                    {
+                        "page": "Alan_Shepard",
+                        "sentence_id": 3,
+                        "text": "A graduate of the United States Naval Academy at Annapolis , Shepard saw action with the surface navy during World War II ."
+                    },
+                    {
+                        "page": "Alan_Shepard",
+                        "sentence_id": 4,
+                        "text": "He became a naval aviator in 1946 , and a test pilot in 1950 ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 2466,
+        "claim": "Cheese in the Trap (TV series) stars Batman.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 103758,
+        "claim": "Dulquer Salmaan received a Filmfare Award nomination for Best Actor.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 279213,
+                "sentences": [
+                    {
+                        "page": "Dulquer_Salmaan",
+                        "sentence_id": 5,
+                        "text": "He received his first Filmfare Award for Best Actor nomination for his performance in Ustad Hotel -LRB- 2012 -RRB- ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 280765,
+                "sentences": [
+                    {
+                        "page": "Dulquer_Salmaan",
+                        "sentence_id": 5,
+                        "text": "He received his first Filmfare Award for Best Actor nomination for his performance in Ustad Hotel -LRB- 2012 -RRB- ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 281009,
+                "sentences": [
+                    {
+                        "page": "Dulquer_Salmaan",
+                        "sentence_id": 5,
+                        "text": "He received his first Filmfare Award for Best Actor nomination for his performance in Ustad Hotel -LRB- 2012 -RRB- ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 327438,
+                "sentences": [
+                    {
+                        "page": "Dulquer_Salmaan",
+                        "sentence_id": 5,
+                        "text": "He received his first Filmfare Award for Best Actor nomination for his performance in Ustad Hotel -LRB- 2012 -RRB- ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 327439,
+                "sentences": [
+                    {
+                        "page": "Dulquer_Salmaan",
+                        "sentence_id": 5,
+                        "text": "He received his first Filmfare Award for Best Actor nomination for his performance in Ustad Hotel -LRB- 2012 -RRB- ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 181197,
+        "claim": "Southpaw was the fighting style Mike Tyson used.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 213761,
+                "sentences": [
+                    {
+                        "page": "Southpaw_-LRB-film-RRB-",
+                        "sentence_id": 1,
+                        "text": "The film follows a young boxer who sets out to get his life back on track after losing his wife in an accident and his young daughter to protective services ."
+                    },
+                    {
+                        "page": "Southpaw_-LRB-film-RRB-",
+                        "sentence_id": 2,
+                        "text": "The film was released on July 24 , 2015 , by The Weinstein Company ."
+                    },
+                    {
+                        "page": "Southpaw_-LRB-film-RRB-",
+                        "sentence_id": 5,
+                        "text": "The film marked one of the last films to be scored by James Horner , and one of three posthumous releases to feature his music ."
+                    },
+                    {
+                        "page": "Southpaw_-LRB-film-RRB-",
+                        "sentence_id": 6,
+                        "text": "The film and the film 's soundtrack album are dedicated to his memory ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 90158,
+        "claim": "Ed Wood is about the eponymous actor.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 107461,
+                "sentences": [
+                    {
+                        "page": "Ed_Wood",
+                        "sentence_id": 1,
+                        "text": "-LRB- October 10 , 1924 -- December 10 , 1978 -RRB- was an American filmmaker , actor , writer , producer , and director ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 9692,
+        "claim": "Kaya Scodelario was nominated for two BAFTAs.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 228339,
+        "claim": "Island Records is a film school.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 17274,
+        "claim": "The Catcher in the Rye is a bar.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 32746,
+                "sentences": [
+                    {
+                        "page": "The_Catcher_in_the_Rye",
+                        "sentence_id": 5,
+                        "text": "The novel 's protagonist Holden Caulfield has become an icon for teenage rebellion ."
+                    },
+                    {
+                        "page": "The_Catcher_in_the_Rye",
+                        "sentence_id": 6,
+                        "text": "The novel also deals with complex issues of innocence , identity , belonging , loss , and connection ."
+                    },
+                    {
+                        "page": "The_Catcher_in_the_Rye",
+                        "sentence_id": 9,
+                        "text": "The novel was included on Times 2005 list of the 100 best English-language novels written since 1923 and it was named by Modern Library and its readers as one of the 100 best English-language novels of the 20th century ."
+                    },
+                    {
+                        "page": "The_Catcher_in_the_Rye",
+                        "sentence_id": 10,
+                        "text": "In 2003 , it was listed at # 15 on the BBC 's survey The Big Read ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 16880,
+        "claim": "The Romani people have migrated.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 41575,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 9,
+                        "text": "The Romani originated in Northern India and arrived in Mid-West Asia , and Europe soon thereafter , around 1,000 years ago ,"
+                    }
+                ]
+            },
+            {
+                "annotation_id": 44345,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 15,
+                        "text": "Since the 19th century , some Romani have also migrated to the Americas ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 46531,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 8,
+                        "text": "They are a dispersed people , but their most concentrated populations are located in Europe , especially Central , Eastern and Southern Europe -LRB- including Turkey , Spain and Southern France -RRB- ."
+                    },
+                    {
+                        "page": "Romani_diaspora",
+                        "sentence_id": 2,
+                        "text": "From the Balkans , they migrated throughout Europe and , in the nineteenth and later centuries , to the Americas ."
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 9,
+                        "text": "The Romani originated in Northern India and arrived in Mid-West Asia , and Europe soon thereafter , around 1,000 years ago ,"
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 12,
+                        "text": "Specifically , the ancestors of both the Romani and the Dom left North India sometime between the sixth and eleventh century ."
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 15,
+                        "text": "Since the 19th century , some Romani have also migrated to the Americas ."
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 16,
+                        "text": "There are an estimated one million Roma in the United States ; and 800,000 in Brazil , most of whose ancestors emigrated in the nineteenth century from eastern Europe ."
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 18,
+                        "text": "In migrations since the late nineteenth century , Romani have also moved to other countries in South America and to Canada ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 302198,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 15,
+                        "text": "Since the 19th century , some Romani have also migrated to the Americas ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 302200,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 15,
+                        "text": "Since the 19th century , some Romani have also migrated to the Americas ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 302219,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 15,
+                        "text": "Since the 19th century , some Romani have also migrated to the Americas ."
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 16,
+                        "text": "There are an estimated one million Roma in the United States ; and 800,000 in Brazil , most of whose ancestors emigrated in the nineteenth century from eastern Europe ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 304713,
+                "sentences": [
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 18,
+                        "text": "In migrations since the late nineteenth century , Romani have also moved to other countries in South America and to Canada ."
+                    },
+                    {
+                        "page": "Romani_people",
+                        "sentence_id": 15,
+                        "text": "Since the 19th century , some Romani have also migrated to the Americas ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 87570,
+        "claim": "Elizabeth of York was the mother of Richard III.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 104762,
+                "sentences": [
+                    {
+                        "page": "Elizabeth_of_York",
+                        "sentence_id": 2,
+                        "text": "She was the daughter of Edward IV and niece of Richard III , and she married the king following Henry 's victory at the Battle of Bosworth which started the last phase of the Wars of the Roses ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 20752,
+        "claim": "Duane Chapman is Catholic.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 99302,
+        "claim": "Yves Saint Laurent the fashion house was founded in 1961.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 116960,
+                "sentences": [
+                    {
+                        "page": "Yves_Saint_Laurent_-LRB-brand-RRB-",
+                        "sentence_id": 5,
+                        "text": "Founded in 1961 it has been considered one of the world 's most prominent fashion houses and known for its modern and iconic pieces , such as its tuxedo jackets for women ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 131105,
+        "claim": "DodgeBall: A True Underdog Story was written and directed solely by Rob Lowe.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 211294,
+        "claim": "The Closer's final season was its ninth season.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 250361,
+                "sentences": [
+                    {
+                        "page": "The_Closer",
+                        "sentence_id": 8,
+                        "text": "On Monday , July 11 , 2011 , the series began its seventh and final season , having finished its sixth season as cable 's highest rated drama ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 250363,
+                "sentences": [
+                    {
+                        "page": "The_Closer",
+                        "sentence_id": 8,
+                        "text": "On Monday , July 11 , 2011 , the series began its seventh and final season , having finished its sixth season as cable 's highest rated drama ."
+                    }
+                ]
+            },
+            {
+                "annotation_id": 250366,
+                "sentences": [
+                    {
+                        "page": "The_Closer",
+                        "sentence_id": 8,
+                        "text": "On Monday , July 11 , 2011 , the series began its seventh and final season , having finished its sixth season as cable 's highest rated drama ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 5833,
+        "claim": "The 100 is a TV series following a group of swans.",
+        "ground_truth": "REFUTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 22560,
+                "sentences": [
+                    {
+                        "page": "The_100_-LRB-TV_series-RRB-",
+                        "sentence_id": 4,
+                        "text": "The series follows a group of teens : Clarke Griffin -LRB- Eliza Taylor -RRB- , Bellamy Blake -LRB- Bob Morley -RRB- , Octavia Blake -LRB- Marie Avgeropoulos -RRB- , Jasper Jordan -LRB- Devon Bostick -RRB- , Monty Green -LRB- Christopher Larkin -RRB- , Raven Reyes -LRB- Lindsey Morgan -RRB- , Finn Collins -LRB- Thomas McDonell -RRB- , John Murphy -LRB- Richard Harmon -RRB- , and Wells Jaha -LRB- Eli Goree -RRB- as they are among the first people from a space habitat , `` The Ark '' , to return to Earth after a devastating nuclear apocalypse ; the series also focuses on Dr. Abby Griffin -LRB- Paige Turco -RRB- , Clarke 's mother ; Marcus Kane -LRB- Henry Ian Cusick -RRB- , a council member on the Ark ; and Thelonious Jaha -LRB- Isaiah Washington -RRB- , the Chancellor of the Ark and Wells ' father ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    },
+    {
+        "claim_id": 198562,
+        "claim": "Catherine Hardwicke is Texan.",
+        "ground_truth": "UNCERTAIN",
+        "evidence_sets": [],
+        "has_gold_evidence": false
+    },
+    {
+        "claim_id": 140522,
+        "claim": "The Armenian Genocide was an extermination.",
+        "ground_truth": "SUPPORTED",
+        "evidence_sets": [
+            {
+                "annotation_id": 163491,
+                "sentences": [
+                    {
+                        "page": "Armenian_Genocide",
+                        "sentence_id": 5,
+                        "text": "Other indigenous and Christian ethnic groups such as the Assyrians and the Ottoman Greeks were similarly targeted for extermination by the Ottoman government in the Assyrian genocide and the Greek genocide , and their treatment is considered by some historians to be part of the same genocidal policy ."
+                    },
+                    {
+                        "page": "Armenian_Genocide",
+                        "sentence_id": 9,
+                        "text": "Raphael Lemkin was explicitly moved by the Armenian annihilation , to define systematic and premeditated exterminations within legal parameters and to coin the word genocide in 1943 ."
+                    }
+                ]
+            }
+        ],
+        "has_gold_evidence": true
+    }
+]

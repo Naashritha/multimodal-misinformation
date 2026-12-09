@@ -1,0 +1,101 @@
+id,claim,label,ground_truth
+175455,Death Note is a Japanese television series that draws its title from the manga series of the same name.,NOT ENOUGH INFO,UNCERTAIN
+75957,Connie Nielsen is an English politician.,REFUTES,REFUTED
+157646,"Diana, Princess of Wales's father inherited the title of professor emeritus.",NOT ENOUGH INFO,UNCERTAIN
+181271,Sean Gunn has no experience as an actor.,REFUTES,REFUTED
+198067,Story of My Life was recorded by an elderly band.,REFUTES,REFUTED
+178210,Move (Little Mix song) was only released on an album called Nightmare Revisited.,REFUTES,REFUTED
+132620,"A brief civil war was put down by Otto I, Holy Roman Emperor.",SUPPORTS,SUPPORTED
+193396,The Eighth Doctor is a superhero.,NOT ENOUGH INFO,UNCERTAIN
+45581,Food Network is available.,SUPPORTS,SUPPORTED
+42412,Ed Wood featured the performance of Martin Landau.,SUPPORTS,SUPPORTED
+16809,2006 had the last windstorm to hit Stanley Park.,SUPPORTS,SUPPORTED
+174987,Randall Wallace directed the 1998 American action drama The Man in the Iron Mask.,SUPPORTS,SUPPORTED
+34540,James VI and I began the British colonization of Africa.,NOT ENOUGH INFO,UNCERTAIN
+53197,Eugene Ionesco wrote Exit the King.,SUPPORTS,SUPPORTED
+66078,Pharrell Williams was in a band with Taylor Swift.,NOT ENOUGH INFO,UNCERTAIN
+89796,Oscar Isaac appeared in a Star Wars movie.,SUPPORTS,SUPPORTED
+220281,Bullitt is an English drama and thriller from 1968.,NOT ENOUGH INFO,UNCERTAIN
+197657,The University of Leicester discovered and identified the remains of a princess.,NOT ENOUGH INFO,UNCERTAIN
+175865,Chris Mullin played with a team based in the United States.,SUPPORTS,SUPPORTED
+168042,Larry Wilmore is an actor.,SUPPORTS,SUPPORTED
+42215,Temple Grandin was directed by Mick Jackson in 2008.,REFUTES,REFUTED
+173672,Moesia included Bulgarian Dobrudja.,NOT ENOUGH INFO,UNCERTAIN
+119212,Aarhus is in Denmark.,SUPPORTS,SUPPORTED
+33011,Charles Manson led what became known as The Brethren.,REFUTES,REFUTED
+185787,The latest ceremony of the Logie Awards was broadcast live on the American Nine Network.,NOT ENOUGH INFO,UNCERTAIN
+183459,King Henry III of France was assassinated by a Catholic fanatic.,SUPPORTS,SUPPORTED
+62633,Make It or Break It ended in the 5th season.,REFUTES,REFUTED
+199429,Filming for Boyhood took place between 2002 and 2013.,NOT ENOUGH INFO,UNCERTAIN
+18736,Lost won awards.,SUPPORTS,SUPPORTED
+22003,The Maltese language is an official language of the European Union.,NOT ENOUGH INFO,UNCERTAIN
+171500,Jiang Wen is an actor.,SUPPORTS,SUPPORTED
+35914,Jennifer Lopez murdered Ben Affleck.,REFUTES,REFUTED
+144067,John Goodman starred in a movie.,NOT ENOUGH INFO,UNCERTAIN
+99428,Anna Nicole Smith was American.,SUPPORTS,SUPPORTED
+191436,Keith Urban is the child of Keith Urban Sr.,NOT ENOUGH INFO,UNCERTAIN
+79956,Reanimation is an album.,SUPPORTS,SUPPORTED
+168082,Jean-Jacques Dessalines was a cheerleader of the Pittsburgh Steelers.,REFUTES,REFUTED
+179763,Wentworth Miller made his screenwriting debut with the 2015 Stoker.,REFUTES,REFUTED
+105954,Vedam was written and directed solely by Stephen King.,REFUTES,REFUTED
+105896,"For two hundred and nineteen years, The Times printed in broadsheet format.",SUPPORTS,SUPPORTED
+139090,SummerSlam was a concert.,REFUTES,REFUTED
+73080,"The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.",REFUTES,REFUTED
+82973,Netflix is who Trollhunters was created for.,SUPPORTS,SUPPORTED
+168938,The Boeing 767 is an airliner first made in 1986.,NOT ENOUGH INFO,UNCERTAIN
+29289,Pocahontas was Native American.,SUPPORTS,SUPPORTED
+40205,Bret Easton Ellis wrote the screenplay for a film directed by Paul Schrader.,SUPPORTS,SUPPORTED
+127628,Pakistan is a federal parliamentary republic in South Asia.,NOT ENOUGH INFO,UNCERTAIN
+132312,"Charlotte, North Carolina was the second-largest banking center in the United States from 1995 to 2017.",SUPPORTS,SUPPORTED
+34507,Sierra Morena is only English.,REFUTES,REFUTED
+199414,"Mason Evans, Jr. grows up.",SUPPORTS,SUPPORTED
+60720,Sleipnir appears in the mythology of the Northern Germanic people.,SUPPORTS,SUPPORTED
+204342,The end of the Cretaceous is a mass extinction.,SUPPORTS,SUPPORTED
+116715,There is a spirit named Absinthe.,SUPPORTS,SUPPORTED
+194183,Jeb Bush is former President George H. W. Bush's eldest son.,REFUTES,REFUTED
+226092,The setting of Bongwater is Oregon.,SUPPORTS,SUPPORTED
+183484,Estelle Getty was a Christian.,NOT ENOUGH INFO,UNCERTAIN
+172508,"Entourage (film) was released on June 3rd, 2015.",SUPPORTS,SUPPORTED
+113127,The Quiet stars Camilla Belle and Donald Trump.,REFUTES,REFUTED
+83425,Battle of the Bastards is not a television episode.,REFUTES,REFUTED
+219277,Capsicum chinense originates in the Americas.,NOT ENOUGH INFO,UNCERTAIN
+132524,The White House Press Secretary is a low-ranking official.,REFUTES,REFUTED
+175449,Death Note is a Japanese television series that has won critical acclaim.,NOT ENOUGH INFO,UNCERTAIN
+192190,"Sacre-Coeur, Paris is anything except political.",REFUTES,REFUTED
+204444,Brad Wilk died before being a drummer for Greta.,REFUTES,REFUTED
+143301,Ian Gillan is a dog.,REFUTES,REFUTED
+164991,Polar bears depend on the ocean as their means of travel.,NOT ENOUGH INFO,UNCERTAIN
+207010,Punch-Drunk Love was distributed by an American television studio.,REFUTES,REFUTED
+80919,Match Point has been compared to Blue Jasmine.,NOT ENOUGH INFO,UNCERTAIN
+91371,Gamal Abdel Nasser's funeral was in the capital of Ethiopia.,REFUTES,REFUTED
+205289,Rwanda is located west of Egypt.,NOT ENOUGH INFO,UNCERTAIN
+160366,Malta has an archdiocese that shuttered during the Crusades.,NOT ENOUGH INFO,UNCERTAIN
+49839,Dakota Fanning is not American.,REFUTES,REFUTED
+93018,Match Point was an unproduced screenplay by Woody Allen.,REFUTES,REFUTED
+201602,A thunderstorm produces nothing.,REFUTES,REFUTED
+148308,Touchscreens are used in electronic dancing machines.,NOT ENOUGH INFO,UNCERTAIN
+136865,Due Date is a horse.,REFUTES,REFUTED
+161128,"Kesha was born on March 1st, 1987 in a Pasadena, California.",NOT ENOUGH INFO,UNCERTAIN
+134438,Psych (season 2) aired on the USA Network originally.,SUPPORTS,SUPPORTED
+172708,Northwestern University is the only private university of the Midwest.,NOT ENOUGH INFO,UNCERTAIN
+137813,George III was killed by his son.,REFUTES,REFUTED
+7877,The ruins of the ancient Roman town of Herculaneum were teleported to a location outside Naples.,REFUTES,REFUTED
+127756,Georgians arose from the ancient Colchian civilizations and they are significant people.,NOT ENOUGH INFO,UNCERTAIN
+135951,Francis I of France was only referred to as Good King Frank.,REFUTES,REFUTED
+197340,Luke Cage was featured as the title character of a creative work.,SUPPORTS,SUPPORTED
+64457,Highway to Heaven is a television series.,SUPPORTS,SUPPORTED
+137665,Anne Boleyn was maid of honour to the Queen of Spain.,REFUTES,REFUTED
+32490,The Burj Khalifa is a tall building with multiple floors.,SUPPORTS,SUPPORTED
+131163,Cambridgeshire's county council is a council.,SUPPORTS,SUPPORTED
+41786,Jack Falahee is an actor.,SUPPORTS,SUPPORTED
+185993,Kyra Sedgwick won the lottery.,NOT ENOUGH INFO,UNCERTAIN
+73745,Tool has performed dance moves.,NOT ENOUGH INFO,UNCERTAIN
+200294,The screenplay for Natural Born Killers was heavily revised by writer and director Oliver Stone.,NOT ENOUGH INFO,UNCERTAIN
+161551,Baz Luhrmann's film Australia stars Nicole Kidman as Donkey Kong.,NOT ENOUGH INFO,UNCERTAIN
+66923,SummerSlam was promoted.,NOT ENOUGH INFO,UNCERTAIN
+42619,Johnny Van Zant still performs with Lynyrd Skynyrd as the lead vocalist.,SUPPORTS,SUPPORTED
+20060,NRG Recording Studios isn't a recording facility.,REFUTES,REFUTED
+107687,Ten matches were won at SummerSlam.,NOT ENOUGH INFO,UNCERTAIN
+19902,One of the newest Netflix TV series's is GLOW.,SUPPORTS,SUPPORTED
+40655,Vampires caused mischief or deaths in the neighborhoods they inhabited when they were alive and they were feared.,NOT ENOUGH INFO,UNCERTAIN
+117192,B. R. Ambedkar did not live in India.,REFUTES,REFUTED

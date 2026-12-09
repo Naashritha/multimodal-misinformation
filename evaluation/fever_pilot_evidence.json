@@ -1,0 +1,862 @@
+[
+    {
+        "claim_id": 92644,
+        "claim": "The KGB was governed by military laws and regulations.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "SUPPORTED",
+        "sources": [
+            {
+                "title": "KGB | History | Research Starters | EBSCOhost",
+                "url": "https://www.ebsco.com/research-starters/history/kgb",
+                "content": "RESEARCH STARTER\n\n# KGB\n\nThe KGB, or Komitet Gosudarstvennoi Bezopanosti, was the primary security and intelligence agency of the Soviet Union from 1954 until the late 1980s. Established in Moscow, it operated under a veil of secrecy and was responsible for gathering intelligence, conducting counterintelligence, and enforcing state security regulations. The organization was a centralized unit, directly linked to the government, and was notorious for surveilling citizens to ensure compliance with communist ideology. Throughout its history, the KGB evolved from earlier security bodies dating back to the revolutionary era, and its influence peaked during the leadership of figures like Leonid Brezhnev and Mikhail Gorbachev, especially as the nation underwent significant reforms. [...] The KGB was established in Moscow, in the Soviet Union, in March 1954. Early origins appear as the Checka, the Extraordinary Commission for Combating Counter-Revolutions and Sabotage, set up by Felix Dzerzhisky in 1917. The intention was to protect the Soviet State's security. This goal permeated the NKGB or People's Commissariat for State Security, the MGB or Ministry for State Security, and finally the KGB as it became known. Initially the KGB was set up to be attached to the Council of Ministers of the government in order to act as a committee for state security. In reality, the KGB functioned as a predominantly independent body. In 1977, the Constitution of the Soviet Union ruled that the Council of Ministers had jurisdiction over all ministries and state committees. This included the [...] The KGB was established in Moscow, in the Soviet Union, in March 1954. Early origins appear as the Checka, the Extraordinary Commission for Combating Counter-Revolutions and Sabotage, set up by Felix Dzerzhisky in 1917. The intention was to protect the Soviet State's security. This goal permeated the NKGB or People's Commissariat for State Security, the MGB or Ministry for State Security, and finally the KGB as it became known. Initially the KGB was set up to be attached to the Council of Ministers of the government in order to act as a committee for state security. In reality, the KGB functioned as a predominantly independent body. In 1977, the Constitution of the Soviet Union ruled that the Council of Ministers had jurisdiction over all ministries and state committees. This included the",
+                "source_priority": 4,
+                "domain": "ebsco.com"
+            },
+            {
+                "title": "KGB - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/KGB",
+                "content": "The agency was a military service governed by army laws and regulations, in the same fashion as the Soviet Army or the MVD \"Ministry of Internal Affairs (Soviet Union)\") Internal Troops. While most of the KGB archives remain classified, two online documentary sources are available. Its main functions were foreign intelligence, counter-intelligence, operative-investigative activities, guarding the state border of the USSR, guarding the Soviet leadership, preserving the security of government communications as well as combating dissent and separatism within Soviet society. [...] The Committee for State Security was a militarised organisation adhering to military discipline and regulations. Its operational personnel held army style ranks, except for the maritime branch of the Border troops, which held navy style ranks. The KGB consisted of two main components - organs and troops. The organs included the services directly involved in the committee's main roles - intelligence, counter-intelligence, military counter-intelligence etc. The troops included military units within the KGB's structure, completely separate from the Soviet armed forces - the Border Troops, the Governmental Signals Troops (which in addition to providing communications between the central government and the lower administrative levels, also provided the communications between the General Staff [...] The KGB's Czech success in the 1960s was matched with the failed suppression of the Solidarity \"Solidarity (Polish trade union)\") labour movement in 1980s Poland. The KGB had forecast political instability consequent to the election of Archbishop of Kraków Karol Wojtyla as the first Polish Pope, John Paul II, whom they had categorised as \"subversive\" because of his anti-Communist sermons against the one-party régime of the Polish United Workers' Party (PZPR). Despite its accurate forecast of crisis, the PZPR hindered the KGB from destroying the nascent Solidarity-backed political movement, fearing explosive civil violence if they imposed the KGB-recommended martial law. Aided by their Polish counterpart, the Security Service \"Security Service (Poland)\") (Służba Bezpieczeństwa—SB), the KGB",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "KGB | Military Wiki",
+                "url": "https://military-history.fandom.com/wiki/KGB",
+                "content": "The KGB also has been considered a military service and was governed by army laws and regulations, similar to the Soviet Army or MVD Internal Troops. While ...Read more",
+                "source_priority": 1,
+                "domain": "military-history.fandom.com"
+            },
+            {
+                "title": "Everything you wanted to know about the KGB but were ...",
+                "url": "https://www.wearethemighty.com/articles/everything-you-wanted-to-know-about-the-kgb-but-were-afraid-to-ask-because-you-would-have-been-killed",
+                "content": "Oct 21, 2020 — Additionally, the KGB served as the state's secret police and was a military service governed by military laws and regulations; the CIA, on ...Read more",
+                "source_priority": 1,
+                "domain": "wearethemighty.com"
+            },
+            {
+                "title": "Three. The KGB and Civil-Military Relations",
+                "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400861422.93/html",
+                "content": "Both the military and the KGB enjoy special legal and administrative status in the government structure. ... regulated by the 1967 USSR Law on Universal Military ...Read more",
+                "source_priority": 1,
+                "domain": "degruyterbrill.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 188638,
+        "claim": "Foot Locker operates in 28 different languages.",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "sources": [
+            {
+                "title": "Foot Locker",
+                "url": "https://help.footlocker.eu/hc/en-gb",
+                "content": "English (United Kingdom) Deutsch Deutsch (Österreich) English (Czechia) English (Hungary) English (Ireland) English (Luxembourg) English (Poland) English",
+                "source_priority": 1,
+                "domain": "help.footlocker.eu"
+            },
+            {
+                "title": "Foot Locker - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Foot_Locker",
+                "content": "Jump to content\n\n  Wikipedia The Free Encyclopedia\n\nSearch\n\n## Contents\n\n 1 History\n  + 1.1 Early years\n  + 1.2 Rebranding as Foot Locker\n  + 1.3 Acquisition by Dick's Sporting Goods\n 2 Controversies\n 3 Stores\n 4 References\n 5 External links\n\n# Foot Locker\n\n Čeština\n Dansk\n Deutsch\n Ελληνικά\n Esperanto\n Español\n فارسی\n Français\n Galego\n עברית\n Hrvatski\n Bahasa Indonesia\n Italiano\n 日本語\n ಕನ್ನಡ\n 한국어\n Nederlands\n Simple English\n 中文\n\nEdit links\n\n Article\n Talk\n\n Read\n Edit\n View history\n\nTools\n\nActions\n\n Read\n Edit\n View history\n\nGeneral\n\n What links here\n Related changes\n Upload file\n Permanent link\n Page information\n Cite this page\n Get shortened URL\n Switch to legacy parser\n\nPrint/export\n\n Download as PDF\n Printable version\n\nIn other projects\n\n Wikimedia Commons\n Wikidata item\n\nAppearance [...] Foot Locker, Inc. is an American multinational retailer of footwear, sportswear, urban youth apparel and accessories owned by Dick's Sporting Goods. It is headquartered in Midtown Manhattan, New York City, and operates in over 40 countries. [...] |  |  |  |\n --- \n| Americas    United States: 651 (includes U.S. territories)   + Puerto Rico: 17   + U.S. Virgin Islands: 2   + Guam: 1  Canada: 84 | Asia-Pacific    Australia: 84  New Zealand: 15  Israel: 89  Saudi Arabia: 16  United Arab Emirates: 10  Kuwait: 10  South Korea: 10  Bahrain: 4  Oman: 3  Qatar: 5  Lebanon: 2  Jordan: 2  India: 4  Indonesia: 51  Malaysia: 5  Singapore: 7  Hong Kong: 6  Macau: 2  Philippines: 8  Vietnam: 1  Thailand: 5 | Europe    Italy: 179  France: 146  Germany: 83  Spain: 60  United Kingdom: 59  Netherlands: 41  Belgium: 20  Portugal: 16  Czech Republic: 10  Switzerland: 9  Austria: 8  Poland: 8  Ireland: 7  Denmark: 6  Hungary: 6  Luxembourg: 5  Sweden: 5  Norway: 5  Greece: 3  Romania: 3 |\n\n## References\n\n[edit]",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Our Brands | Foot Locker Careers",
+                "url": "https://careers.footlocker.com/our-brands",
+                "content": "Foot Locker Careers logo links to the home page\n\n Who We Are\n  + Culture & Values\n  + Our Brands\n  + Company\n Returning Applicant\n FAQs\n\n JOIN OUR TALENT COMMUNITY\n + English\n  + Spanish\n  + Dutch (Belgium)\n  + Greek\n  + French\n  + Italian\n  + German\n  + Czech\n  + Romanian\n  + Portuguese\n  + Hungarian\n  + Polish\n\n# A World of Possibilities at Foot Locker, Inc.\n\nFoot Locker   Kids Foot Locker   Champs Sports   WSS   atmos\n\n## Celebrating sneaker and youth culture globally [...] ## Celebrating sneaker and youth culture globally\n\nFoot Locker, Inc. is a leading footwear and apparel retailer that unlocks the \"inner sneakerhead\" in all of us. With approximately 2,600 retail stores in 26 countries across North America, Europe, Asia, Australia and New Zealand and a franchised store presence in the Middle East and Asia. Foot Locker, Inc. has a strong history of sneaker authority that encourages community and ignites the power of sneaker culture through its portfolio of brands including Foot Locker, Kids Foot Locker, Champs Sports, WSS and atmos.\n\nFootLocker Banner\n\n### Serving & empowering sneaker culture [...] atmos Banner\n\n### USA - Japan\n\nIt all started in Harajuku, Tokyo. Founded by Hommyo Hidefumi in 2000, atmos began as a small footprint storefront selling vintage sneakers. Since then, we have blossomed into a global streetwear and sneaker boutique known for steadily creating grails over the last two decades. We have a base of 49 stores globally, including 39 in Japan which operates under the atmos banner and atmos pink, our women's brand.\n\nFOUNDED\n\n2000\n\nSTORES\n\n30+\n\nREGION\n\nUSA-Japan\n\nSOCIAL TAG\n\n#AtmosUSA\n\nINSTAGRAM ❯ FACEBOOK ❯  LINKEDIN ❯\n\nSee jobs by:\n\n Categories   Locations\n\n## Join Our Talent Community\n\nNot ready to apply or dream job not available? Connect with us for periodic updates about career opportunities!\n\nJoin Our Talent Community ❯",
+                "source_priority": 1,
+                "domain": "careers.footlocker.com"
+            },
+            {
+                "title": "Foot Locker: Brand History, Referee Stripes and Sneaker Culture",
+                "url": "https://autorskesperky.com/en/blog/foot-locker-history-sneaker-culture.html",
+                "content": "Most of them come from English and have been adopted unchanged in other languages, including Czech.",
+                "source_priority": 1,
+                "domain": "autorskesperky.com"
+            },
+            {
+                "title": "Foot Locker Careers",
+                "url": "https://careers.footlocker.com",
+                "content": "Foot Locker Careers logo links to the home page\n\n Who We Are\n  + Culture & Values\n  + Our Brands\n  + Company\n Returning Applicant\n FAQs\n\n JOIN OUR TALENT COMMUNITY\n + English\n  + Spanish\n  + Dutch (Belgium)\n  + Greek\n  + French\n  + Italian\n  + German\n  + Czech\n  + Romanian\n  + Portuguese\n  + Hungarian\n  + Polish\n\n# CHANGE THE GAME WITH US\n\n## Sneakers are just the beginning\n\nFoot Locker, Inc. is proud to celebrate sneaker and youth culture around the globe through a variety of brands: Foot Locker, Kids Foot Locker, Champs Sports, WSS, and atmos. No matter where you are in your career, we want to help you find purpose in your passions and excel.  \n EXPLORE BRANDS ❯\n\nFoot Locker   Kids Foot Locker   Champs Sports   WSS   atmos\n\n## FEATURED JOBS SEARCH [...] I love that Foot Locker is a melting pot of different walks of life and how our culture embraces values such as integrity and leadership. Adhering to these ideals creates a united spirit where collaboration is valued, and innovation is encouraged. It makes for a very energetic, vibrant, and constantly evolving environment. Henry Ford quoted, \"Coming together is the beginning. Keeping together is progress. Working together is success.\" At Foot Locker, Inc., those values truly ring true, one sneaker at a time!  \n  \n Soulla T. Training Supervisor  \n-Foot Locker EMEA\n\nI would recommend Team Edition to anyone! I have an excellent manager who understands me, and the company offers great benefits and really cares about the people.  \n  \nMaria Eva G. Screen Print  \n-Foot Locker NA [...] Greatest Workplaces for Parents and Families  \nBy Newsweek\n\n2023 North America Winner\n\nCandidate Experience Awards  \nBy Talent Board\n\n2022 EMEA Winner\n\nCandidate Experience Awards  \nBy Talent Board\n\n2022 Asia Pacific Winner\n\nCandidate Experience Awards  \nBy Talent Board\n\nSee jobs by:\n\n Categories   Locations\n\n## Join Our Talent Community\n\nNot ready to apply or dream job not available? Connect with us for periodic updates about career opportunities!\n\nJoin Our Talent Community ❯",
+                "source_priority": 1,
+                "domain": "careers.footlocker.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 156246,
+        "claim": "Edmund H. North was a songwriter.",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "Edmund H. North(1911-1990)",
+                "url": "https://m.imdb.com/name/nm0636002",
+                "content": "He was a writer and actor, known for Patton (1970), In a Lonely Place (1950) and The Day the Earth Stood Still (1951).",
+                "source_priority": 1,
+                "domain": "m.imdb.com"
+            },
+            {
+                "title": "Edmund H. North - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Edmund_H._North",
+                "content": "American screenwriter (1911–1990)\n\nEdmund Hall North (March 12, 1911 – August 28, 1990) was an American screenwriter who shared an Oscar for Best Original Screenplay with Francis Ford Coppola in 1970 for their script for Patton \"Patton (film)\").\n\nNorth wrote the screenplay for the 1951 science-fiction classic The Day the Earth Stood Still and is credited with creating the famous line from the film, \"Klaatu barada nikto\".\n\nHe was a son of Bobby North and Stella Maury who performed in vaudeville and the Ziegfeld Follies. North began writing plays while attending Culver Military Academy in Indiana and at Stanford University. As a major \"Major (United States)\") in the U.S. Army Signal Corps during World War II, he made training and educational films. [...] North was a president of the screen branch of the Writers Guild of America in which he served on more than 40 committees, including the contract-bargaining panel.\n\nNorth and his wife, Collette had two daughters. He lived in Brentwood, Los Angeles, and was 79 when he died.\n\n## Credits (alone or in collaboration)\n\n[edit\")] [...] Mark Boal (2012)  Spike Jonze (2013)  Wes Anderson & Hugo Guinness (2014)  Tom McCarthy \"Tom McCarthy (director)\") & Josh Singer (2015)  Barry Jenkins & Tarell Alvin McCraney (2016)  Jordan Peele (2017)  Bo Burnham (2018)  Bong Joon-ho & Han Jin-won (2019)  Emerald Fennell (2020)  Adam McKay & David Sirota (2021)  Daniel Kwan & Daniel Scheinert \"Daniels (directors)\") (2022)  David Hemingson (2023)  Sean Baker (2024)  Ryan Coogler (2025) |    |  v  t  e  Valentine Davies Award |  |  Mary C. McCall Jr. (1962)  Allen Rivkin (1963)  Morgan Cox (1964)  James R. Webb \"James R. Webb (writer)\") (1965)  Leonard Spigelgass (1966)  Edmund H. North (1967)  George Seaton (1968)  Dore Schary (1969)  Richard Murphy \"Richard Murphy (screenwriter)\") (1970)  Dan Taradash (1971)  Michael Blankfort & Norman",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Edmund H. North(1911-1990)",
+                "url": "https://www.imdb.com/name/nm0636002",
+                "content": "He was a writer and actor, known for Patton (1970), In a Lonely Place (1950) and The Day the Earth Stood Still (1951). Writer (1951 screenplay)",
+                "source_priority": 1,
+                "domain": "imdb.com"
+            },
+            {
+                "title": "Edmund H. North - Movies, Biography, News, Age & Photos | BookMyShow",
+                "url": "https://in.bookmyshow.com/person/edmund-h-north/IEIN003451",
+                "content": "Share\n\nAbout\n\nEdmund H. North was an American screen writer, possibly known for his prolific credits in numerous Hollywood projects. He had written scripts for nearly 33 movies and TV series. His major credits include ‘H.M.S. Defiant’, ‘12 O’clock High’ and ‘I Dream Too Much’. He had also made his appearance in a TV movie ‘Gideon's Trumpet’. He had also worked as a president of the screen branch of the Writers Guild of America, West. He died on August 28,1990at the age of 79.\n\nRead More\n\nPeers & More\n\nStanley Mann\n\nScreenplay Writer\n\nS.K. Lauren\n\nJames Gow\n\nFamily\n\nCollette North\n\nSpouse\n\nEleanor Hall\n\nSpouse\n\nPopular Movies\n\nView All\n\nThe Day The Earth Stood Still\n\nPatton\n\n1. Home\n2. Person\n3. Edmund H. North [...] Skip to main content\n\nSearch for Movies, Events, Plays, Sports and Activities\n\nMovies\nStream\nEvents\nPlays\nSports\nActivities\n\nListYourShow\nCorporates\nOffers\nGift Cards\n\nDetect my location\n\nPopular Cities\n\n Mumbai\n\n  Mumbai\n Delhi-NCR\n\n  Delhi-NCR\n Bengaluru\n\n  Bengaluru\n Hyderabad\n\n  Hyderabad\n Chandigarh\n\n  Chandigarh\n Ahmedabad\n\n  Ahmedabad\n Pune\n\n  Pune\n Chennai\n\n  Chennai\n Kolkata\n\n  Kolkata\n Kochi\n\n  Kochi\n\nView All Cities\n\nEdmund H. North\n\n|  |  |\n --- |\n| Also known as: | Edmund Hall North |\n| Occupation: | Screenplay • Writer |\n| Born: | March 12, 1911 |\n| Birthplace: | Manhattan, New York, United States Of America |\n| Spouse: | Collette North, Eleanor Hall |\n|\n\nShare\n\nAbout",
+                "source_priority": 1,
+                "domain": "in.bookmyshow.com"
+            },
+            {
+                "title": "Edmund H. North",
+                "url": "https://josephcrusejohnson.blogspot.com/2012/06/edmund-h-north.html",
+                "content": "North began writing plays while attending Culver Military Academy in Indiana and at Stanford University. As a major in the U.S. Army Signal Corps during",
+                "source_priority": 1,
+                "domain": "josephcrusejohnson.blogspot.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 161906,
+        "claim": "Alan Shepard served in the US Navy.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "SUPPORTED",
+        "sources": [
+            {
+                "title": "#VeteranOfTheDay Navy Veteran Alan Shepard - VA News",
+                "url": "https://news.va.gov/109353/veteranoftheday-navy-alan-shepard",
+                "content": "Shepard served as an operations officer of the night fighter unit, Flight Squadron 193, at Moffett Field, California, and flew Banshee jets. He returned to the Pacific to serve aboard the carrier USS Oriskany, and then served as a test pilot and instructor at Patuxent. He then attended the Naval War College in Newport, Rhode Island. After his graduation in 1957, he was assigned as an aircraft readiness officer in the Atlantic fleet as a member of the commander-in-chief staff. [...] Once Shepard graduated, he served aboard USS Cogswell, a destroyer in the Pacific, during World War II. In January 1946, he completed flight training at the Naval Air Station Corpus Christi in Texas. One year later, he was sent to the Naval Air Station Pensacola in Florida for advanced flight training. When he earned his naval aviator wings, his father pinned them on his chest. With his wings, he served on aircraft carriers in the Mediterranean before enrolling in the Navy Test Pilot School at Patuxent, Maryland, in 1950. Upon graduation, he became a test pilot. [...] Alan B. Shepard Jr. was destined for a career in the military. His father, Alan Shepard Sr., became a member of the National Guard in 1915 and served in the American Expeditionary Force in France during World War I. He was recalled to active duty during World War II, reaching the rank of lieutenant colonel. Shepard Jr., born in November 1923, grew up in East Derry, New Hampshire. He excelled in school, skipping sixth and eighth grade, and easily passed the Naval Academy entrance exam. At 16, he enrolled in Navy prep school Admiral Farragut Academy because he was too young to attend the Naval Academy. He graduated from the United States Naval Academy in 1944.",
+                "source_priority": 5,
+                "domain": "news.va.gov"
+            },
+            {
+                "title": "USNS Alan Shepard (T-AKE 3)",
+                "url": "https://www.navysite.de/ake/ake3.htm",
+                "content": "Shepard graduated from the U.S. Naval Academy in Annapolis, Md., in 1944. He served aboard destroyers in the Pacific during World War II and later entered flight training, receiving his designation as a naval aviator in 1947. Shepard served several tours in fleet squadrons and was selected to attend the Navy Test Pilot School in 1950. He logged more than 8,000 hours of flying time.  \n  \n In 1959, Shepard was one of seven men chosen by NASA for the Mercury manned space flight program. Two years later, he became the first American to journey into space in the Freedom 7 spacecraft launched by a Redstone rocket on a suborbital flight. He reached an altitude of 116 miles. [...] In 1963, he was designated chief of the Astronaut Office with responsibility for monitoring the coordination, scheduling and control of all activities involving NASA astronauts. Shepard made his second space flight as spacecraft commander on Apollo 14 in 1971. He was accompanied on the third U.S. lunar landing mission by Stuart A. Roosa, command module pilot, and Edgar D. Mitchell, lunar module pilot. Shepard logged 216 hours and 57 minutes in space, of which 9 hours and 17 minutes were spent in lunar surface extravehicular activity. He resumed his duties as chief of the Astronaut Office in June 1971 and served in this capacity until he retired from NASA and the Navy on Aug. 1, 1974. [...] After his Navy and NASA careers, he entered private business in Houston and served as the president of the Mercury Seven Foundation, a non-profit organization now known as the Astronaut Scholarship Foundation that provides college science scholarships for deserving students. Shepard died July 21, 1998, at the age of 74.",
+                "source_priority": 1,
+                "domain": "navysite.de"
+            },
+            {
+                "title": "Alan Shepard - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Alan_Shepard",
+                "content": "Shepard was chief of the Astronaut Office from November 1963 to August 1969 (the approximate period of his grounding), and from June 1971 until April 30, 1974. On August 25, 1971, he was promoted to rear admiral#Rear_admiral \"Rear admiral (United States)\"), the first astronaut to reach that rank. He retired from the United States Navy and NASA on July 31, 1974.\n\n## Early life\n\n[edit] [...] > The President of the United States of America takes pleasure in presenting the Navy Distinguished Service Medal to Captain Alan Bartlett Shepard, Jr. (NSN: 0-389998), United States Navy, for exceptionally meritorious and distinguished service in a position of great responsibility to the Government of the United States, as Spacecraft Commander for the Apollo 14 flight to the Fra-Mauro area of the Moon during the period 31 January 1971 to 9 February 1971. Responsible for the on-board control of the spacecraft command module _Kittyhawk_ and the lunar module _Antares_ in the gathering of scientific data involving complex and difficult instrumentation positing and sample gathering, including a hazardous two-mile traverse of the lunar surface, Captain Shepard, by his brilliant performance, [...] Shepard graduated from Pinkerton Academy in 1940. Because World War II was already raging in Europe, his father wanted him to join the Army. Shepard chose the Navy instead. He easily passed the entrance exam to the United States Naval Academy at Annapolis in 1940 but at sixteen was too young to enter that year. The Navy sent him to the Admiral Farragut Academy, a prep school for the Naval Academy from which he graduated with the Class of 1941.( Tests administered at Farragut indicated an IQ of 145 but his grades were mediocre.(",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Veteran Tributes",
+                "url": "http://veterantributes.org/TributeDetail.php?recordID=340",
+                "content": "| |  |  |  --- | | Alan  B.  Shepard,  Jr. | | |  |  Ribbons | |  | | Rank, Service | | Rear Admiral O-8,  U.S. Navy | | Veteran of: | | |  |  | U.S. Naval Academy 1941-1944 U.S. Navy 1944-1974 NASA Astronaut 1959-1974 World War II 1944-1945 Cold War 1945-1974 Korean War 1952-1953 | | | Tribute: | | | Alan Shepard was born on November 18, 1923, in East Derry, New Hampshire. He was commissioned an Ensign through the U.S. Naval Academy on June 7, 1944, graduating a year early due to World War II. His first assignment was aboard the destroyer USS Cogswell (DD-651) in the Pacific Theater during the final year of the war. After the war, Shepard attended pilot training and was designated a Naval Aviator in 1947. His next assignment was with VF-4B (later redesignated VF-42) at NAS Oceana, [...] the Gemini program when he was taken off flight status due to an inner ear problem. He was restored to flight status in May 1969 and was selected as commander of the Apollo 14 mission. He flew into space for the second and last time from January 31 to February 9, 1971, on the third lunar landing mission. Shepard was the 5th person to walk on the moon. He resumed his duties as Chief of the Astronaut Office in June 1971 and served in this position until his retirement from NASA and the U.S. Navy on August 1, 1974. He accumulated over 8,000 flying hours during his Navy career and 216 hours in space as a NASA Astronaut. Alan married the former Louise Brewer of Kennett Square, Pennsylvania, on March 3, 1945, and they were married until his death on July 21, 1998. Louise followed him in death 5",
+                "source_priority": 1,
+                "domain": "veterantributes.org"
+            },
+            {
+                "title": "Admiral Alan B. Shepard, Jr., USN | Academy of Achievement",
+                "url": "https://achievement.org/achiever/admiral-alan-shepard-jr",
+                "content": "Alan B. Shepard, Jr. was born and raised in East Derry, New Hampshire. His father was a retired Army officer. Alan grew up on the family farm and attended East Derry’s one-room schoolhouse. As a boy he did odd jobs at the local airfield to learn about airplanes. An excellent student, Shepard won an appointment to the U.S. Naval Academy at Annapolis. After graduation, Ensign Shepard served on the destroyer Cogswell during the closing months of World War II. At war’s end, he married Louise Brewer, whom he had met while attending the Naval Academy. Shepard was so eager to receive his wings and pilot’s license that he studied at a civilian flying school in his spare time while attending naval flight training at Corpus Christi, Texas and Pensacola, Florida. After receiving his wings, he served [...] In 1950, Shepard entered the U.S. Navy Test Pilot School in Patuxent, Maryland. After qualifying as a test pilot, he tested high-altitude aircraft and in-flight fueling systems, and made some of the first landings on angled carrier decks. He served as operations officer of the 193rd Fighter Squadron on two tours of the Western Pacific, and as an instructor at the Navy Test Pilot School. After graduation from the Naval War College at Newport, Rhode Island in 1958, Alan Shepard became aircraft readiness officer on the staff of the Commander in Chief of the Atlantic Fleet.\n\nOn April 9, 1959, NASA introduced its first astronaut class, the Mercury 7. Front row, left to right: Walter M. Schirra, Jr., Donald K.",
+                "source_priority": 1,
+                "domain": "achievement.org"
+            }
+        ]
+    },
+    {
+        "claim_id": 2466,
+        "claim": "Cheese in the Trap (TV series) stars Batman.",
+        "ground_truth": "REFUTED",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "Cheese in the Trap (TV series) - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Cheese_in_the_Trap_(TV_series)",
+                "content": "Cheese in the Trap (Korean: 치즈인더트랩) is a South Korean television series adapted from a webtoon starring Park Hae-jin, Kim Go-eun, Seo Kang-joon, Lee Sung-kyung, Nam Joo-hyuk, and Park Min-ji. It aired on the cable network tvN on Mondays and Tuesdays for 16 episodes from 4 January to 1 March 2016. The series is based on the webtoon of the same name, serialized on Naver Webtoon from 2010 to 2016, although it featured an original ending since the webtoon had not been completed at the time of filming.\n\n## Synopsis\n\n[edit&action=edit&section=1 \"Edit section: Synopsis\")] [...] ## Film\n\n[edit&action=edit&section=13 \"Edit section: Film\")]\n\nSee also: Cheese in the Trap (film) \"Cheese in the Trap (film)\")\n\nThe series was adapted into a film by the same name, starring Park Hae-jin opposite with actress Oh Yeon-seo, which was released in March 2018.\n\n## References\n\n[edit&action=edit&section=14 \"Edit section: References\")] [...] [edit&action=edit&section=1 \"Edit section: Synopsis\")]\n\nThe drama focuses on the life and relationships of a group of university students, particularly the difficult relationship between hard-working scholarship student Hong Seol (Kim Go-eun) and a deceptive senior, Yoo Jung (Park Hae-jin).",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Cheese in the Trap (TV Series 2016)",
+                "url": "https://m.imdb.com/title/tt4741110",
+                "content": "Cheese in the Trap: With Park Hae-jin, Kim Go-eun, Seo Kang-joon, Lee Sung-kyung. A college student balances her studies and a part-time job with a",
+                "source_priority": 1,
+                "domain": "m.imdb.com"
+            },
+            {
+                "title": "Cheese in the Trap Full Cast & Crew",
+                "url": "https://mydramalist.com/14457-cheese-in-the-trap/cast",
+                "content": "Main Role · Kim Go Eun · Hong Seol. Main Role · Park Hae Jin · Yoo Jung. Main Role · Seo Kang Jun · Baek In Ho. Main Role · Lee Sung Kyoung · Baek In Ha. Main",
+                "source_priority": 1,
+                "domain": "mydramalist.com"
+            },
+            {
+                "title": "Cheese in the Trap (2016) - MyDramaList",
+                "url": "https://mydramalist.com/14457-cheese-in-the-trap",
+                "content": "Kim Go Eun\n\n  Hong Seol\n\n  Main Role\n Park Hae Jin in Cheese in the Trap Korean Drama\n\n  Park Hae Jin\n\n  Yoo Jung\n\n  Main Role\n Seo Kang Jun in Cheese in the Trap Korean Drama\n\n  Seo Kang Jun\n\n  Baek In Ho\n\n  Main Role\n Lee Sung Kyoung in Cheese in the Trap Korean Drama\n\n  Lee Sung Kyoung\n\n  Baek In Ha\n\n  Main Role\n Nam Joo Hyuk in Cheese in the Trap Korean Drama\n\n  Nam Joo Hyuk\n\n  Kwon Eun Taek\n\n  Support Role\n Park Min Ji in Cheese in the Trap Korean Drama\n\n  Park Min Ji\n\n  Jang Bo Ra\n\n  Support Role\n\nView all (48)\n\n### Photos\n\nView all (83)\n\nCheese in the Trap Korean Drama photo\n\nCheese in the Trap Korean Drama photo\n\nCheese in the Trap Korean Drama photo\n\nCheese in the Trap Korean Drama photo\n\nCheese in the Trap Korean Drama photo\n\nCheese in the Trap Korean Drama photo\n\n### Reviews [...] Country: South Korea\n Type: Drama\n Episodes: 16\n Aired: Jan 4, 2016 - Mar 1, 2016\n Aired On: Monday, Tuesday\n Original Network: tvN\n Duration: 1 hr. 5 min.\n Score: 7.3 (scored by 58,874 users)\n Ranked: #8548\n Popularity: #87\n Content Rating: 15+ - Teens 15 or older\n Watchers: 123,202\n Favorites: 0\n\n### Where to Watch Cheese in the Trap\n\nApple TV\n\nApple TV\n\nFree\n\nDisney+ Hotstar\n\nDisney+ Hotstar\n\nSubscription (sub)\n\nNetflix\n\nNetflix\n\nSubscription (sub)\n\nWeTV\n\nWeTV\n\nFree (sub)\n\nViki\n\nViki\n\nFree (sub)\n\niQIYI\n\niQIYI\n\nFree (sub)\n\nK-DRAMA\n\nK-DRAMA\n\nFree\n\nTubi\n\nTubi\n\nFree (sub)\n\nPrime Video\n\nPrime Video\n\nSubscription (sub)\n\nRoku\n\nRoku\n\nFree (sub)\n\n### Cast & Credits\n\nAdd Cast\n\n Kim Go Eun in Cheese in the Trap Korean Drama\n\n  Kim Go Eun\n\n  Hong Seol [...] Top Actors Add New Person\n\n   News\n\n  ### Lin Yi and Lu Yu Xiao's 'When I Meet the Moon' announces premiere date\n\n  4 hours ago\n\n   Articles\n\n  ### Jisoo, Uhm Ji Won, Ahn Eun Jin, Heo Sung Tae join Park Bo Gum in 'The Village Barber 2'\n\n  3 hours ago\n\n   News\n\n  ### Shin Sae Kyeong’s agency confirms jail term for individual who harassed her\n\n  8 hours ago\n Community NEW\n\n  Feeds Lists Groups NEW Forums Contributors Games Stars Leaderboard NEW\n Calendar\n\n# Cheese in the Trap (2016)\n\n치즈인더트랩 ‧ Drama ‧ 2016\n\n Details\n Episodes\n Cast\n Reviews\n Recs\n Photos\n Discussions\n Feed\n\nEdit this Page\n\nEdit Information\n\nPrimary Details Titles Cover Image Related Titles Cast Crew Genres Tags Release Information Services External Links Production Information\nReport",
+                "source_priority": 1,
+                "domain": "mydramalist.com"
+            },
+            {
+                "title": "Cheese in the Trap (Movie) | Watch with English Subtitles & More",
+                "url": "https://www.viki.com/movies/36785c-cheese-in-the-trap-movie",
+                "content": "Park Hae Jin. Main Cast · Oh Yeon Seo. Main Cast · Park Ki Woong. Supporting Cast · Yoo In Young. Supporting Cast · Oh Jong Hyuk. Supporting Cast · Sandara Park.",
+                "source_priority": 1,
+                "domain": "viki.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 103758,
+        "claim": "Dulquer Salmaan received a Filmfare Award nomination for Best Actor.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "SUPPORTED",
+        "sources": [
+            {
+                "title": "Dulquer Salmaan - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Dulquer_Salmaan",
+                "content": "Salmaan next release that year was Anwar Rasheed's Malayalam film Ustad Hotel opposite Nithya Menen. The film, which received the National Film Award for Best Popular Film Providing Wholesome Entertainment, was also a major commercial success at the box office. He received praises for his portrayal of Faizy a budding chef, and a critic of Sify noted, \"Dulquer continues his fine form following his impressive debut in Second Show\". For his performance, Salmaan won the Filmfare Award for Best Male Debut – Malayalam, in addition to his first nomination for the Filmfare Award for Best Actor – Malayalam. His last film of the year was Theevram, a Malayalam film directed by Roopesh Peethambaran. The film was a box office failure. [...] In 2018, Salmaan expanded beyond Malayalam films. He first made his Telugu film debut with Mahanati, playing Gemini Ganesan opposite Keerthy Suresh, who played Savitri \"Savitri (actress)\"). His performance earned him the Filmfare Critics Award for Best Actor – Telugu, in addition to his first nomination for the Filmfare Award for Best Actor – Telugu. The film emerged as one of the highest grossing Telugu film of all time. Hemnath Kumar noted, \"Dulquer is terrific as Ganesan, and it is his charm and flamboyance that pours life into the narrative throughout the first half.\" Following this, he made his debut in Hindi films with Karwaan, co-starring Irrfan Khan, Mithila Palkar and Kriti Kharbanda. The film was a moderate success at the box office. Anna MM Vetticad noted, \"Dulquer gives a [...] ## Accolades\n\nMain article: List of awards and nominations received by Dulquer Salmaan\n\nSalmaan has received the Kerala State Film Award for Best Actor for Charlie. Additionally, he has won five Filmfare Awards South out of eleven nominations: Best Male Debut – South for Ustad Hotel and Vaayai Moodi Pesavum, Best Actor Critics – Malayalam for Kali and Kammatipaadam, and Best Actor Critics – Telugu for Mahanati and Sita Ramam. He has also won Gaddar Telangana State Film Award – Special Jury for Lucky Baskhar.\n\n## References",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Dulquer Salman - Best Malayalam Actor in Leading Role Male Nominee",
+                "url": "https://www.filmfare.com/awards/filmfare-awards-south-2018/malayalam/nominations/best-actor-male/dulquer-salman",
+                "content": "Dulquer Salman is one of the 5 nominated Malayalam actors for the Best actor in leading role(male) of 2017 category at Filmfare Awards South 2018.",
+                "source_priority": 1,
+                "domain": "filmfare.com"
+            },
+            {
+                "title": "List of awards and nominations received by Dulquer Salmaan - Wikiwand",
+                "url": "https://www.wikiwand.com/en/articles/List_of_awards_and_nominations_received_by_Dulquer_Salmaan",
+                "content": "| Vanitha Film Awards | Best Star Pair | Vikramadithyan | Won | [citation needed] |\n| Vijay Awards | Best Debut (Male) | Vaayai Moodi Pesavum | Won | (./List_of_awards_and_nominations_received_by_Dulquer_Salmaan#cite_note-10) |\n| Vikatan Awards | Won | [citation needed] |\n| 2016 | Asianet Film Awards | Most Popular Actor | Charlie \"Charlie (2015 Malayalam film)\") | Won | [citation needed] |\n| Filmfare Awards South | Best Actor – Malayalam | Nominated | (./List_of_awards_and_nominations_received_by_Dulquer_Salmaan#cite_note-Filmfare_actor-11) |\n| Kerala State Film Awards | Best Actor | Won | (./List_of_awards_and_nominations_received_by_Dulquer_Salmaan#cite_note-:0-12) |\n| South Indian International Movie Awards | Best Actor | Nominated | [citation needed] | [...] Top Qs\n\nTimeline\n\nChat\n\nPerspective\n\n# List of awards and nominations received by Dulquer Salmaan\n\nFrom Wikipedia, the free encyclopedia\n\nRemove ads\n\nDulquer Salmaan (/d̪ulkʰr̩ salmaːn/; born 28 July 1983), is an Indian actor, playback singer and film producer who predominantly works in Malayalam films in addition to Tamil, Telugu and Hindi films. He graduated with a bachelor's degree in business management from Purdue University and worked as a business manager in Dubai before pursuing a career in acting. Dulquer is a recipient of several awards including, five Filmfare Awards South, a Kerala State Film Award, a Kerala Film Critics Association Award, and a Telangana Gaddar Film Award\n\nQuick facts Awards and nominations, Award ...\n\nDulquer Salmaan awards and nominations [...] | 2014 | Asianet Film Awards | Star of the Year | Won | [citation needed] |\n| Asiavision Awards | Performer of The Year | Bangalore Days, Vikramadithyan | Won | [citation needed] |\n| 2015 | Asianet Film Awards | Star of the Year | Won | [citation needed] |\n| Filmfare Awards South | Best Actor – Malayalam | Njaan | Nominated | [citation needed] |\n| Best Debut (Male) | Vaayai Moodi Pesavum | Won | (./List_of_awards_and_nominations_received_by_Dulquer_Salmaan#cite_note-Filmfare-8) |\n| South Indian International Movie Awards | Nominated | (./List_of_awards_and_nominations_received_by_Dulquer_Salmaan#cite_note-siima.in-9) |\n| Best Actor | Njaan | Nominated | (./List_of_awards_and_nominations_received_by_Dulquer_Salmaan#cite_note-siima.in-9) |",
+                "source_priority": 1,
+                "domain": "wikiwand.com"
+            },
+            {
+                "title": "Dulquer Salmaan - Awards",
+                "url": "https://www.imdb.com/name/nm4921260/awards",
+                "content": "Nominee Filmfare Award - Telugu Film Industry Best Actor Lucky Baskhar. Sita Ramam (2022) 2023 Winner Filmfare Award - Telugu",
+                "source_priority": 1,
+                "domain": "imdb.com"
+            },
+            {
+                "title": "Dulquer Salmaan: Biography, Age, Movies, Family, Photos, Latest News - Filmy Focus",
+                "url": "https://filmyfocus.com/celebs/dulquer-salmaan",
+                "content": "In 2019, he starred as Oru Yamada in Premakadha, a Malayalam romantic comedy directed by B.C. Noufal. which was a big failure. After Karwaan, Salman’s next Bollywood film The Zoya Factor was released in September 2019. Abhishek Sharma’s film adaptation of Anuja Chauhan’s novel Zoya Factor did not do well at the box office, but Salman’s performance was appreciated. The Times of India stated, “From playful to intense, Dulquer steals the show as he is absolutely brilliant in his role. Salma’s 2020 projects included the Tamil film Kannum Kannum Kollaiyadithaal, which earned her her first nomination for the Filmfare Award for Best Actor. In 2020, his production company Wayfarer Films began operations. Her first project released as a producer and actor was the family drama Varane Avashyamund in [...] In 2015, he starred opposite Nithya Menen in two films – Jenus Mohamed’s romantic comedy 100 Days of Love and Mani Ratnam’s Tamil romantic drama O Kadhal Kanmani. The Hindu critic Baradwaj Rangan wrote of Salman’s performance, “Dulquer Salmaan ticks all the boxes on the ‘Could you be the next Madhavan?'” questionnaire, although he believed that the film mostly belonged to Menen. Salmaan next starred in Charlie (2015), starring Martin Prakkat. The film won eight Kerala State Film Awards, including Best Actor for Salmaan and his third nomination for Best Actor – Malayalam at Filmfare. [...] In Anjali Menon’s romantic comedy-drama Bangalore Days (2014), Salmaan played Arjun’s cousins, Nivin Pauly and Nazriya Nazim. The film received positive reviews and became one of the highest-grossing Malayalam films of all time, grossing approximately ₹500 million (US$6.3 million). Later that year, she starred opposite Unni Mukundan in Lal Jose’s Vikramadithyan. He then starred in Renjith’s period drama Njaan (2014), which he called his “toughest film ever”. His performance received positive reviews and earned him several accolades, including a second Best Actor – Malayalam nomination at Filmfare.",
+                "source_priority": 1,
+                "domain": "filmyfocus.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 181197,
+        "claim": "Southpaw was the fighting style Mike Tyson used.",
+        "ground_truth": "REFUTED",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "How Mike Tyson's Unique Boxing Style Worked ...",
+                "url": "https://www.facebook.com/gangdoeletro/posts/how-mike-tysons-unique-boxing-style-worked-miketyson-boxingskills/1631563685206582",
+                "content": "Tyson would sync his head movement, known as the \"windshield wiper head movement,\" to shift from an orthodox to a southpaw stance.",
+                "source_priority": 1,
+                "domain": "facebook.com"
+            },
+            {
+                "title": "Mike Tyson - Film Study : r/Boxing",
+                "url": "https://www.reddit.com/r/Boxing/comments/2qa35i/mike_tyson_film_study",
+                "content": "Mike Tyson was a switch hitter. He had the ability to switch to southpaw and punch off of that stance faster and more effectively than anyone ...Read more",
+                "source_priority": 1,
+                "domain": "reddit.com"
+            },
+            {
+                "title": "Mike Tyson's signature combination isn't just raw power",
+                "url": "https://www.instagram.com/reel/DULtgogCYX7?hl=en",
+                "content": "moving from an orthodox stance into a southpaw position. son used his peek-a-boo defense, constant head movement, and explosive footwork …",
+                "source_priority": 1,
+                "domain": "instagram.com"
+            },
+            {
+                "title": "What Made Mike Tyson So Good?",
+                "url": "https://www.youtube.com/watch?v=nbK_HqST7es",
+                "content": "[5:18] was an incredibly dangerous position for both Tyson and his opponent. But the beauty of this open, staggered stance was that Tyson could expertly transfer out of it into any angle he chose.\n[5:29] Far from a wild brawler, Tyson knew each position inside and out and chose the perfect punches to accompany his switching stances.\n[5:38] To explain the nuances of all of them in depth would take several videos, but let's take a minute to really understand just how versatile Tyson was and how he\n[5:45] knew every stance and every angle inside and out. Tyson could transition into an open southpaw stance with his right foot [...] [9:19] direction. Rooney taught this as a technique to help escape the ropes, and it worked beautifully.\n[9:26] In this fight, Tyson's opponent had him backed up against the ropes. Tyson turns off angle, finding a path around his opponent's guard and landing a short,\n[9:35] jarring uppercut. Having placed his lead foot outside his opponents, he can now continue stepping around to stay one\n[9:42] step ahead. A short hook sends his opponent crashing to the ground.\n[9:49] [Music]\n[9:54] Here, Tyson uses the same technique to escape the ropes once again. This time, stepping outside from a southpaw stance.\n[10:02] He then throws his signature body hook uppercut combination to finish the fight. Now, let's look at the insane knockdown mentioned earlier. Tyson's [...] [5:53] inside, a dominant angle to attack with your lead hand. An open southpaw stance with his right foot outside, a dominant angle from which to attack with your rear hand.\n[6:03] An orthodox position almost completely behind his opponent. pretty much advantageous in every way possible. A southpaw position almost completely behind his opponent, even more dominant.\n[6:14] He would sometimes shuffle right past his opponent and end up in a closed southpaw stance. Kind of like when you go out of screen on an old video game\n[6:22] and end up on the other side. Many of his opponents mistook Tyson's aggression for stupidity. But he had one of the greatest ring IQs in boxing history.\n[6:31] Tyson could seamlessly change stances by shuffling or stepping in any direction.",
+                "source_priority": 1,
+                "domain": "youtube.com"
+            },
+            {
+                "title": "Peek-a-boo (boxing style) - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Peek-a-boo_(boxing_style)",
+                "content": "Floyd Patterson, the first fighter to use the peek-a-boo effectively, becoming Olympic gold medalist and two-time Heavyweight Champion of the world. Also, the first man to ever win back the heavyweight championship.\n  + Tracy Harris Patterson\n Kevin Rooney \"Kevin Rooney (boxer)\"), Mike Tyson's former trainer, is an expert in peek-a-boo boxing, having once been a Golden Gloves champion.\n  + Omar Sheika\n  + Vinny Paz\n José Torres \"José Torres (boxer)\"), who was trained and managed by D'Amato, won the silver medal in the 1956 Melbourne Summer Olympics, and won the Light Heavyweight world title by defeating Willie Pastrano.\n Mike Tyson, whose use of the style is probably the most famous example, was notorious for his punching ability and defense. [...] | Punches \"Punch (combat)\") |  Jab  Cross \"Cross (boxing)\")  Hook \"Hook (boxing)\") (Swing \"Swing (boxing)\"))  Uppercut  Overhand  Counterpunch \"Counterpunch (boxing)\") (Cross-counter)  Bolo punch  Short straight-punch  Rabbit punch  Russian hook  Liver shot  Below the belt |\n| Styles and technique |  Bob and weave  Bobbing \"Bobbing (boxing)\")  Head fake  Slipping  One-two combo  Check hook  Peek-a-boo)  Rope-a-dope  Footwork \"Footwork (martial arts)\")  Orthodox stance  Southpaw stance |\n| Promotions |  Golden Boy Promotions  MP Promotions  Matchroom Boxing  Mayweather Promotions  MF Pro  Misfits Boxing  Most Valuable Promotions  Premier Boxing Champions  Top Rank, Inc.  Wasserman Boxing  World of Boxing  Zuffa Boxing | [...] ## Punches by the numbers\n\n[edit&action=edit&section=4 \"Edit section: Punches by the numbers\")]\n\nFighters would pick combinations from a series of numbered punches:\n\n1. Left hook\n2. Right cross/hook\n3. Left uppercut\n4. Right uppercut\n5. Left hook to the body\n6. Right hand to the body\n7. Jab to the head\n8. Jab to the body\n\nInstructing a fighter in the corner (and shouting from ringside) was made simpler by shouting numbered combinations. Probably the most famous example was Mike Tyson's devastating 6-4.\n\n## Known practitioners\n\n[edit&action=edit&section=5 \"Edit section: Known practitioners\")]\n\nIn alphabetical order (with their respective trainees):",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            }
+        ]
+    },
+    {
+        "claim_id": 90158,
+        "claim": "Ed Wood is about the eponymous actor.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "Ed Wood (film) - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Ed_Wood_(film)",
+                "content": "Ed Wood is a 1994 American biographical film directed and produced by Tim Burton and starring Johnny Depp as the eponymous cult filmmaker. The film concerns the period in Wood's life when he made his best-known films as well as his relationship with actor Bela Lugosi, played by Martin Landau. Sarah Jessica Parker, Patricia Arquette, Jeffrey Jones, Lisa Marie \"Lisa Marie (actress)\"), and Bill Murray are among the supporting cast. [...] In 1952, aspiring writer and director Ed Wood is struggling to break into the film industry. After learning that producer George Weiss \"George Weiss (producer)\") is trying to purchase Christine Jorgensen's life story, Ed meets with Weiss to direct a now fictionalized film titled I Changed My Sex! but is rejected. Ed then meets his longtime idol, horror film actor Bela Lugosi, whom he befriends. Ed persuades Weiss to let him direct by arguing that having a star in the film would sell tickets, and they could sign the financially struggling Lugosi for a low price. Ed shows the film's completed script to his girlfriend, Dolores Fuller, and reveals that he is secretly a transvestite (having worn women's clothing for personal comfort since childhood), but Fuller struggles to accept this. [...] Martin Landau as Bela Lugosi: An old popular horror film actor whom Ed helps. Rick Baker \"Rick Baker (makeup artist)\") created Landau's prosthetic makeup. Baker did not use extensive make-up appliances, only enough to resemble Lugosi and allow Landau to use his face to act and express emotion, which consisted of a set of ears, nose, chin, and an appliance that covered his upper lip. For research, Landau watched 25 of Lugosi's films and seven interviews between 1931 and 1956. Landau did not want to deliver an over-the-top performance: \"Lugosi was theatrical, but I never wanted the audience to feel I was an actor chewing the scenery... I felt it had to be Lugosi's theatricality, not mine.\"",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Ed Wood | Tim Burton Wiki - Fandom",
+                "url": "https://timburton.fandom.com/wiki/Ed_Wood",
+                "content": "Ed Wood is a 1994 American biographical comedy-drama film directed and produced by Tim Burton and starring Johnny Depp as the eponymous cult filmmaker.",
+                "source_priority": 1,
+                "domain": "timburton.fandom.com"
+            },
+            {
+                "title": "Ed Wood - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Ed_Wood",
+                "content": "In 1952, Wood was introduced to actor Bela Lugosi by friend and fellow writer-producer Alex Gordon \"Alex Gordon (writer-producer)\") (Wood's roommate at the time who was later involved in creating American International Pictures). Lugosi's son, Bela George Lugosi Jr., has been among those who felt Wood exploited the senior Lugosi's stardom, taking advantage of the fading actor when he could not afford to refuse any work. However, most documents and interviews with other Wood associates in Nightmare of Ecstasy suggest that Wood and Lugosi were genuine friends and that Wood helped Lugosi through the worst days of his clinical depression and drug addiction. Lugosi had become dependent on morphine as a way of controlling his debilitating sciatica over the years, and was in a poor mental state [...] Devil Girls – An unrealized 1967 Crime Drama about a drug-smuggling teenage girl gang who hang out at a seedy hamburger joint. Tor Johnson was to have played the brutish \"Chief\", a goon who works for a retired race car driver named \"Jockey\". It was based on Wood's eponymous novel.\n The Life of Mickey Cohen – A 1967 proposed Crime Drama Wood was working on, in which Paul Marco was supposed to play the infamous gangster (a full decade after Marco appeared in Plan 9 From Outer Space). (At this point, Wood's career became primarily focused on the pornographic industry.) [...] At the time of his death, Wood was working on a biographical screenplay based on the last years of actor Bela Lugosi to be called Lugosi Post Mortem, which was supposed to star actor Peter Coe as Lugosi, and Karl Johnson as his own father, Tor Johnson. The nearly completed script was left behind the last time Wood was evicted and is presumed to have been discarded in the trash. Wood was also working on a screenplay for a film called Venus De Milo, a mystery that would explain the famous statue's missing arms.",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Tim Burton's Ed Wood was released today in 1994 ...",
+                "url": "https://www.facebook.com/SaturdayNightmaresExpo/posts/tim-burtons-ed-wood-was-released-today-in-1994-bringing-together-johnny-depp-mar/1537437375086403",
+                "content": "Directed and produced by Tim Burton and starring Johnny Depp as the eponymous cult filmmaker. The film concerns the period in Wood's life …",
+                "source_priority": 1,
+                "domain": "facebook.com"
+            },
+            {
+                "title": "LA Sun Film Fest on Instagram: \"Ed Wood is a 1994 ...",
+                "url": "https://www.instagram.com/p/CA9IHTmMOz9",
+                "content": "Ed Wood is a 1994 American biographical comedy-drama film directed and produced by Tim Burton and starring Johnny Depp as the eponymous cult ...Read more",
+                "source_priority": 1,
+                "domain": "instagram.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 9692,
+        "claim": "Kaya Scodelario was nominated for two BAFTAs.",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "sources": [
+            {
+                "title": "Kaya Scodelario Explained",
+                "url": "https://everything.explained.today/Kaya_Scodelario",
+                "content": "Kaya Rose Scodelario -Davis (née Humphrey; born 13 March 1992) is a British actress. She first came to prominence co-starring on E4 's Skins (2007–2010, 2013), receiving ... Kaya Scodelario (born March 13, 1992) is a British actress. She became well-known for her role as Effy Stonem in the TV show Skins. She was nominated for two Golden Nymph... Kaya Scodelario is an English actress of Brazilian and English descent, born Kaya Rose Humphrey on 13 March 1992 in Haywards Heath, West Sussex, England. [1] She rose to... Complete Kaya Scodelario award history. All wins, nominations and industry recognition. Jan 27, 2026 · This year’s BAFTA film Awards nominations were announced today (January 27). The contenders for this year’s ceremony – which itself takes place on February 22 – were... Kaya Rose Scodelario (born 13 March 1992) [1] is a British actress and model. She first came to prominence co-starring on E4 's Skins (2007–2010, 2013), receiving two ... The 78th British Academy Film Awards, more commonly known as the BAFTAs , were held on 16 February 2025, honouring the best national and foreign films of 2024, at the... Kaya Scodelario Biography, Celebrity Facts and Awards - TV Guide Overview TV Listings Biography Credits Kaya Scodelario is a talented British actress who gained prominence for her compelling performances in both television and film. Who is Kaya Scodelario? Kaya Scodelario . Kaya Rose Scodelario -Davis (née Humphrey; 13 March 1992) is an English actress. She is known for her roles as Effy Stonem on the E4 teen drama Skins (2007–2010, 2013), Teresa in The Maze Runner film series (2014–2018), Carina Smyth in Pirates of the Caribbean: Dead Men Tell No Tales (2017) and Haley Keller in Crawl (2019). Who is Kaya Rose Scodelario-Davis? Kaya Rose Scodelario-Davis ( née Humphrey; born 13 March 1992) is a Brazilian-British actress . She first came to prominence co-starring on E4's Skins (2007–2010, 2013), receiving two Golden Nymph nominations for her portrayal of Effy Stonem. When are the BAFTA Film Awards nominations announced? This year’s BAFTA film Awards nominations were announced today ( January 27 ). The contenders for this year’s ceremony – which itself takes place on February 22 – were confirmed at 12:00pm GMT. A replay of the announcement can be viewed below. Who is Katia Scodelario? Scodelario was born Kaya Rose Humphrey in Haywards Heath, West Sussex, England. Her mother, Katia Scodelario, is a Brazilian accountant from Itu, São Paulo, who moved to England in 1990; Scodelario's surname comes from her mother's Italian grandfather. Her father, Roger Humphrey, was English and died in November 2010.",
+                "source_priority": 1,
+                "domain": "everything.explained.today"
+            },
+            {
+                "title": "Kaya Scodelario - Wikiwand",
+                "url": "https://www.wikiwand.com/en/Kaya_Scodelario",
+                "content": "Kaya Rose Scodelario (born 13 March 1992) [1] is a British actress and model. She first came to prominence co-starring on E4 's Skins (2007–2010, 2013), receiving two ... The 78th British Academy Film Awards, more commonly known as the BAFTAs , were held on 16 February 2025, honouring the best national and foreign films of 2024, at the... Kaya Scodelario Biography, Celebrity Facts and Awards - TV Guide Overview TV Listings Biography Credits Kaya Scodelario is a talented British actress who gained prominence for her compelling performances in both television and film. Who is Kaya Scodelario? Kaya Scodelario . Kaya Rose Scodelario -Davis (née Humphrey; 13 March 1992) is an English actress. She is known for her roles as Effy Stonem on the E4 teen drama Skins (2007–2010, 2013), Teresa in The Maze Runner film series (2014–2018), Carina Smyth in Pirates of the Caribbean: Dead Men Tell No Tales (2017) and Haley Keller in Crawl (2019). Who is Kaya Rose Scodelario-Davis? Kaya Rose Scodelario-Davis ( née Humphrey; born 13 March 1992) is a Brazilian-British actress . She first came to prominence co-starring on E4's Skins (2007–2010, 2013), receiving two Golden Nymph nominations for her portrayal of Effy Stonem. When are the BAFTA Film Awards nominations announced? This year’s BAFTA film Awards nominations were announced today ( January 27 ). The contenders for this year’s ceremony – which itself takes place on February 22 – were confirmed at 12:00pm GMT. A replay of the announcement can be viewed below. Who is Katia Scodelario? Scodelario was born Kaya Rose Humphrey in Haywards Heath, West Sussex, England. Her mother, Katia Scodelario, is a Brazilian accountant from Itu, São Paulo, who moved to England in 1990; Scodelario's surname comes from her mother's Italian grandfather. Her father, Roger Humphrey, was English and died in November 2010.",
+                "source_priority": 1,
+                "domain": "wikiwand.com"
+            },
+            {
+                "title": "Kaya Scodelario — Grokipedia",
+                "url": "https://grokipedia.com/page/Kaya_Scodelario",
+                "content": "Kaya Scodelario is an English actress of Brazilian and English descent, born Kaya Rose Humphrey on 13 March 1992 in Haywards Heath, West Sussex, England. [1] She rose to... Complete Kaya Scodelario award history. All wins, nominations and industry recognition. Jan 27, 2026 · This year’s BAFTA film Awards nominations were announced today (January 27). The contenders for this year’s ceremony – which itself takes place on February 22 – were... Kaya Rose Scodelario (born 13 March 1992) [1] is a British actress and model. She first came to prominence co-starring on E4 's Skins (2007–2010, 2013), receiving two ... The 78th British Academy Film Awards, more commonly known as the BAFTAs , were held on 16 February 2025, honouring the best national and foreign films of 2024, at the... Kaya Scodelario Biography, Celebrity Facts and Awards - TV Guide Overview TV Listings Biography Credits Kaya Scodelario is a talented British actress who gained prominence for her compelling performances in both television and film. Who is Kaya Scodelario? Kaya Scodelario . Kaya Rose Scodelario -Davis (née Humphrey; 13 March 1992) is an English actress. She is known for her roles as Effy Stonem on the E4 teen drama Skins (2007–2010, 2013), Teresa in The Maze Runner film series (2014–2018), Carina Smyth in Pirates of the Caribbean: Dead Men Tell No Tales (2017) and Haley Keller in Crawl (2019). Who is Kaya Rose Scodelario-Davis? Kaya Rose Scodelario-Davis ( née Humphrey; born 13 March 1992) is a Brazilian-British actress . She first came to prominence co-starring on E4's Skins (2007–2010, 2013), receiving two Golden Nymph nominations for her portrayal of Effy Stonem. When are the BAFTA Film Awards nominations announced? This year’s BAFTA film Awards nominations were announced today ( January 27 ). The contenders for this year’s ceremony – which itself takes place on February 22 – were confirmed at 12:00pm GMT. A replay of the announcement can be viewed below. Who is Katia Scodelario? Scodelario was born Kaya Rose Humphrey in Haywards Heath, West Sussex, England. Her mother, Katia Scodelario, is a Brazilian accountant from Itu, São Paulo, who moved to England in 1990; Scodelario's surname comes from her mother's Italian grandfather. Her father, Roger Humphrey, was English and died in November 2010.",
+                "source_priority": 1,
+                "domain": "grokipedia.com"
+            },
+            {
+                "title": "Kaya Scodelario Awards & Nominations | AceShowbiz",
+                "url": "https://www.aceshowbiz.com/celebrity/kaya_scodelario/awards.html",
+                "content": "Complete Kaya Scodelario award history. All wins, nominations and industry recognition. Jan 27, 2026 · This year’s BAFTA film Awards nominations were announced today (January 27). The contenders for this year’s ceremony – which itself takes place on February 22 – were... Kaya Rose Scodelario (born 13 March 1992) [1] is a British actress and model. She first came to prominence co-starring on E4 's Skins (2007–2010, 2013), receiving two ... The 78th British Academy Film Awards, more commonly known as the BAFTAs , were held on 16 February 2025, honouring the best national and foreign films of 2024, at the... Kaya Scodelario Biography, Celebrity Facts and Awards - TV Guide Overview TV Listings Biography Credits Kaya Scodelario is a talented British actress who gained prominence for her compelling performances in both television and film. Who is Kaya Scodelario? Kaya Scodelario . Kaya Rose Scodelario -Davis (née Humphrey; 13 March 1992) is an English actress. She is known for her roles as Effy Stonem on the E4 teen drama Skins (2007–2010, 2013), Teresa in The Maze Runner film series (2014–2018), Carina Smyth in Pirates of the Caribbean: Dead Men Tell No Tales (2017) and Haley Keller in Crawl (2019). Who is Kaya Rose Scodelario-Davis? Kaya Rose Scodelario-Davis ( née Humphrey; born 13 March 1992) is a Brazilian-British actress . She first came to prominence co-starring on E4's Skins (2007–2010, 2013), receiving two Golden Nymph nominations for her portrayal of Effy Stonem. When are the BAFTA Film Awards nominations announced? This year’s BAFTA film Awards nominations were announced today ( January 27 ). The contenders for this year’s ceremony – which itself takes place on February 22 – were confirmed at 12:00pm GMT. A replay of the announcement can be viewed below. Who is Katia Scodelario? Scodelario was born Kaya Rose Humphrey in Haywards Heath, West Sussex, England. Her mother, Katia Scodelario, is a Brazilian accountant from Itu, São Paulo, who moved to England in 1990; Scodelario's surname comes from her mother's Italian grandfather. Her father, Roger Humphrey, was English and died in November 2010.",
+                "source_priority": 1,
+                "domain": "aceshowbiz.com"
+            },
+            {
+                "title": "BAFTA Awards 2026 nominations - See the full list - NME",
+                "url": "https://www.nme.com/news/film/bafta-awards-2026-nominations-rolling-list-3925757",
+                "content": "Jan 27, 2026 · This year’s BAFTA film Awards nominations were announced today (January 27). The contenders for this year’s ceremony – which itself takes place on February 22 – were... Kaya Rose Scodelario (born 13 March 1992) [1] is a British actress and model. She first came to prominence co-starring on E4 's Skins (2007–2010, 2013), receiving two ... The 78th British Academy Film Awards, more commonly known as the BAFTAs , were held on 16 February 2025, honouring the best national and foreign films of 2024, at the... Kaya Scodelario Biography, Celebrity Facts and Awards - TV Guide Overview TV Listings Biography Credits Kaya Scodelario is a talented British actress who gained prominence for her compelling performances in both television and film. Who is Kaya Scodelario? Kaya Scodelario . Kaya Rose Scodelario -Davis (née Humphrey; 13 March 1992) is an English actress. She is known for her roles as Effy Stonem on the E4 teen drama Skins (2007–2010, 2013), Teresa in The Maze Runner film series (2014–2018), Carina Smyth in Pirates of the Caribbean: Dead Men Tell No Tales (2017) and Haley Keller in Crawl (2019). Who is Kaya Rose Scodelario-Davis? Kaya Rose Scodelario-Davis ( née Humphrey; born 13 March 1992) is a Brazilian-British actress . She first came to prominence co-starring on E4's Skins (2007–2010, 2013), receiving two Golden Nymph nominations for her portrayal of Effy Stonem. When are the BAFTA Film Awards nominations announced? This year’s BAFTA film Awards nominations were announced today ( January 27 ). The contenders for this year’s ceremony – which itself takes place on February 22 – were confirmed at 12:00pm GMT. A replay of the announcement can be viewed below. Who is Katia Scodelario? Scodelario was born Kaya Rose Humphrey in Haywards Heath, West Sussex, England. Her mother, Katia Scodelario, is a Brazilian accountant from Itu, São Paulo, who moved to England in 1990; Scodelario's surname comes from her mother's Italian grandfather. Her father, Roger Humphrey, was English and died in November 2010.",
+                "source_priority": 1,
+                "domain": "nme.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 228339,
+        "claim": "Island Records is a film school.",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "Island Records - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Island_Records",
+                "content": "Island Records is a multinational record label owned by Universal Music Group. It was founded in Jamaica by Chris Blackwell, Graeme Goodall, Leslie Kong and lawyer Michael Ernest David Chambers in 1959, and was eventually sold to PolyGram in 1989. Island and A&M Records, another label acquired by PolyGram, were both at the time the largest independent record labels in history, with Island having exerted a major influence on the progressive music scene in the United Kingdom in the early 1970s. [...] Record label\n\n| Island Records |\n\n| Parent company | Universal Music Group (1999–) Previously PolyGram (1989–1998) |\n| Founded | 4 July 1959; 67 years ago (1959-07-04) |\n| Distributors | Republic (US) EMI/Island UK (UK) Universal Music Group (international) Island Def Jam (France) Island Philippines (Philippines) Metro-Goldwyn-Mayer (most of Island Pictures film library) |\n| Genre | Various |\n| Location |  United States  United Kingdom  Jamaica |\n| Official website | islandrecords.com | [...] In the UK, Island Records Group, now operating under Virgin EMI Records since 2013.\n In the US, Island, Mercury, and Def Jam and 14 other record labels were merged into The Island Def Jam Music Group; however, within the year, Island/Mercury decided to build upon the success of Def Jam Recordings and re-incorporated the label as Island Def Jam. On 1 April 2014, Universal Music announced the disbandment of IDJMG, one of four operational umbrella groups within Universal Music. Effective as of the same day of the announcement, Island Records, Def Jam, Mercury and Motown would later operate as autonomous record labels, until 2024, when UMG reunited all four labels under the Republic Records unit, Republic Corps.",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Island Records | Discogs",
+                "url": "https://www.discogs.com/label/8377-Island-Records",
+                "content": "| Profile: | Multinational label.  Label Code: LC 0407 / LC 00407  Island Records (often using a logo that omits \"Records\") was named for Island In The Sun (a novel, film, and Harry Belafonte calypso hit), and was founded in Jamaica in 1959 by Chris Blackwell, Graeme Goodall and Leslie Kong. In May 1962, Blackwell relocated the label to the UK in order to market music by Jamaican artists to immigrant communities in London and Birmingham. In 1967, however, Island shifted its focus to relatively edgy rock music, and most of its Jamaican acts were moved to the spinoff label Trojan Records. Island resumed its support of reggae artists with the signing of The Wailers in 1972.    In the UK, Island was independently distributed until mid-1977 when Blackwell did a deal with EMI Records Ltd.. The [...] forged with Philips [for the world except the US, UK and Australasia up to June 1971], Ariola [Europe from June 1971 except France], Festival [Australasia], Dacapo, and WEA for distribution in various other countries. For a history of relationships in Canada see Island Records Of Canada Ltd..    Blackwell sold Island to PolyGram in 1989, but remained chairman of Island Entertainment Group until 1997. Since 1999, the Island label has been under the control of the Island Def Jam Music Group in the US and Universal Island Records Ltd. in the UK. In Germany, the brand is part of Polydor Island Group, which formed from the short-lived Island Mercury Labelgroup. In Japan, the brand is used domestically by Universal Sigma. In November 2013, Barry Weiss (3) stepped down as Chairman/CEO of both [...] | Parent Label: | Republic Corps |\n| Sublabels: | 1+1 (2), 3D Island, 4th & Broadway, Al's Records, Aladdin (5), Antilles, Antilles New Directions, Apollo Recordings, Axiom, Black Swan, ... |\n| Contact Info: | UMG Headquarters of N.Y.C.  1755 Broadway, Floor #29  New York, NY 10019  U.S.A.    UMG Headquarters of Santa Monica  2220 Colorado Avenue, Floor #5,  Santa Monica, CA 90404  U.S.A. Manufacturer Contact Island Records 1755 Broadway New York, NY 10018 USA P: (310) 865-4000  islandrecords@umgstores.com Manufacturer EU Contact Universal Music Group Europe 's-Gravelandseweg 80 1217 EW Hilversum THE NETHERLANDS  communications@umusic.com |",
+                "source_priority": 1,
+                "domain": "discogs.com"
+            },
+            {
+                "title": "Island Records | JH Movie Collection Wiki | Fandom",
+                "url": "https://jhmoviecollection.fandom.com/wiki/Island_Records",
+                "content": "Island Records was founded in Jamaica on 4 July 1959 by Chris Blackwell, Graeme Goodall and Leslie Kong, and partially financed by Stanley Borden from RKO. Its ...Read more",
+                "source_priority": 1,
+                "domain": "jhmoviecollection.fandom.com"
+            },
+            {
+                "title": "Island Records, 400 Lafayette St, New York, NY 10003, US - MapQuest",
+                "url": "https://www.mapquest.com/us/new-york/island-records-445761020",
+                "content": "Learn more about our mobile apps. # Island Records. Island Records, based in New York, NY, is a music company that specializes in artist management, music production, and distribution services. With a focus on developing and promoting emerging talent, Island Records has established itself as a key player in the music industry, fostering creativity and innovation. *Generated from their business information*. ## Also at this address. ### Generator### D5### Graceful Degradation### 400 Lafayette. ## You might also like. Video discs and tapes, prerecorded, Services, nec, nec, Business services, nec, nec. Founded in 2005, Orchard Enterprises is a content owner and one of the global leaders in the digital distribution of independently owned music, television, film and video catalogs. Orchard Enterprises acquires the digital rights to media catalogs and digitally encodes them into multiple formats for distribution to online music, mobile and video stores. The company operates through several retailers that include iTunes Music Store, Google Video, RealNetworks, Napster, Wal-Mart Music, Yahoo Music and InfoSpace. Located in New York City, Orchard Enterprises has a Web site that acts a source of information for its clients and guest users. The Web site provides information about several services provided by the company. Video discs and tapes, prerecorded. Miscellaneous retail stores, nec, nec, Repair services, nec, nec, Video discs and tapes, prerecorded. \"Stopped by this morning to check out some headphones as I was planning on upgrading. Steve was super knowledgeable and incredibly helpful. I forgot the headphone converter for my phone and Steve...\". United States›New York›New York›Island Records.",
+                "source_priority": 1,
+                "domain": "mapquest.com"
+            },
+            {
+                "title": "Iconic Labels: Island Records – MusicGoldmine.com",
+                "url": "https://musicgoldmine.com/blogs/news/iconic-labels-island-records",
+                "content": "Island Records is one of the most influential record labels in music history, renowned for its diverse roster and groundbreaking contributions to multiple genres. Founded in 1959 by Chris Blackwell, Graeme Goodall, and Leslie Kong in Jamaica, Island began as a label promoting Caribbean music, particularly ska and reggae. Blackwell’s vision and instinct would later turn the label into a global powerhouse.  \n  \nThe Early Years: Jamaican Roots  \nIsland Records was initially a platform for promoting the burgeoning ska and reggae scenes in Jamaica. Blackwell’s early collaborations with artists like Millie Small, whose hit \"My Boy Lollipop\" became a global sensation in 1964, established Island’s reputation. This was one of the first major ska hits to gain international recognition. [...] Diversification and Cultural Influence  \nIsland also helped popularize diverse genres, from Grace Jones’ avant-garde pop to reggae acts like Burning Spear and Lee \"Scratch\" Perry through its Mango Records imprint. Blackwell’s commitment to artistic freedom and genre-crossing creativity defined the label’s ethos. He also ventured into film, producing the classic reggae movie The Harder They Come, which introduced reggae to an even wider audience.\n\n1980s Signings   \nOther artists signed by the label in the 1980s included Eric B. and Rakim, Melissa Etheridge, the Stereo MCs, Robert Palmer, and African musicians such King Sunny Adé and Angélique Kidjo.",
+                "source_priority": 1,
+                "domain": "musicgoldmine.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 17274,
+        "claim": "The Catcher in the Rye is a bar.",
+        "ground_truth": "REFUTED",
+        "predicted": "SUPPORTED",
+        "sources": [
+            {
+                "title": "Catcher In the Rye",
+                "url": "https://www.mapquest.com/us/california/catcher-in-the-rye-358914724",
+                "content": "Catcher In The Rye in Los Angeles is a literary-themed cocktail bar and gastropub located in the Toluca Lake neighborhood. This venue offers creative craft ...Read more",
+                "source_priority": 1,
+                "domain": "mapquest.com"
+            },
+            {
+                "title": "Catcher In The Rye",
+                "url": "https://www.mapquest.com/gb/england/catcher-in-the-rye-527302917",
+                "content": "Anthony DSee all\n\n317-319 Regents Park Road, London\n\nThe Catcher in the Rye is a cosy pub located in London, known for its laid-back atmosphere and delicious food. Visitors can enjoy a menu that features popular dishes, including well-prepared schnitzel, making it a satisfying option for those looking to dine out. The venue also offers a good selection of drinks, making it suitable for casual gatherings with friends.\n\nThe pub is run by a dedicated team, providing a warm and welcoming environment for its patrons. With its inviting decor and comfortable seating, The Catcher in the Rye serves as a hidden gem for those seeking a relaxing spot to unwind. It is an ideal place for both dining and socialising in a friendly setting.\n\n_Generated from the web_\n\nMore\n\nHours\n\nOpen\n\nSun\n\n12 pm - 10 pm [...] More\n\nHours\n\nOpen\n\nSun\n\n12 pm - 10 pm\n\nMon\n\n12 pm - 11 pm\n\nTue\n\n12 pm - 11 pm\n\nWed\n\n12 pm - 11 pm\n\nThu\n\n12 pm - 11 pm\n\nFri\n\n12 pm - 12 am\n\nSat\n\n12 pm - 12 am\n\nAdvertisement\n\n## Reviews Image 29: tripadvisor logo (183)\n\nPopped in here late on a Friday afternoon for some food with my son and was pleasantly surprised. Fo...\n\n1 year ago\n\nImage 30\n\nAnthony D\n\nRead more on Tripadvisor\nWe visited the Catcher in the Rye last night after a funeral, as a group of close friends celebratin...\n\n1 year ago\n\nImage 31\n\nJMD15\n\nRead more on Tripadvisor\nWe booked a large table for a birthday dinner so they knew they would be busy. We placed orders and ...\n\n1 year ago\n\nImage 32\n\nJonnyL599\n\nRead more on Tripadvisor [...] Search places or paste a link \n\n# Catcher In The Rye\n\n$$\n\nOpen\n\nImage 13: tripadvisor logo\n(183)\n\nImage 14SaveImage 15CallImage 16WebImage 17Share\n\nDirections\n\nAdvertisement\n\nAdvertisement\n\n## Photos\n\nImage 18: Amazing food\n\nAmazing food\n\nImage 19\n\nImage 20\n\nImage 21\n\nImage 22\n\nImage 23\n\nImage 24\n\nImage 25\n\nImage 26\n\nImage 27\n\nImage 28\nTop review\n\n“Popped in here late on a Friday afternoon for some food with my son and was pleasantly surprised. Fo...”\n\nAnthony DSee all\n\n317-319 Regents Park Road, London",
+                "source_priority": 1,
+                "domain": "mapquest.com"
+            },
+            {
+                "title": "Dueling vibes collide, on purpose, at Catcher and the Rye",
+                "url": "https://www.cltampa.com/food-drink/dueling-vibes-collide-on-purpose-at-catcher-and-the-rye-12268345",
+                "content": "Jul 26, 2016 — Surrounded by a fence no more than 32 inches high, the exterior of Catcher and the Rye is part patio, part bar and part “chill area,” known as ...Read more",
+                "source_priority": 1,
+                "domain": "cltampa.com"
+            },
+            {
+                "title": "What's the deal with Catcher in the Rye? : r/burbank",
+                "url": "https://www.reddit.com/r/burbank/comments/1n2rryi/whats_the_deal_with_catcher_in_the_rye",
+                "content": "What a waste of a venue. On the flip side, Vendome across the street is great, it has a bar and hosts wine tastings / beer tastings.Read more",
+                "source_priority": 1,
+                "domain": "reddit.com"
+            },
+            {
+                "title": "Catcher in the Rye - Los Angeles Restaurants",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g32655-d10094674-Reviews-Catcher_in_the_Rye-Los_Angeles_California.html",
+                "content": "Catcher in the Rye is a great place for good food, superb cocktails and a fun evening! The menu has great variety, with both great snacks as well as heartier ...Read more",
+                "source_priority": 1,
+                "domain": "tripadvisor.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 16880,
+        "claim": "The Romani people have migrated.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "SUPPORTED",
+        "sources": [
+            {
+                "title": "Romani people - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Romani_people",
+                "content": "Since the 19th century, some Romani have migrated to the Americas. There are an estimated 1 million Romani in the United States and 800 thousand in Brazil, most of whose ancestors emigrated in the 19th century from Eastern Europe. Brazil also includes a notable Romani community descended from deportees from the Portuguese Empire during the Portuguese Inquisition. Since the late 19th century, Romani have migrated to other countries in South America and Canada. Though often confused with Irish Travellers and the Yenish people in Western Europe, the Romani are culturally different.[page needed] [...] ### Genetic evidence\n\n[edit]\n\nGenetic findings published in 2012 suggest that the Roma originated in northwestern India and migrated as a group. According to the study, the ancestors of present-day scheduled caste and scheduled tribe populations of northern India, traditionally referred to collectively as the Ḍoma, are the likely ancestral populations of European Roma. However, scholars such as Ian Hancock speculated that they could have originated from high-caste groups such as Jats and Rajputs.",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "History of the Romani people - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/History_of_the_Romani_people",
+                "content": "The origins of the Romanis can be traced back to South Asia. They may have migrated north from present-day Rajasthan and Sindh to present-day Punjab around 250 BC. Their subsequent northwestward migration began in the 5th century. They are thought to have settled in Persia from the 6th century and Armenia from the 8th century. They arrived in Anatolia and Thrace during the Byzantine era, before migrating throughout the Balkans during the Ottoman expansion. The first appearance of Romanis in western Europe is linked to their journey from the Balkans in the 15th and 16th centuries, often as pilgrims travelling in organised groups of between 40 and 200 people. By the 16th century, they were present throughout western and northern Europe. [...] Skeletal remains exhumed from Castle Mall in Norwich, England, have been radiocarbon-dated by liquid scintillation spectrometry to c. 930–1050AD and identified as matching a modern Romani haplotype. This is possibly due to liaisons between the Norsemen and Roma in Byzantium.\n\n## Europe\n\nRomani people likely began arriving in the southern Balkans from around the mid-9th century, migrating from Anatolia and Armenia.\n\nEarly records from the Balkans describe Romanis as skilled labourers and craftsmen. They have made notable contributions to European society throughout their history in the continent, particularly in fields such as craftsmanship, music, dance, politics, trade, agriculture, and veterinary medicine. [...] The Romanis have been described by the historian Diana Muir Appelbaum as unique among peoples, because they have never identified themselves with a territory. They have no tradition of an ancient and distant homeland from which their ancestors migrated, nor do they claim the right to national sovereignty in any of the lands where they reside. Rather, Romani identity is bound up with the ideal of freedom expressed, in part, in having no ties to a homeland. The absence of a written history has meant that the origin and early history of the Romani people was long an enigma. Indian origin was suggested on linguistic grounds as early as the late 18th century.",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Romani diaspora - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Romani_diaspora",
+                "content": "The Romani diaspora refers to the presence and dispersion of Romani people across various parts of the world. Their migration out of the Indian subcontinent occurred in waves, with the first estimated to have taken place in the 6th century. They are believed to have first arrived in Europe in the 9th century, via the Balkans. Gradually, they came to settle across the areas of present-day European Turkey, Greece, Bulgaria, Romania, North Macedonia, Serbia, Kosovo, Moldova, Hungary, Albania, Montenegro, Bosnia and Herzegovina, Croatia, Slovenia and Slovakia. From the Balkans, they migrated throughout Europe and, in the 19th and later centuries, some migrated to the Americas. The Romani population in the United States is estimated at around one million. [...] Romani have been recorded in the UK since at least the early 16th century. Records of Romani people in Scotland date to the early 16th century.\n\nA number of Romanichal emigrated to the United States during the centuries. Romani number around 300,000 in the UK. This includes a sizable population of Romani migrants from continental Europe, particularly Central and Eastern Europe, who immigrated into the UK in the late 1990s/early 2000s, and also after EU expansion in 2004.\n\nAccording to the Scottish Traveller Education Programme, an estimated 20,000 Romani people and Travellers live in Scotland. [...] Romani people are predominantly found in Europe, particularly in the Balkans, Slovakia and Spain. The total number of Romani people living outside Europe are primarily in the Americas, and are estimated in total at more than two million. Most Romani populations overseas were founded in the 19th century by emigration from Europe. Some countries do not collect data by ethnicity. As of the early 2000s, an estimated 4 to 9 million Romani people lived in Europe and Asia Minor, although some Romani organizations estimate numbers as high as 14 million. There is no official or reliable count of the Roma populations worldwide. Many Roma refuse to register their ethnic identity in official censuses for fear of discrimination. There are also some descendants of intermarriage with local populations",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Romani People - Gypsies - Crystalinks",
+                "url": "https://www.crystalinks.com/romapeople.html",
+                "content": "Since the 19th century, some Romani have also migrated to the Americas. There are an estimated one million Roma in the United States; and 800,000 in Brazil, most of whose ancestors emigrated in the nineteenth century from eastern Europe. Brazil also includes Romani descended from people deported by the government of Portugal during the Inquisition in the colonial era. In migrations since the late nineteenth century, Romani have also moved to Canada and countries in South America. [...] Romani began emigrating to North America in colonial times, with small groups recorded in Virginia and French Louisiana. Larger-scale Roma emigration to the United States began in the 1860s, with groups of Romnaichal from Great Britain. The largest number immigrated in the early 1900s, mainly from the Vlax group of Kalderash. Many Romani also settled in South America.\n\nDuring World War II, the Nazis and the Ustasa embarked on a systematic genocide of the Romani, a process known in Romani as the Porajmos. Romanies were marked for extermination and sentenced to forced labor and imprisonment in concentration camps. [...] By 1424, they were recorded in Germany[citation needed]; and by the 16th century, Scotland and Sweden[citation needed]. Some Romani migrated from Persia through North Africa, reaching the Iberian Peninsula in the 15th century[. The two currents met in France. According to a 2012 genomic study, the Romani reached the Balkans as early as the 12th century.",
+                "source_priority": 1,
+                "domain": "crystalinks.com"
+            },
+            {
+                "title": "Forgotten History: the Romani (Gypsy) Migration from India to Europe | Glasp",
+                "url": "https://glasp.co/youtube/E_4S4sxxI78",
+                "content": "The Romani, also known as Gypsies, originally migrated from India to Europe around a thousand years ago due to invasions and upheavals in the Indian subcontinent.\n The Romani are divided into distinct groups, notably the Roma and the Sinti, each with unique migration histories and cultural practices.\n The Sinti migrated due to the Umayyad Caliphate's expansion and settled briefly in Armenia, gaining a reputation for magical abilities in Byzantine records.\n The Roma migrated due to Turkic invasions by the Ghaznavids, providing military support and establishing connections in Persia before moving into Europe.\n Romani culture, with its itinerant lifestyle and distinct traditions, faced severe discrimination and persecution in Europe, including enslavement and accusations of espionage. [...] ## Summary & Key Takeaways\n\n The Romani people, originating from India, migrated to Europe due to invasions by Muslim dynasties. The Sinti and Roma, two main groups, faced challenges adapting to new cultures while maintaining their distinct traditions.\n The Sinti settled briefly in Armenia, gaining a reputation for magical abilities, while the Roma established connections in Persia before moving into Europe, contributing to societies through blacksmithing and entertainment.\n Despite significant contributions, the Romani faced severe discrimination in Europe due to their itinerant lifestyle and cultural differences, contrasting their relatively better treatment in Persia.\n\n### Read in Other Languages (beta)\n\nEnglish\n\n## Share This Summary 📚 [...] # Forgotten History: the Romani (Gypsy) Migration from India to Europe\n\n1.8M views\n\n•\n\nJanuary 23, 2023\n\nby\n\nOdd Compass\n\nYouTube video player\n\nForgotten History: the Romani (Gypsy) Migration from India to Europe\n\n## TL;DR\n\nRomani people migrated from India to Europe due to invasions.\n\n## Transcript\n\nwhen you think of medieval Europe you probably think of a scene like this but what if I told you that late medieval Europe was absolutely chock-full of Indians that's right meet the Romani or gypsies the itinerant peoples of Europe here's the thing they're originally from India Romani have long been seen as Outsiders and out... Read More\n\n## Key Insights",
+                "source_priority": 1,
+                "domain": "glasp.co"
+            }
+        ]
+    },
+    {
+        "claim_id": 87570,
+        "claim": "Elizabeth of York was the mother of Richard III.",
+        "ground_truth": "REFUTED",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "Elizabeth of York - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Elizabeth_of_York",
+                "content": "Elizabeth of York (11 February 1466 – 11 February 1503) was Queen of England from her marriage to King Henry VII on 18 January 1486 until she died in 1503. She was the daughter of King Edward IV and Elizabeth Woodville, and her marriage to Henry VII followed his victory at the Battle of Bosworth Field, which marked the end of the civil war known as the Wars of the Roses. [...] In March 1484, Elizabeth Woodville and her daughters were persuaded, according to the Crowland Chronicle, to withdraw from sanctuary under \"frequent intercessions and dire threats\". Richard III additionally swore a public oath, promising that they would \"not suffer any manner hurt\" nor would he \"imprison [them] within the Tower of London or other prison\". It was rumoured that Richard III intended to marry Elizabeth of York because his wife, Anne Neville, was dying and they had no surviving children. The Crowland Chronicle claimed that Richard III was forced to deny this unsavoury rumour. Soon after Anne Neville's death, Richard III sent Elizabeth away from court to the Sheriff Hutton Castle and opened negotiations with King John II of Portugal to marry his sister, Joan, Princess of [...] Two months later, on 22 June 1483, Edward IV's marriage was declared invalid. It was claimed that Edward IV had, at the time of his marriage to Elizabeth Woodville, already been married to Lady Eleanor Butler. Parliament issued a bill, Titulus Regius (\"Royal Title\"), in support of this position. This measure legally bastardized the children of Edward IV, made them ineligible for the succession, and declared Gloucester the rightful king, with the right of succession reverting to the children of George, Duke of Clarence, another late brother of Gloucester, who had been attainted in 1478. Elizabeth's brother Anthony Woodville and her son Richard Grey were executed on Gloucester's orders on 25 June. Gloucester was crowned king as Richard III on 6 July 1483, and Edward and Richard disappeared",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "The Dark History Of The First Tudor Queen",
+                "url": "https://www.youtube.com/watch?v=2tJGe2vfcy0",
+                "content": "### Transcript\n[0:00] Elizabeth of York was Henry VIII's mother and their twisted relationship might explain some of Henry's most\n[0:07] disturbing acts. Though Elizabeth of York also has her own story. For the most part she was born to be a political\n[0:17] porn betrothed four times before the age of 20. And if rumors from the time are\n[0:24] to be believed, her terrifying uncle Richard III planned on marrying her, too.\n[0:31] Elizabeth's father died suddenly and mysteriously in 1483.\n[0:37] That meant her younger brother was now King Edward V.\n[0:41] At least he should have been. Her uncle Richard quickly took the boy to the Tower of London for his protection.\n[0:49] Really, he was just separating young Edward from his mother, so she couldn't stop what he had planned. Elizabeth's",
+                "source_priority": 1,
+                "domain": "youtube.com"
+            },
+            {
+                "title": "Elizabeth Of York: Henry VIII's Mother Was A Tudor Of Rare Talent | HistoryExtra",
+                "url": "https://www.historyextra.com/period/tudor/elizabeth-of-york-a-tudor-of-rare-talent",
+                "content": "Home of Britain’s bestselling history magazine and award-winning podcast\n\n# Elizabeth of York: a Tudor of rare talent\n\nElizabeth of York was the eldest daughter of the Yorkist king Edward IV, sister of the princes in the Tower, and niece of Richard III. Her marriage to Henry VII was hugely popular, for the union of the white rose of York and the red rose of Lancaster was seen as bringing peace after years of dynastic war. She may not have sought the limelight as much as some of her contemporaries, but Henry VIII's mother was a Tudor of rare talent, says Alison Weir\n\n Alison Weir\n\nPublished: April 8, 2022 at 7:05 AM\n\n Share on facebook\n Share on twitter\n Share on whatsapp\n Email to a friend [...] Ad\n\nThis illustration suggests that Henry’s closeness to his mother was well known. We have his own testimony to his grief at her loss: four years later, in a letter about the untimely demise of Philip I of Castile – whom Henry had grown to admire when the two met in England in 1506 – the young prince wrote: “Never since the death of my dearest mother hath there come to me more hateful intelligence. It seemed to tear open the wound to which time had brought insensibility.”\n\nElizabeth of York played an important role in the Wars of the Roses and the early Tudor story. Born in 1466, she was the eldest daughter of the Yorkist king Edward IV, sister of the princes in the Tower, and niece of Richard III, who had her and her siblings declared bastards so that he could claim the throne. [...] The probable murder of her brothers in the Tower of London in 1483 meant that, in the eyes of many, Elizabeth was the rightful queen of England. Richard III himself contemplated marrying her, but in 1485 Henry Tudor, who claimed to be the heir to the House of Lancaster and had sworn to marry Elizabeth, came from France with an army and defeated Richard at the battle of Bosworth. Thus was founded the Tudor dynasty. The marriage of King Henry VII and Elizabeth of York was hugely popular, for the union of the white rose of York and the red rose of Lancaster was seen as bringing peace after years of dynastic war.",
+                "source_priority": 1,
+                "domain": "historyextra.com"
+            },
+            {
+                "title": "The Lost Love-Child of Richard III and Elizabeth of York. | Doublehistory's Blog",
+                "url": "https://doublehistory.wordpress.com/2014/12/16/the-lost-love-child-of-richard-iii-and-elizabeth-of-york/comment-page-1",
+                "content": "This threw me into a state of bafflement. I could not recall a Princess that might have been pregnant in the autumn of 1483. Elizabeth Woodville was too old, having borne her last child three years earlier. Richard III’s Queen, Anne Neville, had borne a single son, who was then somewhere between the ages of seven and ten and there were never any reports of a second pregnancy. Equally, she would have been referred to in the text as “Queen” or “widow” or “dowager,” but not Princess. The only Princesses I could think of were the daughters of Edward IV, then in sanctuary with their mother. The eldest, Elizabeth of York would have been seventeen. Within months, Richard would pass an act of Parliament, Titulus Regis, declaring them illegitimate. This might account for the word being scored [...] LikeLiked by 1 person\n\n   Reply\n3. Hilarious again, you made my day!\n\n   LikeLike\n\n   Reply\n4. Try handling some halberds next time before you come up with another theory\n\n   LikeLike\n\n   Reply\n5. Even if Elizabeth of York did give birth to a bastard child, there is no evidence that the father is Richard III. It could’ve been anyone else. Who knows?\n\n   LikeLike\n\n   Reply\n6. LOVE this stuff. I look forward to the next installment!!! I hope a wedding doesn’t get in the way of this valuable research! 😉\n\n   LikeLike\n\n   Reply\n7. Stumbled on this with no warning and am torn between wild giggles and sage nods of admiration. Thanks much…will be watching for more in the future.\n\n   LikeLiked by 1 person\n\n   Reply [...] So I twiddled with my pipe and thought about the dates. Elizabeth and her daughters had entered sanctuary in June 1483 and left it on March 1, 1484. This was a period of nine months but it couldn’t have corresponded exactly with a pregnancy, as Elizabeth of York must have been well enough, recovered and churched, to emerge on March 1. Nor is it likely that she conceived in the cramped confines of sanctuary, under the watchful eye of her mother. Therefore, she must have been pregnant when she entered sanctuary and given birth late in 1483 or early in 1484. And I began to wonder who the father of this child might be, this hypothetical child, whose absence from the records suggests it did not survive. The only man in London to whom Elizabeth’s name was attached prior to her marriage to Henry",
+                "source_priority": 1,
+                "domain": "doublehistory.wordpress.com"
+            },
+            {
+                "title": "The QUEENSHIP OF ELIZABETH OF YORK | first Tudor Queen of England | Women of the Wars of the Roses",
+                "url": "https://www.youtube.com/watch?v=GMJezIv80cM",
+                "content": "[4:21] Elizabeth’s mother, the dowager Queen Elizabeth  Woodville, who had been a fixture of court life up   until then, attending her daughter in childbirth  and standing as one of Arthur’s godmothers,  \n[4:31] withdrew from public life and went to  live at Bermondsey Abbey. Furthermore,  \n[4:36] her dower lands were taken back by the King  and given to her eldest daughter. Why though?  \n[4:44] All sorts of explanations have been put  forward and they are neatly summarised in  \n[4:48] David Baldwin’s biography of Edward IV’s widow.  The leading theories are first that Henry was  \n[4:55] punishing her for the fact that she had reached  an accommodation with Richard III back in 1484 [...] PRIME VIDEO\n\nREAD, BUY OR RENT:\n\nAmy Licence, Elizabeth of York: forgotten Tudor Queen (Amberley, 2013), available at \n \nDavid Baldwin, Elizabeth Woodville: Mother of the Princes in the Tower (2002).  \nBritain’s Bloody Crown Presented by Dan Jones (2016) [Documentary covering the Wars of the Roses] \nThe White Queen (TV show, 2013)  (UK LINK) OR  (US LINK) \nThe King in the Carpark (2013). Documentary about the discovery of Richard III’s skeleton in 2012.  (UK LINK)\n\nNB: Links above may be affiliate links. This means if you make a purchase through one of these links, I earn a small commission. It in no way affects the price you pay. \n\nCreative Commons licenses used see",
+                "source_priority": 1,
+                "domain": "youtube.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 20752,
+        "claim": "Duane Chapman is Catholic.",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "sources": [
+            {
+                "title": "Duane Chapman, 'Dog the Bounty Hunter,' speaks at ...",
+                "url": "https://www.wenatcheeworld.com/lifestyles/family_and_faith/duane-chapman-dog-the-bounty-hunter-speaks-at-awaken-church-on-faith-grief-redemption/article_c100e994-ec79-11ee-a04e-335eb10de198.html",
+                "content": "Mar 28, 2024 — Duane Chapman, is visiting Awaken Church to give a testimony of Christian faith with his new wife, Francie Chapman.",
+                "source_priority": 1,
+                "domain": "wenatcheeworld.com"
+            },
+            {
+                "title": "Duane Chapman - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Duane_Chapman",
+                "content": "Duane Lee Chapman Sr. (born February 2, 1953), also known as Dog the Bounty Hunter, is an American television personality, bounty hunter, and former bail bondsman.\n\nChapman came to international notice as a bounty hunter for his successful capture of Max Factor heir Andrew Luster in Mexico in 2003 and, the following year, was given his own series, Dog the Bounty Hunter (2004–2012), on A&E \"A&E (TV network)\"). After Dog the Bounty Hunter ended, Chapman appeared in Dog and Beth: On the Hunt (2013–2015), a similarly formatted TV show, alongside his wife and business partner, Beth Chapman, on CMT \"CMT (American TV channel)\"). His latest series, Dog's Most Wanted, aired on WGN America in late 2019.\n\n## Early life\n\n[edit]\n\n### Childhood\n\n[edit] [...] | Authority control databases Edit this at Wikidata |\n\n| International |  ISNI  VIAF  FAST  WorldCat |\n| National |  United States |\n| Artists |  |\n| Other |  Yale LUX |\n\nRetrieved from \"\"\n\nCategories:\n\n 1953 births\n 20th-century American criminals\n Bounty hunters\n Participants in American reality television series\n Mass media people from Denver\n American Pentecostals\n American people of German descent\n Christians from Colorado\n Christians from Hawaii\n Criminals from Colorado\n Living people\n People convicted of murder by Texas\n Mass media people from Honolulu\n American people of English descent\n\nHidden categories: [...] In September 2022, at an Evangelical Christian conference in Council Bluffs, Iowa called \"Opening the Heavens,\" Chapman gave a speech on stage in which he referred to U.S President Joe Biden as \"little Hitler\" and alleged that voter fraud was responsible for Donald Trump failing to win his re-election campaign. He predicted that Republicans would sweep the 2022 midterms and that \"little Hitler\" President Biden might commit suicide just like Hitler did after being \"caught.\"",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "DOG the BOUNTY HUNTER Talks Finding Faith, Love and ...",
+                "url": "https://www.youtube.com/watch?v=QZdcPcTRGxU",
+                "content": "Also known as Dog the Bounty Hunter, Duane Chapman is an American television personality known for popular TV programs that follow his life",
+                "source_priority": 1,
+                "domain": "youtube.com"
+            },
+            {
+                "title": "Beth Chapman - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Beth_Chapman",
+                "content": "Chapman spent the majority of her early life in Colorado before moving to Honolulu to be with Duane Chapman, whom she married in 2006 after years of an on-again-off-again relationship. They had two children together, Bonnie Joanne Chapman (born December 16, 1998) and Garry Chapman (February 7, 2001). Chapman adopted Beth's daughter from her previous marriage, Cecily Barmore-Chapman (née Barmore; born June 19, 1993). Chapman was also able to help Beth locate and reconcile with her son Dominic Davis (born 1985), born when she was a teenager at 17 years old and subsequently placed for adoption.\n\nChapman was a Christian.\n\n## Career\n\n[edit]\n\nBeth and Duane Chapman operated Da'Kine Bail Bonds together. [...] | Beth Chapman |\n\n| Chapman in 2010 |\n| Born | Alice Elizabeth Smith  (1967-10-29)October 29, 1967  Denver, Colorado, U.S. |\n| Died | June 26, 2019(2019-06-26) (aged 51)  Honolulu, Hawaii, U.S. |\n| Occupations | Bounty hunter, reality TV star |\n| Years active | 2004–2019 |\n| Notable work |  Dog the Bounty Hunter  Dog and Beth: On the Hunt  Dog's Most Wanted |\n| Spouses | Keith Alan Barmore  ​   ​ (m. 1991; div. 1993)​  Duane Chapman   ​ (m. 2006)​ |\n| Children | 4 |\n\nAlice Elizabeth Chapman (née Smith; October 29, 1967 – June 26, 2019) was an American bounty hunter and reality star who co-starred with her husband, Duane \"Dog\" Chapman, on the reality television shows Dog the Bounty Hunter, Dog and Beth: On the Hunt, and Dog's Most Wanted.\n\n## Personal life\n\n[edit] [...] Chapman starred in reality television shows alongside her husband Duane Chapman, most notably Dog the Bounty Hunter which originally was released in late 2004 and lasted 8 seasons until 2012. Chapman's final series was Dog's Most Wanted which was being filmed in 2019; she died while the show was being produced. Dog's Most Wanted features Beth getting the news of her terminal cancer and her fight with it over time before her death. The final episode is dedicated to her memory.\n\n## Illness and death\n\n[edit]",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "How Jesus Met Dog the Bounty Hunter in Prison",
+                "url": "https://www.movieguide.org/news-articles/how-jesus-met-dog-the-bounty-hunter-in-prison.html",
+                "content": "Skip to content\n\nImage 3: Movieguide | The Family Guide to Movies & EntertainmentHomeReviewsNewsListsTV\n\nSearch \n\nGive\n\n← News\n\nWeekend Roundup November 21, 2024\n\n# How Jesus Met Dog the Bounty Hunter in Prison\n\nM Movieguide®f𝕏✉⧉\n\n#### How Jesus Met Dog the Bounty Hunter in Prison\n\n#### By Movieguide® Contributor\n\nDuane Chapman, also known as Dog the Bounty Hunter, joined the God Behind Bars organization to discuss his story of redemption and hope.\n\n“You know, I grew up a killer,” he said. I grew up with murderers. I grew up like that. Hey, I changed my life in Jesus.” [...] “At a very young age, I joined the Devil’s Disciples and became Sergeant of Arms,” he continued. “I would shoot up whiskey in my veins so that I’d get crazy mad. So I would walk up to somebody and just throw them down. Three of my brothers pulled up to a house to buy dpe one night, and my friend took a sawed off shotgun unknowing to any of us and went in and tried to rob the guy. My brother ended up shooting him in the shoulder.”\n\n“We run off! I got up in the morning, and I heard the radio, ‘Duane Chapman is being sought for the shotgun slaying massacre,'” Chapman recalled. “A jury came out and convicted all four of us of homicide.”\n\nBecause of those charges against him, Chapman found himself in prison.",
+                "source_priority": 1,
+                "domain": "movieguide.org"
+            }
+        ]
+    },
+    {
+        "claim_id": 99302,
+        "claim": "Yves Saint Laurent the fashion house was founded in 1961.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "SUPPORTED",
+        "sources": [
+            {
+                "title": "Yves Saint Laurent (fashion house) - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_(fashion_house)",
+                "content": "Yves Saint Laurent (/ˌiːv ˌsæ̃ lɔːˈrɒ̃/, also UK: /- lɒ-/, US: /- loʊ-/; French: ( \"Help:IPA/French\") ⓘ), also known as Saint Laurent and YSL, is a French luxury fashion house founded in 1961 by Yves Saint Laurent \"Yves Saint Laurent (designer)\") and his partner, Pierre Bergé. The company specialises in couture, ready-to-wear, leather accessories, and footwear. Its cosmetics line, YSL Beauty, is owned by L'Oréal. Cédric Charbit has been CEO of Yves Saint Laurent since 2024, and Anthony Vaccarello creative director from 2016 to 2026. In 2024, Yves Saint Laurent reported 2.9 billion euros in sales.\n\n## History\n\n[edit&action=edit&section=1 \"Edit section: History\")]\n\n inspired by Matisse's La Blouse Roumaine (1969) [...] | Saint Laurent store in SoHo.jpg) Saint Laurent location in Midtown Manhattan |\n| Trade name | Saint Laurent |\n| Type | Subsidiary |\n| Industry | Fashion |\n| Founded | 1961; 65 years ago (1961) in Paris |\n| Founder | Yves Saint Laurent \"Yves Saint Laurent (designer)\")   Pierre Bergé |\n| Headquarters |  37 Rue de Bellechasse  75007 Paris  France 48°51′25″N 2°19′18″E﻿ / ﻿48.8569469°N 2.3216936°E﻿ / 48.8569469; 2.3216936&params=48.8569469_N_2.3216936_E_): {{#parsoid\\u0000fragment:10}}[ 48°51′25″N 2°19′18″E﻿ / ﻿48.8569469°N 2.3216936°E﻿ / 48.8569469; 2.3216936]\"}}\" id=\"mwCA\" about=\"#mwt9\" typeof=\"mw:Extension/indicator\"> |\n| Number of locations | 282 stores worldwide (2026) |\n| Key people |  Cédric Charbit (CEO) |\n| Products |  Ready-to-wear  couture  leather accessories  footwear | [...] Retrieved from \"\"\n\nCategories:\n\n Yves Saint Laurent (brand) \"Category:Yves Saint Laurent (brand)\")\n Clothing brands\n Clothing brands of France\n Clothing companies of France\n Clothing retailers of France\n Fashion accessory brands\n High fashion brands\n Haute couture\n Cosmetics brands\n Cosmetics companies of France\n Eyewear brands of France\n Jewellery retailers of France\n Perfume houses\n Shoe companies of France\n Companies based in Paris\n Clothing companies established in 1961\n Design companies established in 1961\n Retail companies established in 1961\n French companies established in 1961\n Comité Colbert members\n Gucci brands\n Cigarette brands\n 1980s fashion\n 1990s fashion\n 2000s fashion\n 2010s fashion\n 2020s fashion\n L'Oréal brands\n 1961 establishments in France\n\nHidden categories:",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Saint Laurent | Couture & Leather Goods | Kering",
+                "url": "https://www.kering.com/en/houses/fashion-and-leather-goods/saint-laurent",
+                "content": "play icon\n\n## The House\n\n### History\n\nFounded in 1961 by one of the most talented couturiers of the 20th century, Saint Laurent is one of the most prominent fashion houses in the world. Yves Saint Laurent aimed to create clothes that would set women free, borrowing elements from classic menswear like the iconic smoking or saharienne. In 1966, the designer revolutionized the industry with the first luxury ready-to-wear line, Saint Laurent Rive Gauche, offering a new elegance that conveyed youth and power. This vision was further amplified through the brand’s bold imagery, including campaigns shot by Helmut Newton and Robert Mapplethorpe, which shaped fashion history. Today, Saint Laurent has over 300 stores around the world.\n\n1961 [...] 1961\n\nThe House is founded by Yves Saint Laurent and Pierre Bergé.\n\n1965\n\nYves Saint Laurent presents the Mondrian dress during the Fall-Winter 1965 show.\n\n1966\n\nYves Saint Laurent introduces the tuxedo suit (le smoking) to women’s wardrobes.\n\n1999\n\nSaint Laurent joins Kering.\n\n2016\n\nAnthony Vaccarello is appointed Creative Director.\n\n2023\n\nLaunch of Saint Laurent Productions.\n\n## Discover Saint Laurent job offers\n\nAre you passionate about Luxury? Join our team today!  \n Click below to discover all our job opportunities at Saint Laurent.\n\nSee all Saint Laurent job offers\n\n\n\nPublished on12/01/2022\n\n## SAINT LAURENT Data Analyst Internship H/F\n\nStudent (Fixed Term) (Trainee)  \nCommunication & Marketing  \neurope - France - Paris\n\n\n\nPublished on05/07/2023\n\n## SAINT LAURENT Client Advisor",
+                "source_priority": 1,
+                "domain": "kering.com"
+            },
+            {
+                "title": "39 reactions · 4 comments | The House of Yves Saint Laurent was founded in 1961 by visionary designer Yves Saint Laurent and his lifelong business partner, Pierre Bergé. While Saint Laurent transformed fashion with groundbreaking designs, Bergé built the business behind the scenes, creating one of the most influential luxury houses in history. Together, they introduced and revolutionized Le Smoking tuxedo for women created by the Langman brothers in Paris in 1959. YSL and Pierre had their suits custom made by Jean Raymond and Lucien Langman. They later brought on Jean Paul Gaultier who was a student of the Langman brothers. Together they introduced the Rive Gauche ready-to-wear line, forever changing modern fashion. #ysl  #vintagefashion #runway #supermodel #designers @luciendavidlangman @ysl | Gigi Benson",
+                "url": "https://www.facebook.com/gigisgroovycloset/posts/the-house-of-yves-saint-laurent-was-founded-in-1961-by-visionary-designer-yves-s/122135313369160953",
+                "content": "Barquilla, Eva Herzigová, Kate Moss, Amber Valletta, Sibyl Buck, Meghan Douglas, Elle Macpherson, Elaine Irwin, Ines Rivero, Rachel Williams, Naomi Campbell, Kirsty Hume, Erica van Briel, Chrystèle Saint Louis Augustin, Jerry Hall, Veruschka von Lehndorff, Marie Helvin, Carmen Dell’Orefice, Stella Ellis and Kabuki Starshine, Claudia Schiffer and Linda Evangelista. #ThierryMugler #Mugler1995 #FashionHistory #Supermodels #HauteCouture [...] More information about online advertising\n\nControlling cookies with browser settings\n\nAllow all cookies\n\nDecline optional cookies\n\nAllow all cookies\n\nDecline optional cookies\n\nImage 19 [...] Log In\n\nLog In\n\nForgot Account?\n\n# Video\n\nHome\n\nLive\n\nReels\n\nExplore\n\nMore\n\nHome\n\nLive\n\nReels\n\nExplore\n\nImage 1\n\nVideo 1\n\n[](\n\n## Gigi Benson\n\nWednesday, August 5, 2026 at 5:52 PM\n\nAugust 5 · \n\nFollow\n\n[](\n\nThe House of Yves Saint Laurent was founded in 1961 by visionary designer Yves Saint Laurent and his…\n\nSee more\n\n## Comments\n\nMost relevant\n\n[](\n\nRosey Posey\n\nI worked for YSL fragrance in 1970s and won YSL salesgirl of the year. YSL was a fashion god and still is. YSL trained at Dior as an assistant, when Christian Dior suddenly died in 1957, YSL was the natural successor. After 4 years at Dior, YSL went o… \n\nSee more\n\n   13w \n\n2\n\nImage 2Image 3\n\nGigi Benson replied\n\n · \n\n1 Reply\n\n[](\n\nLucien David Langman",
+                "source_priority": 1,
+                "domain": "facebook.com"
+            },
+            {
+                "title": "Yves Saint Laurent - Products, Competitors, Financials, Employees, Headquarters Locations",
+                "url": "https://www.cbinsights.com/company/yves-saint-laurent",
+                "content": "by their creative heritage, Kering Houses design and craft exceptional products and experiences that reflect the Group’s commitment to excellence, sustainability and culture. This vision is expressed in our signature: Creativity is our Legacy. In 2025, Kering employed 44,000 people and generated revenue of €14.7 billion. About Saint Laurent Founded in 1961 by one of the most talented couturiers of the 20th century, Saint Laurent is one of the most prominent fashion houses in the world. Yves Saint Laurent aimed to create clothes that would set women free, borrowing elements from classic menswear like the iconic smoking or saharienne. In 1966, the designer revolutionized the industry with the first luxury ready-to-wear line, Saint Laurent Rive Gauche, offering a new elegance that conveyed [...] Technology Vendors\n Recent Research\n Newsletter\n Media Support\n Login\n\nCB Insights\n\nYves Saint Laurent company logo\n\n# Yves Saint Laurent\n\nysl.com\n\n## Founded Year\n\n1961\n\n## Stage\n\nCorporate Majority | Acquired\n\n## Revenue\n\n$0000\n\n## About Yves Saint Laurent\n\nYves Saint Laurent operates as a fashion brand specializing in apparel and accessories. The company offers a range of products including clothing, handbags, shoes, and various accessories for both men and women. Yves Saint Laurent primarily caters to the fashion market with its product offerings. It was founded in 1961 and is based in Paris, France. In October 1999, Gucci acquired a majority stake in Yves Saint Laurent.\n\n## Headquarters Location\n\n37 Rue de Bellechasse\n\nParis, 75007,\n\nFrance\n\n+1 646 889 1961\n\nLoading...\n\nLoading... [...] Oct 9, 2026\n\nKering : Saint Laurent annonce le départ de son directeur artistique, Anthony Vaccarello\n\nOct 9, 2026\n\nSaint Laurent Has Confirmed the Departure of Anthony Vaccarello\n\nOct 9, 2026\n\nAnthony Vaccarello Exits Saint Laurent After a Decade\n\nOct 9, 2026\n\nAnthony Vaccarello Bows Out at Saint Laurent\n\n### Yves Saint LaurentFrequently Asked Questions (FAQ)\n\n When was Yves Saint Laurent founded?\n\n  Yves Saint Laurent was founded in 1961.\n Where is Yves Saint Laurent's headquarters?\n\n  Yves Saint Laurent's headquarters is located at 37 Rue de Bellechasse, Paris.\n What is Yves Saint Laurent's latest funding round?\n\n  Yves Saint Laurent's latest funding round is Corporate Majority.\n Who are the investors of Yves Saint Laurent?",
+                "source_priority": 1,
+                "domain": "cbinsights.com"
+            },
+            {
+                "title": "Yves Saint Laurent to Saint Laurent: The Evolution of a French Fashion Icon",
+                "url": "https://www.whatgoesaroundnyc.com/en-us/blog-Yves-Saint-Laurent-to-Saint-Laurent.html",
+                "content": "Few names in fashion carry the cultural significance of Yves Saint Laurent. Founded in Paris in 1961, the house emerged from the vision of a young couturier who believed clothing could do more than communicate status or beauty. For Yves Saint Laurent, fashion was a means of self-expression, a reflection of social change and a powerful statement about the evolving role of women in society. His designs challenged traditional dress codes while establishing a distinctive relationship between couture, art and everyday life. [...] On December 4, 1961, the Yves Saint Laurent couture house officially opened in Paris. Its first collection was presented in January 1962, marking the beginning of a new chapter in French fashion history. From its earliest years, the house demonstrated a willingness to question established conventions while maintaining the technical excellence associated with haute couture.\n\n#### The 1960s: Redefining Women's Fashion\n\nThe 1960s were a period of considerable cultural transformation. Youth culture was gaining influence, traditional social hierarchies were being challenged, and women were increasingly questioning restrictive expectations surrounding their appearance and independence. Saint Laurent's work reflected these changes with unusual clarity.",
+                "source_priority": 1,
+                "domain": "whatgoesaroundnyc.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 131105,
+        "claim": "DodgeBall: A True Underdog Story was written and directed solely by Rob Lowe.",
+        "ground_truth": "REFUTED",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "DodgeBall: A True Underdog Story_Baiduwiki",
+                "url": "https://baike.baidu.com/en/item/DodgeBall%3A%20A%20True%20Underdog%20Story/1862027",
+                "content": "DodgeBall: A True Underdog Story (also known as Poop Ball Flash Team, Iron Man Dodgeball, and Miracle of Dodgeball) is a The United States of America and Germany co-produced comedy sports film directed and written by Rawson Marshall Thurber, starring Ben Stiller, Vince Vaughn, Christine Taylor, among others. It was released on June 18, 2004, with a runtime of 92 minutes. The film marked the feature film directorial debut of Rawson Marshall Thurber, who had previously only directed commercial short films; Ben Stiller recommended him for the director role after recognizing his comedic talent. [...] The film tells the story of Peter (played by Vince Vaughn), who runs a small gym, and his friends forming a team to compete in a high-stakes, 'winner takes all' dodgeball tournament in Las Vegas to prevent his gym from being demolished, facing off against a professional team led by White (played by Ben Stiller). As a blend of American comedy and sports elements, the film conveys the raw fun of sport itself through absurd competitive showdowns, while containing numerous slapstick, quintessentially American humor gags. The film grossed $30 million at the box office on its opening weekend, against a production budget of $20 million, and its cumulative global box office exceeded $100 million, making it a sleeper hit of the 2004 summer season. The film won the Best Villain award at the 14th [...] DodgeBall: A True Underdog Story tells a rather clichéd story, like fast food that cannot provide real nutrition, but it is very entertaining, a standard film that fits American entertainment tastes. From Ben Stiller's talk-show-style opening, it reflects that the film's theme is a comedy in a style similar to the movie American Pie. The film's plot is very simple, its editing and cinematography are merely competent and imitative, and the meticulous design of comedic details is precisely the standard procedure for American comedies. Ben Stiller's excellent acting skills and mastery of his film role are once again proven, with the character White Goodman giving him ample room to perform. Director Rawson Marshall Thurber fully utilized his experience in shooting commercials, skillfully",
+                "source_priority": 1,
+                "domain": "baike.baidu.com"
+            },
+            {
+                "title": "Dodgeball: A True Underdog Story - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Dodgeball:_A_True_Underdog_Story",
+                "content": "Dodgeball: A True Underdog Story (stylized as DodgeBall: a TRUE underdog story) is a 2004 sports comedy film written and directed by Rawson Marshall Thurber, in his directorial debut, and starring Vince Vaughn, Ben Stiller, Christine Taylor, and Rip Torn. The film follows a group of unlikely misfits who enter a Las Vegas dodgeball tournament, needing the prize money to save their cherished gym from being taken over by a corporate health fitness chain.\n\nTheatrically released by 20th Century Fox on June 18, 2004, the film received generally positive reviews from critics and grossed $168.4 million on a $20 million budget.\n\nAs of 2023( a sequel was in development.\n\n## Plot\n\n[edit] [...] | Dodgeball: A True Underdog Story |\n\n| Theatrical release poster |\n| Directed by | Rawson Marshall Thurber |\n| Written by | Rawson Marshall Thurber |\n| Produced by |  Ben Stiller  Stuart Cornfeld |\n| Starring |  Vince Vaughn  Ben Stiller  Christine Taylor  Rip Torn |\n| Cinematography | Jerzy Zieliński \"Jerzy Zieliński (cinematographer)\") |\n| Edited by |  Alan Baumgarten  Peter Teschner |\n| Music by | Theodore Shapiro |\n| Production company | Red Hour Productions |\n| Distributed by | 20th Century Fox |\n| Release date |  June 18, 2004 (2004-06-18) |\n| Running time | 92 minutes |\n| Countries |  Germany  United States |\n| Language | English |\n| Budget | $20 million |\n| Box office | $168.4 million | [...] Retrieved from \"\"\n\nCategories:\n\n 2004 films\n 2000s sports comedy films\n 2004 American films\n 2004 directorial debut films\n 2004 English-language films\n 2004 LGBTQ-related films\n 2004 sports films\n 20th Century Fox films\n American sports comedy films\n American bisexuality-related films\n Dodgeball mass media\n English-language sports comedy films\n Films about ball games\n Films directed by Rawson Marshall Thurber\n Films produced by Ben Stiller\n Films scored by Theodore Shapiro\n Films set in the Las Vegas Valley\n Films shot in Los Angeles\n Films shot in the Las Vegas Valley\n Films subject to a lawsuit\n 2000s LGBTQ-related comedy films\n LGBTQ-related sports comedy films\n Physical fitness in popular culture\n Red Hour Productions films\n\nHidden categories:",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Dodgeball: A True Underdog Story - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/DodgeBall:_A_True_Underdog_Story",
+                "content": "Dodgeball: A True Underdog Story (stylized as DodgeBall: a TRUE underdog story) is a 2004 sports comedy film written and directed by Rawson Marshall Thurber, in his directorial debut, and starring Vince Vaughn, Ben Stiller, Christine Taylor, and Rip Torn. The film follows a group of unlikely misfits who enter a Las Vegas dodgeball tournament, needing the prize money to save their cherished gym from being taken over by a corporate health fitness chain.\n\nTheatrically released by 20th Century Fox on June 18, 2004, the film received generally positive reviews from critics and grossed $168.4 million on a $20 million budget.\n\nAs of 2023( a sequel was in development.\n\n## Plot\n\n[edit] [...] | Dodgeball: A True Underdog Story |\n\n| Theatrical release poster |\n| Directed by | Rawson Marshall Thurber |\n| Written by | Rawson Marshall Thurber |\n| Produced by |  Ben Stiller  Stuart Cornfeld |\n| Starring |  Vince Vaughn  Ben Stiller  Christine Taylor  Rip Torn |\n| Cinematography | Jerzy Zieliński \"Jerzy Zieliński (cinematographer)\") |\n| Edited by |  Alan Baumgarten  Peter Teschner |\n| Music by | Theodore Shapiro |\n| Production company | Red Hour Productions |\n| Distributed by | 20th Century Fox |\n| Release date |  June 18, 2004 (2004-06-18) |\n| Running time | 92 minutes |\n| Countries |  Germany  United States |\n| Language | English |\n| Budget | $20 million |\n| Box office | $168.4 million | [...] Categories:\n\n 2004 films\n 2000s sports comedy films\n 2004 American films\n 2004 directorial debut films\n 2004 English-language films\n 2004 LGBTQ-related films\n 2004 sports films\n 20th Century Fox films\n American sports comedy films\n American bisexual women-related films\n Bisexual women-related comedy films\n Bisexuality-related sports films\n Dodgeball mass media\n English-language sports comedy films\n Films about ball games\n Films directed by Rawson Marshall Thurber\n Films produced by Ben Stiller\n Films scored by Theodore Shapiro\n Films set in the Las Vegas Valley\n Films shot in Los Angeles\n Films shot in the Las Vegas Valley\n Films subject to a lawsuit\n 2000s LGBTQ-related comedy films\n LGBTQ-related sports comedy films\n Physical fitness in popular culture\n Red Hour Productions films",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Dodgeball: A True Underdog Story | Go!Animate The Movie Wiki | Fandom",
+                "url": "https://goanimate-the-movie.fandom.com/wiki/Dodgeball:_A_True_Underdog_Story",
+                "content": "DodgeBall: A True Underdog Story, commonly referred as DodgeBall, is a 2004 American sports comedy film released and produced by 20th Century Fox and Red Hour Films, a Pixar Animation Studios film, written and directed by Rawson Marshall Thurber and starring Vince Vaughn and Ben Stiller. The film focuses on a rivalry between the owners of Average Joe's, a small gym, and Globo-Gym, a competing big-budget gym located across the street. Peter LaFleur (Vaughn), the owner of the smaller gym, has defaulted on his mortgage and enters a dodgeball tournament in an attempt to earn the money necessary to prevent his gym from being purchased by Globo-Gym to build a new parking lot for their gym members. Globo-Gym enters a team in the tournament in an effort to ensure that Average Joe's gym fails. [...] Sign in to edit \n\n History\n Purge\n Talk (0)\n\nName: Dodgeball: A True Underdog Story  \nWritten and Directed by: Rawson Marshall Thurber  \nProduced by: Stuart Cornfeld  \nBen Stiller  \nExecutive Producers: Mary McLaglen  \nRhoades Rader  \nMusic by: Theodore Shapiro  \nCinematography by: Jerzy Zielinski  \nFilm Editing by: Alan Baumgarten  \nPeter Teschner (uncredited)  \nProduction Design by: Maher Ahmad  \nStudio: Pixar Animation Studios  \nProduction Company: Red Hour Films  \nProducer/Release: 20th Century Fox  \nAirdate: June 18, 2004  \nLength: 93 minutes  \nBudget: $20 million  \nBox Office: $167.7 million  \nPixar Movie Number: 1078",
+                "source_priority": 1,
+                "domain": "goanimate-the-movie.fandom.com"
+            },
+            {
+                "title": "DodgeBall: A True Underdog Story | Culture Wikia | Fandom",
+                "url": "https://culture.fandom.com/wiki/DodgeBall:_A_True_Underdog_Story",
+                "content": "DodgeBall: A True Underdog Story is a 2004 American sports comedy film written and directed by Rawson Marshall Thurber and starring Vince Vaughn and Ben Stiller. The film follows friends who enter a dodgeball tournament in order to win enough money to save their failing gym from being bought by a corporate fitness chain.\n\nDodgeBall received generally positive reviews, including a 70% approval rating on Rotten Tomatoes, and grossed $167 million worldwide.\n\n## Contents\n\n## Plot[] [...] Culture Wikia\n\n# DodgeBall: A True Underdog Story\n\n| DodgeBall: A True Underdog Story | |\n --- |\n| File:Movie poster Dodgeball A True Underdog Story.jpg Theatrical release poster | |\n| Directed by | Rawson Marshall Thurber |\n| Written by | Rawson Marshall Thurber |\n| Produced by |  Ben Stiller  Stuart Cornfeld |\n| Starring |  Vince Vaughn  Ben Stiller  Christine Taylor  Rip Torn |\n| Cinematography | Jerzy Zielinski |\n| Edited by |  Alan Baumgarten  Peter Teschner |\n| Music by | Theodore Shapiro |\n| Production company | Red Hour Films |\n| Distributed by | 20th Century Fox |\n| Release date |  June 18, 2004 (2004-06-18) |\n| Running time | 92 minutes |\n| Country | United States |\n| Language | English |\n| Budget | $20 million |\n| Box office | $167.7 million |",
+                "source_priority": 1,
+                "domain": "culture.fandom.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 211294,
+        "claim": "The Closer's final season was its ninth season.",
+        "ground_truth": "REFUTED",
+        "predicted": "REFUTED",
+        "sources": [
+            {
+                "title": "The Closer - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/The_Closer",
+                "content": "| Season | Season premiere | Season finale |\n --- \n| Date | Viewers Total (in millions) | Viewers Households (in millions) | Date | Viewers Total (in millions) | Viewers Households (in millions) |\n| 1 | June 13, 2005 | 7.03 | 5.26 | September 5, 2005 | 6.39 | 4.61 |\n| 2 | June 12, 2006 | 8.28 | 6.04 | September 4, 2006 | 7.60 | 5.45 |\n| 3 | June 18, 2007 | 8.81 | 6.38 | September 10, 2007 | 9.21 | 6.84 |\n| 4 | July 14, 2008 | 7.81 | 5.91 | September 15, 2008 | 7.63 | 5.00 |\n| 5 | June 8, 2009 | 7.14 | 5.35 | August 24, 2009 | 7.40 | 5.50 |\n| 6 | July 12, 2010 | 7.66 | 5.72 | September 13, 2010 | 7.20 | 5.43 |\n| 7 | July 11, 2011 | 7.23 | TBA | August 13, 2012 | 9.08 | TBA | [...] The Closer was created by James Duff \"James Duff (writer)\") and the Shephard/Robin Company in association with Warner Bros. Television. On July 11, 2011, the series began its seventh and final season, having finished its sixth season as cable's highest-rated drama. The Closer's final six episodes began airing on July 9, 2012, with its finale airing on August 13, 2012. Following the finale, The Closer's spin-off, Major Crimes \"Major Crimes (TV series)\"), premiered.\n\n## Episodes\n\n[edit]\n\nMain article: List of The Closer episodes\n\n, quickly renamed Priority Homicide Division (PHD), a team that originally dealt solely with high-profile murder cases (seasons one to four). [...] | Season | Episodes | Originally released |\n --- \n| First released | Last released |\n| 1 \"List of The Closer episodes\") | 13 | June 13, 2005 (2005-06-13) | September 5, 2005 (2005-09-05) |\n| 2 \"List of The Closer episodes\") | 15 | June 12, 2006 (2006-06-12) | December 4, 2006 (2006-12-04) |\n| 3 \"List of The Closer episodes\") | 15 | June 18, 2007 (2007-06-18) | December 3, 2007 (2007-12-03) |\n| 4 \"List of The Closer episodes\") | 15 | July 14, 2008 (2008-07-14) | February 23, 2009 (2009-02-23) |\n| 5 \"List of The Closer episodes\") | 15 | June 8, 2009 (2009-06-08) | December 21, 2009 (2009-12-21) |\n| 6 \"List of The Closer episodes\") | 15 | July 12, 2010 (2010-07-12) | January 3, 2011 (2011-01-03) |",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "THE CLOSER announces final season. | Crimespree Magazine",
+                "url": "https://crimespreemag.com/the-closer-announces-final-season",
+                "content": "THE CLOSER proved to be a resounding success after its debut on TNT in 2005. The series – which is produced for TNT by The Shephard/Robin Company, in association with Warner Bros. Television – was created by Duff, who serves as executive producer with Greer Shephard, Michael M. Robin, Rick Wallace and Sedgwick. In its seventh and final season in 2011, THE CLOSER will reach its 100th episode. Production of the 15-episode season will start in spring 2011. [...] “Kyra Sedgwick has distinguished herself not only as an extraordinary actress, but as a remarkable set leader and presence on THE CLOSER,” said Peter Roth, president of Warner Bros. Television. “The series has literally changed the face and course of both TNT and Warner Bros. Television, and we will always be grateful for all that she has contributed toward that success.”\n\n“Kyra blazed a new trail in the television landscape with her performance as Brenda Leigh Johnson,” said Michael Wright, executive vice president and head of programming for TNT, TBS and Turner Classic Movies (TCM). “Like her many fans, we will miss her terribly, and we will be forever grateful for the time we got to spend with her.” [...] “I cannot fathom how difficult it will be to say goodbye to the incredible family we’ve created on THE CLOSER,” Sedgwick said. “I will always be grateful to James Duff for his love and friendship, as well as for creating such a rich and complex character who I have loved living with year after year. Mike, Greer, Rick and all of our outstanding cast and crew are forever in my heart. I want to thank TNT and Warner Bros. Television, as well as the incredible fans of THE CLOSER, for all of their unwavering support over the last seven years.”",
+                "source_priority": 1,
+                "domain": "crimespreemag.com"
+            },
+            {
+                "title": "The Closer | The Major Crimes Division Wiki - Fandom",
+                "url": "https://majorcrimesdivision.fandom.com/wiki/The_Closer",
+                "content": "On July 11, 2011, the series began its seventh and final season, having finished its sixth season as cable's highest-rated drama. The Closer's final six ...Read more",
+                "source_priority": 1,
+                "domain": "majorcrimesdivision.fandom.com"
+            },
+            {
+                "title": "28 years ago today, May 4, 1998, the final episode of The Closer aired on ...",
+                "url": "https://www.facebook.com/Retrovision/posts/28-years-ago-today-may-4-1998-the-final-episode-of-the-closer-aired-on-cbs-the-a/1447576297403925",
+                "content": "May 4, 1998, the final episode of The Closer aired on CBS. The American sitcom ran for just 10 episodes, from February 23 to May 4, 1998.",
+                "source_priority": 1,
+                "domain": "facebook.com"
+            },
+            {
+                "title": "The Closer Series Finale Recap: The Last Stroh",
+                "url": "https://www.tvline.com/news/the-closer-series-finale-recap-352766",
+                "content": "The Closer closed its seven-season run on Monday night with what was, for the TNT drama, a fine enough episode.",
+                "source_priority": 1,
+                "domain": "tvline.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 5833,
+        "claim": "The 100 is a TV series following a group of swans.",
+        "ground_truth": "REFUTED",
+        "predicted": "UNCERTAIN",
+        "sources": [
+            {
+                "title": "The 100 (TV series) - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/The_100_(TV_series)",
+                "content": "The 100 (pronounced \"The Hundred\" ) is an American post-apocalyptic science fiction drama \"Drama (film and television)\") television series that premiered on March 19, 2014, on the CW network, and ended on September 30, 2020. Developed by Jason Rothenberg, the series is based on the young adult novel series The 100 \"The 100 (novel series)\") by Kass Morgan. The 100 follows descendants of post-apocalyptic survivors from a space habitat, the Ark, who return to Earth nearly a century after a devastating nuclear apocalypse; the first people sent to Earth are a group of juvenile delinquents who encounter another group of survivors on the ground. [...] (2008–2009)  Veronica Mars (2006–2007)  WWE Friday Night SmackDown (2006–2008) | | 2010s  debuts |  The 100) (2014–2020)  18 to Life (2010)  All American \"All American (TV series)\") (2018–2026)  Arrow \"Arrow (TV series)\") (2012–2020)  Batwoman \"Batwoman (TV series)\") (2019–2022)  Beauty & the Beast \"Beauty & the Beast (2012 TV series)\") (2012–2016)  The Bill Cunningham Show (daytime) (2012–2016)  Black Lightning \"Black Lightning (TV series)\") (2018–2021)  Breaking Pointe (2012–2013)  Capture \"Capture (TV series)\") (2013)  The Carrie Diaries \"The Carrie Diaries (TV series)\") (2013–2014)  The Catalina (2012)  Cedric's Barber Battle (2015)  Charmed \"Charmed (2018 TV series)\") (2018–2022)  The Christmas Caroler Challenge (2019–2020)  Containment \"Containment (TV series)\") (2016)  Crazy [...] of Tomorrow (2016–2022)  Life Sentence \"Life Sentence (TV series)\") (2018)  Life Unexpected (2010–2011)  Lifechangers (2011–2012)  Mad TV (2016)  The Messengers \"The Messengers (TV series)\") (2015)  Mysteries Decoded (2019–2022)  Nancy Drew \"Nancy Drew (2019 TV series)\") (2019–2023)  The Next: Fame Is at Your Doorstep (2012)  Nikita \"Nikita (TV series)\") (2010–2013)  No Tomorrow \"No Tomorrow (TV series)\") (2016–2017)  Oh Sit! (2012–2013)  The Originals \"The Originals (TV series)\") (2013–2018)  The Outpost \"The Outpost (TV series)\") (2018–2021)  Pandora \"Pandora (TV series)\") (2019–2020)  Perfect Score (2013)  Plain Jane \"Plain Jane (TV series)\") (2010)  Reign \"Reign (TV series)\") (2013–2017)  Remodeled (2012)  Ringer \"Ringer (TV series)\") (2011–2012)  Riverdale \"Riverdale (American TV",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "List of The 100 episodes - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/List_of_The_100_episodes",
+                "content": "Wikipedia\nThe Free Encyclopedia\n\n## Contents\n\n# List of The 100 episodes\n\nThe 100 \"The 100 (TV series)\") is an American post-apocalyptic science fiction drama television series developed by Jason Rothenberg \"Jason Rothenberg (television producer)\"), which premiered on March 19, 2014, on The CW. It is loosely based on a 2013 book of the same name#The_100 \"The 100 (novel series)\"), the first in a book series by Kass Morgan. The series follows a group of teens as they become the first people from a space habitat to return to Earth after a devastating nuclear apocalypse. During the course of the series, 100 episodes of The 100 aired over seven seasons, between March 19, 2014, and September 30, 2020.\n\n## Series overview [...] ## References\n\n`{{cite web}}`\n\n## External links\n\n|  v  t  e  The 100 \"The 100 (novel series)\") by Kass Morgan | |\n --- |\n| Television series \"The 100 (TV series)\") |  Episodes   + Season 7  Characters   + Clarke Griffin   + Lexa \"Lexa (The 100)\") |\n\nWikimedia Foundation\nPowered by MediaWiki [...] kit. Raven reveals to the group that the Flame is the only thing that can stop A.L.I.E. | | | | | | | |",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "The 100 CW TV Series",
+                "url": "https://www.facebook.com/groups/464906840330046",
+                "content": "The story follows a group of teenagers who are sent back to Earth from an orbiting space station to see if the planet can be rehabited after a nuclear war.Read more",
+                "source_priority": 1,
+                "domain": "facebook.com"
+            },
+            {
+                "title": "A brief summary of the 100 S1-7 : r/The100",
+                "url": "https://www.reddit.com/r/The100/comments/hpeks3/a_brief_summary_of_the_100_s17",
+                "content": "It follows a group of survivors who's ancestors happened to be orbiting on various space stations when the apocalypse happened. They have a bit",
+                "source_priority": 1,
+                "domain": "reddit.com"
+            },
+            {
+                "title": "The 100 Wiki | Fandom",
+                "url": "https://the100.fandom.com/wiki/The_100",
+                "content": "The series follows a group of Delinquents, who have been sent down to Earth to see if it is survivable or not. For the first time in nearly a century, humans",
+                "source_priority": 1,
+                "domain": "the100.fandom.com"
+            }
+        ]
+    },
+    {
+        "claim_id": 198562,
+        "claim": "Catherine Hardwicke is Texan.",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "sources": [
+            {
+                "title": "Episode 12: Thirteen - Catherine Hardwicke",
+                "url": "https://onthefestcircuit.substack.com/p/episode-12-thirteen-catherine-hardwicke",
+                "content": "The Early Life\n\nCatherine Hardwicke was born in Harlingen, Texas on October 21, 1955, the daughter of Jamee Elberta and John Benjamin Hardwicke. She has a brother, Jack, and a sister, Irene Hardwicke Olivieri, who became an artist. She grew up in McAllen on the U.S.–Mexico border, where her family owned and operated a farm along the Rio Grande. Growing up in McAllen, Hardwicke describes it as \"wild\": in high school, \"her principal was stabbed three times. A friend's father was shot in the back, and another friend was murdered. And yet life could be wonderful at the same time.\n\nHardwicke has said she didn’t go to movies much. [...] She graduated from McAllen High School and went to the University of Texas at Austin, where she earned a degree in architecture. Among her post-graduation projects was designing the solar townhouse complex built around a man-made lake on the 20-acre site, complete with waterfalls and swimming pools. The property was owned by her father.\n\nAfter graduating from her hometown high school, McAllen High School, Hardwicke went on to attend the University of Texas at Austin. Studying Architecture, Hardwicke felt that she had far too much creativity for that field, stating:\n\n“I was a little out there for architecture school. I would dress up like my building and people were like, \"wow, dude, architecture really doesn’t encourage that type of creativity\". [...] Hardwicke has said she didn’t go to movies much.\n\n \"I didn’t go to many movies. Let's be honest: It was a cultural wasteland. At the time, you could not go to a significant museum unless you drove three hours to Corpus Christi or four to San Antonio\".\n\nHowever, there were other ways to have fun such as sneaking over to the bars and nightclubs of Mexico before she was even a legal adult. Speaking about her early life Hardwicke says, \"It was a wonderful childhood. I'm dying to make a movie about it\".  With her first movie, she would get her wish.",
+                "source_priority": 1,
+                "domain": "onthefestcircuit.substack.com"
+            },
+            {
+                "title": "Catherine Hardwicke's film career and background | McAllen, TX",
+                "url": "https://www.facebook.com/groups/1741909189853983/posts/1819949685383266",
+                "content": "Catherine Hardwicke (born Helen Catherine Hardwicke; [1] October 21, 1955) is an American film director, production designer and screenwriter.",
+                "source_priority": 1,
+                "domain": "facebook.com"
+            },
+            {
+                "title": "Catherine Hardwicke Facts for Kids",
+                "url": "https://kids.kiddle.co/Catherine_Hardwicke",
+                "content": "Catherine Hardwicke was born in Harlingen, Texas. She grew up in McAllen, near the U.S.–Mexico border. Her family owned a farm there",
+                "source_priority": 1,
+                "domain": "kids.kiddle.co"
+            },
+            {
+                "title": "Catherine Hardwicke: Biography, Movies, Net Worth & Photos",
+                "url": "https://screendollars.com/celebrity/catherine-hardwicke",
+                "content": "ScreendollarsScreendollars\n\n# Catherine Hardwicke\n\nProducer, Director\n\nBirthdate: October 21, 1955 (71 Years Old)\n\nBirthplace: Cameron, Texas, USA\n\nCatherine Hardwicke (birthname: Helen Catherine Hardwicke) belongs to the wave of women directors in Hollywood, emerging before and after the turn of the 21st century, who have helmed the kinds of high-octane movies that used to be the exclusive domain of men. After making short films during her graduate film studies at the UCLA Film and Television School, Hardwicke took her training in architecture into the film production discipline of production design, serving as a production designer for such features as Tombstone (1993), Tank Girl (1995), The Newton Boys (1998), Three Kings (1999), Antitrust (2001) and Vanilla Sky (2001). [...] play\n\nTWILIGHT with Catherine Hardwicke\n\n## Personal life\n\nCatherine Hardwicke was born in Harlingen, Texas, and raised in the Texas border town of McAllen by father John Hardwicke and mother Jamee Elberta. Hardwicke has one brother, Jack, and one sister, artist Irene Hardwicke Olivieri. Hardwicke attended grade schools in McAllen and then graduated from McAllen High School, and attended the University of Texas in Austin, where she graduated with a B.A. degree in Architecture. Hardwicke continued her architecture studies in post-graduate work but then abandoned the field, moved to Los Angeles, and attended UCLA’s film school in the early 1980s. Hardwicke’s height is 5’ 6”.\n\n## Known For\n\n##### Twilight\n\n(2008)\n\n##### Thirteen\n\n(2003)\n\n##### Lords of Dogtown\n\n(2005)\n\n##### Miss Bala [...] Watch Now\n\n  asSelf\n\n## Facts About Catherine Hardwicke\n\n“Wild” childhood: Catherine Hardwicke has described her childhood in McAllen, Texas a “wild” and growing up in a violent “cultural wasteland,” where her high school principal was stabbed three times, a friend’s father was shot in the back, and another friend was murdered.” Movie-less upbringing: For a woman who became a major studio director, Hardwicke ironically grew up watching very few movies, due to the movie-deprived environment of McAllen, Texas.\n\nPeople Also Searched For\n\nToni Collette\n\nMonica Bellucci\n\nSophia Nomvete\n\nGina Rodriguez\n\nThomas Dekker\n\nKristen Stewart",
+                "source_priority": 1,
+                "domain": "screendollars.com"
+            },
+            {
+                "title": "Catherine Hardwicke - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Catherine_Hardwicke",
+                "content": "Hardwicke was born in Harlingen, Texas. She grew up in McAllen on the U.S.–Mexico border, where her family owned and operated a farm along the Rio Grande, and was raised as a Presbyterian. Growing up in McAllen, Hardwicke describes it as \"wild\": in high school, \"her principal was stabbed three times. A friend's father was shot in the back, and another friend was murdered. And yet life could be wonderful at the same time. 'It was a Huck Finn life, too,' she said.\" As a child she did not attend many movies and explains, \"I didn’t go to many movies. Let's be honest: It was a cultural wasteland. At the time, you could not go to a significant museum unless you drove three hours to Corpus Christi or four to San Antonio\". However, there were other ways to have fun such as sneaking over to the [...] Wikipedia\nThe Free Encyclopedia\n\n## Contents\n\n# Catherine Hardwicke\n\n| Catherine Hardwicke | |\n --- |\n| Hardwicke in 2009 | |\n| Born | 1955 (age 70–71)  Harlingen, Texas, U.S. |\n| Education | UCLA |\n| Occupations | Film director, production designer, screenwriter |\n| Years active | 1986–present | [...] Catherine Hardwicke is an American film director, production designer, and screenwriter. Her directorial work includes Thirteen \"Thirteen (2003 film)\") (2003), which she co-wrote with Nikki Reed, the film's co-star, Lords of Dogtown (2005), The Nativity Story (2006), Twilight \"Twilight (2008 film)\") (2008), Red Riding Hood \"Red Riding Hood (2011 film)\") (2011), Plush \"Plush (film)\") (2013), Miss You Already (2015), Miss Bala \"Miss Bala (2019 film)\") (2019), Prisoner's Daughter (2022), and Mafia Mamma (2023).\n\n## Early life and work",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            }
+        ]
+    },
+    {
+        "claim_id": 140522,
+        "claim": "The Armenian Genocide was an extermination.",
+        "ground_truth": "SUPPORTED",
+        "predicted": "UNCERTAIN",
+        "sources": [
+            {
+                "title": "Armenian Genocide Begins | History | Research Starters | EBSCOhost",
+                "url": "https://www.ebsco.com/research-starters/history/armenian-genocide-begins",
+                "content": "RESEARCH STARTER\n\n# Armenian Genocide Begins\n\nThe Armenian Genocide refers to the systematic mass extermination of approximately one million Armenians by the Ottoman Empire during World War I, beginning on April 24, 1915. This horrific event was rooted in a confluence of political, social, and military factors, including the decline of the Ottoman Empire and the rise of nationalist ideologies among the ruling Young Turks. The Young Turks, particularly leaders like Mehmed Talt Paşa and Enver Paşa, aimed to create a homogenous Turkish state and perceived the Armenian population as a threat to this vision. [...] The triumvirate planned the extermination of the Armenians before the outbreak of World War I. The genocide was discussed by members of the Central Council in 1913 at a series of secret meetings. A chief aim of the Young Turks was the reunification of Ottoman Turkey with Turkish Caucasia (which was part of Russia) and Central Asia, but the Armenians were an obstacle to their proposed Pan-Turkish empire. The Armenians were accordingly scheduled for elimination. It is unclear if the triumvirs really believed that the Armenians might pose a threat to Turkey by fighting on the side of Russia in the event of war. They may merely have seen them as ethnically “impure” elements standing in the way of Turkish racial unity. Whatever the case, from 1913 onward the officials of the junta at [...] The triumvirate planned the extermination of the Armenians before the outbreak of World War I. The genocide was discussed by members of the Central Council in 1913 at a series of secret meetings. A chief aim of the Young Turks was the reunification of Ottoman Turkey with Turkish Caucasia (which was part of Russia) and Central Asia, but the Armenians were an obstacle to their proposed Pan-Turkish empire. The Armenians were accordingly scheduled for elimination. It is unclear if the triumvirs really believed that the Armenians might pose a threat to Turkey by fighting on the side of Russia in the event of war. They may merely have seen them as ethnically “impure” elements standing in the way of Turkish racial unity. Whatever the case, from 1913 onward the officials of the junta at",
+                "source_priority": 4,
+                "domain": "ebsco.com"
+            },
+            {
+                "title": "Armenian genocide - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+                "content": "The Armenian genocide was the systematic destruction of the Armenian people and identity in the Ottoman Empire during World War I. Spearheaded by the ruling Committee of Union and Progress (CUP), it was implemented primarily through the mass murder of around one million Armenians during death marches from the Turkish-dominated Anatolia to the Syrian desert and the forced Islamization of others, primarily women and children. Alongside the concurrent Assyrian and Greek genocides, the Armenian genocide enabled the creation of an ethnonationalist Turkish state, the Republic of Turkey. [...] ## Legacy\n\nAccording to historian Margaret Lavinia Anderson, the Armenian genocide reached an \"iconic status\" as \"the apex of horrors conceivable\" before World War II. It was described by contemporaries as \"the murder of a nation\", \"race extermination\", \"the greatest crime of the ages\", and \"the blackest page in modern history\". According to historian Stefan Ihrig, in Germany, the Nazis viewed post-1923 Turkey as a post-genocidal paradise and, \"incorporated the Armenian genocide, its 'lessons', tactics, and 'benefits', into their own worldview\".\n\n### Turkey\n\nSee also: Armenian genocide denial [...] Democide  Domicide  Ecocide  Eliminationism  Epistemicide  Ethnocide  Eugenics  Gendercide   + Androcide   + Femicide   + Transfemicide   + Transgender genocide  Genocide Convention  Genocide of indigenous peoples  Memoricide  Policide  Politicide   + Classicide     - Eliticide  Utilitarian genocide  War of annihilation | | Methods |  Attrition  Death marches  Death squads  Demographic engineering  Ethnic cleansing  Extermination camp  Forced adoption  Forced assimilation  Forced conversion  Incitement  Massacres   + Killing Fields   + Pogroms  Mass killing  Rape  Settler colonialism  Urbicide | | Denial |  The Holocaust   + Trivialization  Armenian  Japanese history textbook controversies  Nanjing  Serbian  Bosnian  Rwandan  Holodomor  Cambodian  Indigenous  Gaza  White genocide",
+                "source_priority": 1,
+                "domain": "en.wikipedia.org"
+            },
+            {
+                "title": "Genocide Museum | The Armenian Genocide Museum-institute",
+                "url": "https://genocide-museum.am/eng/armenian_genocide.php",
+                "content": "Genocide?     The extermination of Armenians in the Ottoman Empire and the surrounding regions during 1915-1923 is called the Armenian Genocide.    Those massacres were masterminded and perpetrated by the government of Young Turks and were later finalized by the Kemalist government.    The First World War gave the Young Turks the opportunity to settle accounts with Armenians living in the Ottoman Empire, thus implementing the decision of the secret meeting of 1911 in Thessaloniki. The plan was to tukify the Muslims and to exterminate the Armenians living in the Ottoman Empire. Talaat Pasha (Interior Minister), Enver Pasha (Minister of Military Affairs), Djemal Pasha (commander of the Palestinian Front), Behaeddin Shakir Bey (Young Turk Central Committee member) and others were among the [...] of the genocide requires oriented programming and an internal mechanism, which makes genocide a state crime, as only a state possesses all the resources that can be used to carry out this policy.    The first phase of the Armenian Genocide was the conscription of about 60,000 Armenian men into the Ottoman army, their disarmament and murder by their Turkish fellow soldiers.    The second phase of the extermination of the Armenian population started on April 24, 1915 with the arrest of several hundred Armenian intellectuals and representatives of national elite (mainly in the capital of the Ottoman Empire, Constantinople) and their subsequent elimination. Hereinafter, Armenians worldwide started to commemorate the Armenian genocide on April 24.    The third phase of the genocide is [...] cultural and economic development. The genocide was a means to suppress this ascent, as well as to seize the Armenian wealth created during decades.    The Young Turks used WWI as a suitable opportunity for the implementation of the Armenian genocide, although it was planned in 1911-1912.     How many people died in the Armenian Genocide?     There were an estimated two million Armenians living in the Ottoman Empire before the First World War. Approximately one and a half million Armenians were killed from 1915-1923. The remaining part was either islamized or exiled.     The mechanism of implementation     A genocide is the organized extermination of a nation aiming to put an end to their collective existence. Thus, the implementation of the genocide requires oriented programming and an",
+                "source_priority": 1,
+                "domain": "genocide-museum.am"
+            },
+            {
+                "title": "Armenian Genocide: Facts & Timeline - HISTORY | HISTORY",
+                "url": "https://www.history.com/articles/armenian-genocide",
+                "content": "Armenian Genocide Begins7\n\nAftermath and Legacy8\n\nSources\n\nThe Armenian genocide was the systematic killing and deportation of Armenians by the Turks of the Ottoman Empire. In 1915, during World War I, leaders of the Turkish government set in motion a plan to expel and massacre Armenians. By the early 1920s, when the genocide finally ended, between 600,000 and 1.5 million Armenians were dead, with many more forcibly removed from the country. Today, most historians call this event a genocide: a premeditated and systematic campaign to exterminate an entire people. In 2021, U.S. President Joe Biden issued a declaration that the Ottoman Empire’s slaughter of Armenian civilians was genocide. However, the Turkish government still does not acknowledge the scope of these events.",
+                "source_priority": 1,
+                "domain": "history.com"
+            },
+            {
+                "title": "Armenian Genocide (1915-1923)",
+                "url": "https://www.armenian-genocide.org/genocide.html",
+                "content": "The genocidal intent of the CUP measures was also evidenced by the mass killings that accompanied the deportations. Earlier, Armenian soldiers in the Ottoman forces had been disarmed and either worked to death in labor battalions or outright executed in small batches. With the elimination of the able-bodied men from the Armenian population, the deportations proceeded with little resistance. The convoys were frequently attacked by bands of killers specifically organized for the purpose of slaughtering the Armenians. As its instrument of extermination, the government had authorized the formation of gangs of butchers—mostly convicts released from prison expressly enlisted in the units of the so-called Special Organization, Teshkilti Mahsusa. This secret outfit was headed by the most [...] of any obligations to the victims and survivors, the Turkish Republic adopted a policy of dismissing the charge of genocide and denying that the deportations and atrocities had constituted part of a deliberate plan to exterminate the Armenians. When the Red Army sovietized what remained of Russian Armenia in 1920, the Armenians had been compressed into an area amounting to no more than ten percent of the territories of their historic homeland. Armenians annually commemorate the Genocide on April 24 at the site of memorials raised by the survivors in all their communities around the world.",
+                "source_priority": 1,
+                "domain": "armenian-genocide.org"
+            }
+        ]
+    }
+]

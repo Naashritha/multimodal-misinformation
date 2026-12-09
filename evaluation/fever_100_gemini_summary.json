@@ -1,0 +1,83 @@
+{
+  "overall": {
+    "number_of_claims": 66,
+    "accuracy": 0.4697,
+    "macro_precision": 0.6667,
+    "macro_recall": 0.3143,
+    "macro_f1": 0.4257,
+    "weighted_precision": 1.0,
+    "weighted_recall": 0.4697,
+    "weighted_f1": 0.6369,
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        20
+      ],
+      [
+        0,
+        17,
+        15
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "sentence_level": {
+    "number_of_claims": 43,
+    "accuracy": 0.4419,
+    "macro_precision": 0.6667,
+    "macro_recall": 0.2928,
+    "macro_f1": 0.4062,
+    "weighted_precision": 1.0,
+    "weighted_recall": 0.4419,
+    "weighted_f1": 0.6119,
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        12
+      ],
+      [
+        0,
+        8,
+        12
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "page_level": {
+    "number_of_claims": 23,
+    "accuracy": 0.5217,
+    "macro_precision": 0.6667,
+    "macro_recall": 0.3409,
+    "macro_f1": 0.4286,
+    "weighted_precision": 1.0,
+    "weighted_recall": 0.5217,
+    "weighted_f1": 0.6522,
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        8
+      ],
+      [
+        0,
+        9,
+        3
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}
