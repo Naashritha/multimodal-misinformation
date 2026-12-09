@@ -1,0 +1,41 @@
+sample_id,image_path,text,general_label,ooc_label
+sample_001,integration/data/images/scene_01.jpg,A dog is sitting on the grass in a park.,0,0
+sample_002,integration/data/images/scene_02.jpg,A red double-decker bus is on the street in London.,0,0
+sample_003,integration/data/images/scene_03.jpg,Players are playing a cricket match.,0,0
+sample_004,integration/data/images/scene_04.jpg,"The Eiffel Tower is located in Paris, France.",0,0
+sample_005,integration/data/images/scene_05.jpg,Snow-covered mountains are seen under a clear sky.,0,0
+sample_006,integration/data/images/scene_06.jpg,Students are attending a class in a classroom.,0,0
+sample_007,integration/data/images/scene_07.jpg,A market is selling fresh fruits and vegetables.,0,0
+sample_008,integration/data/images/scene_08.jpg,An airplane is on the runway at an airport.,0,0
+sample_009,integration/data/images/scene_09.jpg,A beautiful beach has palm trees and clear water.,0,0
+sample_010,integration/data/images/scene_10.jpg,A city skyline has tall buildings.,0,0
+sample_011,integration/data/images/scene_01.jpg,This dog is a rare blue-colored breed.,1,0
+sample_012,integration/data/images/scene_02.jpg,This bus runs entirely on water and produces no emissions.,1,0
+sample_013,integration/data/images/scene_03.jpg,This cricket match is being played on the surface of the Moon.,1,0
+sample_014,integration/data/images/scene_04.jpg,The Eiffel Tower was built in 2024.,1,0
+sample_015,integration/data/images/scene_05.jpg,These mountains are located in Australia.,1,0
+sample_016,integration/data/images/scene_06.jpg,This classroom uses robots instead of human teachers.,1,0
+sample_017,integration/data/images/scene_07.jpg,These fruits are genetically modified to never spoil.,1,0
+sample_018,integration/data/images/scene_08.jpg,This airplane can fly without any fuel.,1,0
+sample_019,integration/data/images/scene_09.jpg,This beach is located in Antarctica.,1,0
+sample_020,integration/data/images/scene_10.jpg,This city completely runs on solar power with no other energy source.,1,0
+sample_021,integration/data/images/scene_01.jpg,This is a car parked on the road.,0,1
+sample_022,integration/data/images/scene_02.jpg,A group of people are playing tennis.,0,1
+sample_023,integration/data/images/scene_03.jpg,A wedding ceremony is taking place.,0,1
+sample_024,integration/data/images/scene_04.jpg,This is a temple in India.,0,1
+sample_025,integration/data/images/scene_05.jpg,This is a desert with sand dunes.,0,1
+sample_026,integration/data/images/scene_06.jpg,People are shopping in a supermarket.,0,1
+sample_027,integration/data/images/scene_07.jpg,A football match is being played.,0,1
+sample_028,integration/data/images/scene_08.jpg,This is a boat in the sea.,0,1
+sample_029,integration/data/images/scene_09.jpg,This is a snow-covered mountain.,0,1
+sample_030,integration/data/images/scene_10.jpg,This is a forest with dense trees.,0,1
+sample_031,integration/data/images/scene_01.jpg,This is a dinosaur found in a museum.,1,1
+sample_032,integration/data/images/scene_02.jpg,This bus is flying in the sky.,1,1
+sample_033,integration/data/images/scene_03.jpg,This is a meeting of world leaders.,1,1
+sample_034,integration/data/images/scene_04.jpg,This is a hospital in New York.,1,1
+sample_035,integration/data/images/scene_05.jpg,These are active volcanoes that erupted last week.,1,1
+sample_036,integration/data/images/scene_06.jpg,This is a prison for criminals.,1,1
+sample_037,integration/data/images/scene_07.jpg,This is a space station on Mars.,1,1
+sample_038,integration/data/images/scene_08.jpg,This is a submarine underwater.,1,1
+sample_039,integration/data/images/scene_09.jpg,This is a glacier in the Arctic.,1,1
+sample_040,integration/data/images/scene_10.jpg,This is an ancient castle built in the 12th century.,1,1

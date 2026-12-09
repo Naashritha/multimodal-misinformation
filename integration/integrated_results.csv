@@ -1,0 +1,41 @@
+sample_id,text,general_true,general_pred,general_confidence,ooc_true,ooc_pred,ooc_confidence,consistency
+sample_001,India and Australia are playing a cricket match.,0,1,95.61,0,0,99.59,0.2493
+sample_002,Heavy rainfall has caused flooding on the roadway.,0,1,100.0,0,0,99.79,0.2694
+sample_003,An official is speaking at a public press event.,0,1,99.2,0,0,98.31,0.2781
+sample_004,A volcano is erupting and releasing ash and smoke.,0,0,53.17,0,0,99.94,0.3106
+sample_005,A football team is celebrating after winning a trophy.,0,1,99.58,0,0,99.91,0.2884
+sample_006,Firefighters are working to control a building fire.,0,1,99.61,0,0,99.79,0.2718
+sample_007,A group of elephants is walking through a natural habitat.,0,1,99.98,0,0,99.98,0.3009
+sample_008,Hikers are walking through a snow-covered mountain area.,0,1,100.0,0,0,99.97,0.2959
+sample_009,People are shopping at a busy outdoor market.,0,1,80.98,0,0,99.77,0.3166
+sample_010,A rocket is launching from a spaceport.,0,1,100.0,0,0,99.87,0.301
+sample_011,The cricket match ended with one team winning by 500 runs.,1,0,99.92,0,0,98.18,0.1623
+sample_012,The flooded city has received no rainfall for the past month.,1,1,99.99,0,0,98.11,0.1801
+sample_013,The speaker announced that the event was held underwater.,1,0,99.79,0,0,99.23,0.173
+sample_014,The volcano is completely harmless and produces no ash.,1,1,88.01,0,0,97.21,0.1638
+sample_015,The team won the final without playing a single match.,1,1,99.78,0,0,96.94,0.2005
+sample_016,The firefighters are using water to put out a fire that is actually frozen.,1,1,99.47,0,0,99.0,0.1129
+sample_017,These elephants are the smallest species ever recorded.,1,0,87.58,0,0,98.95,0.1361
+sample_018,The hikers are walking on a tropical beach.,1,1,57.91,0,0,98.91,0.1391
+sample_019,The market sells only products that were produced on Mars.,1,0,92.72,0,0,98.0,0.1753
+sample_020,The rocket launch uses a vehicle powered entirely by seawater.,1,1,99.0,0,0,93.52,0.1778
+sample_021,Passengers are waiting at an airport for their flights.,0,0,68.89,1,0,97.74,0.2083
+sample_022,Students are attending a class in a school building.,0,1,98.43,1,0,99.46,0.2299
+sample_023,A laboratory researcher is examining a scientific sample.,0,1,60.24,1,0,99.16,0.1494
+sample_024,Commuters are boarding a train at a railway station.,0,1,98.98,1,0,97.93,0.1595
+sample_025,A large group of runners is taking part in a city marathon.,0,1,81.59,1,0,98.63,0.1909
+sample_026,Solar panels are generating electricity at a renewable-energy site.,0,1,99.87,1,0,99.06,0.2078
+sample_027,Construction workers are building a new high-rise structure.,0,1,99.54,1,0,97.89,0.1792
+sample_028,A helicopter is assisting a rescue operation in mountainous terrain.,0,0,70.73,1,0,98.07,0.157
+sample_029,A cultural parade is taking place in a city street.,0,1,89.99,1,0,98.4,0.1682
+sample_030,People are visiting a major religious site during a pilgrimage.,0,1,98.4,1,0,99.61,0.2465
+sample_031,This photograph shows an earthquake destroying a hospital yesterday.,1,1,72.12,1,0,96.95,0.1513
+sample_032,This image proves that a president resigned during a military coup.,1,0,65.1,1,0,99.69,0.2004
+sample_033,This photograph shows a submarine launching a missile from the ocean.,1,1,99.99,1,0,99.73,0.2359
+sample_034,This image shows a desert covered by a record-breaking blizzard.,1,0,99.35,1,0,98.84,0.1551
+sample_035,This photograph shows a prison riot inside a government building.,1,1,98.32,1,0,98.85,0.1758
+sample_036,This image shows a vaccine causing an immediate nationwide blackout.,1,1,54.71,1,0,99.67,0.2014
+sample_037,This photograph shows a rare elephant species living on a glacier.,1,1,55.06,1,0,99.37,0.1762
+sample_038,This image shows a train crossing a bridge that collapsed last week.,1,1,98.43,1,0,94.61,0.1335
+sample_039,This photograph shows a rocket landing inside a crowded market.,1,0,92.92,1,0,93.95,0.1452
+sample_040,This image shows a major election protest taking place on the Moon.,1,1,64.39,1,0,99.8,0.2459

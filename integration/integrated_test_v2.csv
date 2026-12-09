@@ -1,0 +1,41 @@
+sample_id,image_path,text,general_label,ooc_label
+sample_001,integration/data/images/sample_001.jpg,India and Australia are playing a cricket match.,0,0
+sample_002,integration/data/images/sample_002.jpg,Heavy rainfall has caused flooding on the roadway.,0,0
+sample_003,integration/data/images/sample_003.jpg,An official is speaking at a public press event.,0,0
+sample_004,integration/data/images/sample_004.jpg,A volcano is erupting and releasing ash and smoke.,0,0
+sample_005,integration/data/images/sample_005.jpg,A football team is celebrating after winning a trophy.,0,0
+sample_006,integration/data/images/sample_006.jpg,Firefighters are working to control a building fire.,0,0
+sample_007,integration/data/images/sample_007.jpg,A group of elephants is walking through a natural habitat.,0,0
+sample_008,integration/data/images/sample_008.jpg,Hikers are walking through a snow-covered mountain area.,0,0
+sample_009,integration/data/images/sample_009.jpg,People are shopping at a busy outdoor market.,0,0
+sample_010,integration/data/images/sample_010.jpg,A rocket is launching from a spaceport.,0,0
+sample_011,integration/data/images/sample_011.jpg,The cricket match ended with one team winning by 500 runs.,1,0
+sample_012,integration/data/images/sample_012.jpg,The flooded city has received no rainfall for the past month.,1,0
+sample_013,integration/data/images/sample_013.jpg,The speaker announced that the event was held underwater.,1,0
+sample_014,integration/data/images/sample_014.jpg,The volcano is completely harmless and produces no ash.,1,0
+sample_015,integration/data/images/sample_015.jpg,The team won the final without playing a single match.,1,0
+sample_016,integration/data/images/sample_016.jpg,The firefighters are using water to put out a fire that is actually frozen.,1,0
+sample_017,integration/data/images/sample_017.jpg,These elephants are the smallest species ever recorded.,1,0
+sample_018,integration/data/images/sample_018.jpg,The hikers are walking on a tropical beach.,1,0
+sample_019,integration/data/images/sample_019.jpg,The market sells only products that were produced on Mars.,1,0
+sample_020,integration/data/images/sample_020.jpg,The rocket launch uses a vehicle powered entirely by seawater.,1,0
+sample_021,integration/data/images/sample_021.jpg,Passengers are waiting at an airport for their flights.,0,1
+sample_022,integration/data/images/sample_022.jpg,Students are attending a class in a school building.,0,1
+sample_023,integration/data/images/sample_023.jpg,A laboratory researcher is examining a scientific sample.,0,1
+sample_024,integration/data/images/sample_024.jpg,Commuters are boarding a train at a railway station.,0,1
+sample_025,integration/data/images/sample_025.jpg,A large group of runners is taking part in a city marathon.,0,1
+sample_026,integration/data/images/sample_026.jpg,Solar panels are generating electricity at a renewable-energy site.,0,1
+sample_027,integration/data/images/sample_027.jpg,Construction workers are building a new high-rise structure.,0,1
+sample_028,integration/data/images/sample_028.jpg,A helicopter is assisting a rescue operation in mountainous terrain.,0,1
+sample_029,integration/data/images/sample_029.jpg,A cultural parade is taking place in a city street.,0,1
+sample_030,integration/data/images/sample_030.jpg,People are visiting a major religious site during a pilgrimage.,0,1
+sample_031,integration/data/images/sample_031.jpg,This photograph shows an earthquake destroying a hospital yesterday.,1,1
+sample_032,integration/data/images/sample_032.jpg,This image proves that a president resigned during a military coup.,1,1
+sample_033,integration/data/images/sample_033.jpg,This photograph shows a submarine launching a missile from the ocean.,1,1
+sample_034,integration/data/images/sample_034.jpg,This image shows a desert covered by a record-breaking blizzard.,1,1
+sample_035,integration/data/images/sample_035.jpg,This photograph shows a prison riot inside a government building.,1,1
+sample_036,integration/data/images/sample_036.jpg,This image shows a vaccine causing an immediate nationwide blackout.,1,1
+sample_037,integration/data/images/sample_037.jpg,This photograph shows a rare elephant species living on a glacier.,1,1
+sample_038,integration/data/images/sample_038.jpg,This image shows a train crossing a bridge that collapsed last week.,1,1
+sample_039,integration/data/images/sample_039.jpg,This photograph shows a rocket landing inside a crowded market.,1,1
+sample_040,integration/data/images/sample_040.jpg,This image shows a major election protest taking place on the Moon.,1,1

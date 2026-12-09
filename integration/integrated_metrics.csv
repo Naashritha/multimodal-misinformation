@@ -1,0 +1,10 @@
+metric,value
+general_accuracy,0.4
+general_precision,0.43333333333333335
+general_recall,0.65
+general_f1,0.52
+ooc_accuracy,0.5
+ooc_precision,0.0
+ooc_recall,0.0
+ooc_f1,0.0
+joint_accuracy,0.175

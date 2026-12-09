@@ -1,10 +1,17 @@
 import torch
 from PIL import Image
+import pytesseract
+
 from transformers import CLIPProcessor, CLIPModel
 from google.adk.tools import ToolContext
 
 
 MODEL_NAME = "openai/clip-vit-base-patch32"
+
+# Explicit Windows Tesseract path
+pytesseract.pytesseract.tesseract_cmd = (
+    r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+)
 
 
 processor = CLIPProcessor.from_pretrained(MODEL_NAME)
@@ -18,7 +25,8 @@ def analyze_image(
     tool_context: ToolContext
 ) -> dict:
     """
-    Generate a CLIP image embedding for the supplied image.
+    Generate a CLIP image embedding and extract
+    text embedded inside the image using OCR.
     """
 
     try:
@@ -28,6 +36,23 @@ def analyze_image(
             "status": "error",
             "message": f"Could not open image: {str(e)}"
         }
+
+    # -------------------------------------------------
+    # OCR: Extract text embedded inside the image
+    # -------------------------------------------------
+
+    try:
+        extracted_text = pytesseract.image_to_string(image).strip()
+    except Exception as e:
+        extracted_text = ""
+        print(f"OCR warning: {e}")
+
+    # Store OCR text internally in ADK state
+    tool_context.state["ocr_text"] = extracted_text
+
+    # -------------------------------------------------
+    # Existing CLIP image feature extraction
+    # -------------------------------------------------
 
     inputs = processor(
         images=image,
@@ -55,10 +80,11 @@ def analyze_image(
 
     embedding = embedding.cpu().numpy()[0]
 
-    # Store embedding internally in ADK session state
+    # Store existing image embedding internally
     tool_context.state["image_embedding"] = embedding.tolist()
 
     return {
         "status": "success",
-        "embedding_dimension": int(len(embedding))
+        "embedding_dimension": int(len(embedding)),
+        "ocr_text": extracted_text
     }
